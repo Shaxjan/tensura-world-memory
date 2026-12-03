@@ -441,6 +441,19 @@ if __name__ == '__main__':
         serve(args.db, args.port,args.source_zip)
     else:
         with open_db(args.db) as db:
-            if args.command=='repeat':result=register_repeat(db,args.number,args.original,args.reason,json.loads(args.changes))
-            else:result = ingest(db, json.loads(Path(args.document).read_text('utf-8'))) if args.command == 'import' else (search if args.command == 'search' else check)(db, {'text': args.text})
+            if args.command=='repeat':
+                result=register_repeat(db,args.number,args.original,args.reason,json.loads(args.changes))
+                from sync import export_state
+                export_state(db)
+            elif args.command=='import':
+                document=json.loads(Path(args.document).read_text('utf-8'))
+                if document.get('source')=='threads_live':
+                    from sync import reconcile
+                    result=reconcile(db,document,persist=True)
+                else:
+                    result=ingest(db,document)
+                    from sync import refresh_annotations,export_state
+                    refresh_annotations(db,[r['source_key'] for r in document['records']])
+                    export_state(db)
+            else:result=(search if args.command=='search' else check)(db,{'text':args.text})
             print(json.dumps(result, ensure_ascii=False))
