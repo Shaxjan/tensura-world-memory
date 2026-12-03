@@ -1,0 +1,150 @@
+{
+  "source": "threads_live",
+  "acquired_at": "2026-12-03T16:22:25.075Z",
+  "complete": false,
+  "limitations": [
+    "Authenticated Insights observation; numeric Threads IDs not exposed; text prefixes used only for matching"
+  ],
+  "records": [
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Dgfgnd3D7RG",
+      "url": "https://www.threads.com/@mirpottera/post/Dgfgnd3D7RG",
+      "at": "2026-12-03T16:00:46.000Z",
+      "text": "В фильмах Фред и Джордж Уизли просто открывают магазин волшебных приколов.\n\nА в книгах есть очень важная деталь: Гарри о",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:22:25.075Z",
+      "metrics": {
+        "views": 455,
+        "profile_visits": 0,
+        "follows": 0
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DgepsPcjkMe",
+      "url": "https://www.threads.com/@mirpottera/post/DgepsPcjkMe",
+      "at": "2026-12-03T08:00:50.000Z",
+      "text": "На съёмках первого «Гарри Поттера» Эмма Уотсон настолько хорошо знала сценарий, что иногда беззвучно повторяла реплики д",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:22:25.075Z",
+      "metrics": {
+        "views": 261,
+        "profile_visits": 0,
+        "follows": 0
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DgeOI_zDT4c",
+      "url": "https://www.threads.com/@mirpottera/post/DgeOI_zDT4c",
+      "at": "2026-12-03T04:00:05.000Z",
+      "text": "Когда Люпин ушёл с должности преподавателя, Гарри пытался убедить его остаться.\n\nА Люпин знал, что после раскрытия его т",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:22:25.075Z",
+      "metrics": {
+        "views": 1404,
+        "profile_visits": 88,
+        "follows": 0
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DgdXRpLAfL-",
+      "url": "https://www.threads.com/@mirpottera/post/DgdXRpLAfL-",
+      "at": "2026-12-02T20:00:40.000Z",
+      "text": "В больнице Святого Мунго мама Невилла протянула ему обёртку от жвачки. Бабушка предложила выбросить её.\n\nНо Невилл незам",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:22:25.075Z",
+      "metrics": {
+        "views": 4652,
+        "profile_visits": 127,
+        "follows": 3
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DgE1C3qCO3K",
+      "url": "https://www.threads.com/@mirpottera/post/DgE1C3qCO3K",
+      "at": "2026-11-23T07:19:47.000Z",
+      "text": "Перед тем как Дурсли навсегда уезжают с Тисовой улицы, Гарри ждёт от Дадли привычной грубости.\n\nНо Дадли вдруг спрашивае",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:22:25.075Z",
+      "metrics": {
+        "views": 3722,
+        "profile_visits": 34,
+        "follows": 2
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DgDnTxPAh6e",
+      "url": "https://www.threads.com/@mirpottera/post/DgDnTxPAh6e",
+      "at": "2026-11-22T20:00:31.000Z",
+      "text": "В конце первого года в Хогвартсе Хагрид подарил Гарри альбом с фотографиями его родителей.\n\nОн написал друзьям Лили и Дж",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:22:25.075Z",
+      "metrics": {
+        "views": 272,
+        "profile_visits": 12,
+        "follows": 0
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DgC-HxiiJUr",
+      "url": "https://www.threads.com/@mirpottera/post/DgC-HxiiJUr",
+      "at": "2026-11-22T14:00:37.000Z",
+      "text": "В «1984» Уинстон снимает комнату над лавкой старьёвщика. Там нет видимого телеэкрана. Ему и Джулии наконец кажется, что ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:22:25.075Z",
+      "metrics": {
+        "views": 413,
+        "profile_visits": 0,
+        "follows": 0
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DgCU2Y6kQeN",
+      "url": "https://www.threads.com/@mirpottera/post/DgCU2Y6kQeN",
+      "at": "2026-11-22T07:59:59.000Z",
+      "text": "В «Дарах Смерти» Гермиона выпивает Оборотное зелье и отправляется в Гринготтс в облике Беллатрисы.\n\nПоэтому Хелене Бонэм",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:22:25.075Z",
+      "metrics": {
+        "views": 162787,
+        "profile_visits": 222,
+        "follows": 5
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DgB5ZLbjdUh",
+      "url": "https://www.threads.com/@mirpottera/post/DgB5ZLbjdUh",
+      "at": "2026-11-22T04:00:04.000Z",
+      "text": "В «Кубке огня» Рита Скитер писала о разговорах, которых не могла слышать.\n\nСекрет оказался маленьким и жужжащим: журнали",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:22:25.075Z",
+      "metrics": {
+        "views": 4615,
+        "profile_visits": 2,
+        "follows": 4
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DgBCj0jDRYa",
+      "url": "https://www.threads.com/@mirpottera/post/DgBCj0jDRYa",
+      "at": "2026-11-21T20:00:55.000Z",
+      "text": "Во второй книге Добби пытался «спасти» Гарри от Хогвартса.\n\nДля этого он прятал письма друзей, закрыл проход на платформ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:22:25.075Z",
+      "metrics": {
+        "views": 1792,
+        "profile_visits": 17,
+        "follows": 1
+      }
+    }
+  ]
+}

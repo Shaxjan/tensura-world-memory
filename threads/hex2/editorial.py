@@ -90,12 +90,12 @@ def build_bank(db, output):
             # Do not let the input format create semantic matches.
             found=memory.search(db,{'text':concept+' '+text})
             matches=found['matches'][:5]
-            risk='SIM' if matches and (matches[0]['same_episode'] or matches[0]['lexical_similarity']>=0.15) else 'UNK'
+            risk='SIM' if matches and (matches[0]['same_episode'] or matches[0]['lexical_similarity']>=0.15 or matches[0].get('semantic_similarity',0)>=.6) else 'UNK'
             rows.append({'id':'idea-'+key,'title':concept+' — '+mode,'description':text,
                          'hex': ' | '.join('-'.join(v) for v in a['codes'].values() if v),
                          'characters':a['primary_characters'],'episode':'hypothesis-'+key,
                          'format':fmt,'classification':a['codes'],'risk':risk,
-                         'archive_matches':[{'number':m['number'],'score':m['score']} for m in matches],
+                         'archive_matches':[{'number':m['number'],'kind':m.get('kind'),'reply_key':m.get('reply_key'),'url':m.get('url'),'score':m['score']} for m in matches],
                          'knowledge_status':'literary_experiment' if mode in ('failure','report','review') else 'hypothesis',
                          'canon_claims':False,'review_required':True})
     # Explicitly flag shared concepts: different angles do not prove unique themes.

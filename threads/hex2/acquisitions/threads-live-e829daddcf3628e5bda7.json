@@ -1,0 +1,150 @@
+{
+  "source": "threads_live",
+  "acquired_at": "2026-12-03T16:24:20.923Z",
+  "complete": false,
+  "limitations": [
+    "Authenticated Insights; numeric Threads IDs unavailable; partial text used only for matching"
+  ],
+  "records": [
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DgAZRnvkdSX",
+      "url": "https://www.threads.com/@mirpottera/post/DgAZRnvkdSX",
+      "at": "2026-11-21T14:00:10.000Z",
+      "text": "В «Портрете Дориана Грея» юноша пожелал, чтобы старел портрет, а не он сам.\n\nЖелание сбылось. Но картина начала показыва",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:24:20.923Z",
+      "metrics": {
+        "views": 328,
+        "profile_visits": 0,
+        "follows": 0
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Df_wETeD3rr",
+      "url": "https://www.threads.com/@mirpottera/post/Df_wETeD3rr",
+      "at": "2026-11-21T08:00:05.000Z",
+      "text": "Дэниел Рэдклифф признавался, что старается не пересматривать фильмы о Гарри Поттере. А Том Фелтон говорит, что хотел бы ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:24:20.923Z",
+      "metrics": {
+        "views": 1737,
+        "profile_visits": 87,
+        "follows": 0
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Df_UsXliRGV",
+      "url": "https://www.threads.com/@mirpottera/post/Df_UsXliRGV",
+      "at": "2026-11-21T04:00:53.000Z",
+      "text": "Петунья Дурсль ненавидела волшебство задолго до того, как Гарри оказался у неё дома.\n\nКогда Лили получила приглашение в ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:24:20.923Z",
+      "metrics": {
+        "views": 3577,
+        "profile_visits": 38,
+        "follows": 0
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Df-dqgOD9wW",
+      "url": "https://www.threads.com/@mirpottera/post/Df-dqgOD9wW",
+      "at": "2026-11-20T20:00:02.000Z",
+      "text": "В первой книге Фред и Джордж заколдовали снежки, чтобы те преследовали профессора Квиррелла и отскакивали от его тюрбана",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:24:20.923Z",
+      "metrics": {
+        "views": 355,
+        "profile_visits": 3,
+        "follows": 0
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Df90gyojwqs",
+      "url": "https://www.threads.com/@mirpottera/post/Df90gyojwqs",
+      "at": "2026-11-20T14:00:27.000Z",
+      "text": "В «Цветах для Элджернона» Чарли ведёт дневник. Поначалу его записи полны ошибок: простые слова, сбивчивые фразы, мысли, ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:24:20.923Z",
+      "metrics": {
+        "views": 2831,
+        "profile_visits": 5,
+        "follows": 1
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Df9LTjJERTl",
+      "url": "https://www.threads.com/@mirpottera/post/Df9LTjJERTl",
+      "at": "2026-11-20T08:00:22.000Z",
+      "text": "Алан Рикман и редкие кадры со съёмок «Гарри Поттера».\n\nВ фильмах Снегг почти всегда холоден и строг. Но стоит увидеть, ч",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:24:20.923Z",
+      "metrics": {
+        "views": 5133,
+        "profile_visits": 137,
+        "follows": 3
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Df8vzOvjR-V",
+      "url": "https://www.threads.com/@mirpottera/post/Df8vzOvjR-V",
+      "at": "2026-11-20T04:00:02.000Z",
+      "text": "Боггарт Молли Уизли не превращался в паука, дементора или Волан-де-Морта.\n\nОн показывал тела её детей. Одного за другим.",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:24:20.923Z",
+      "metrics": {
+        "views": 12908,
+        "profile_visits": 742,
+        "follows": 24
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Df749DdDEzA",
+      "url": "https://www.threads.com/@mirpottera/post/Df749DdDEzA",
+      "at": "2026-11-19T20:00:47.000Z",
+      "text": "Регулус Блэк вступил в Пожиратели смерти ещё подростком. А потом догадался, что Волан-де-Морт спрятал часть души в медал",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:24:20.923Z",
+      "metrics": {
+        "views": 26483,
+        "profile_visits": 1115,
+        "follows": 33
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Df7PtEpj9X0",
+      "url": "https://www.threads.com/@mirpottera/post/Df7PtEpj9X0",
+      "at": "2026-11-19T14:00:20.000Z",
+      "text": "В «Собачьем сердце» Шариков едва научился жить человеком, а уже получил документы и должность.\n\nОн стал заведующим подот",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:24:20.923Z",
+      "metrics": {
+        "views": 261,
+        "profile_visits": 0,
+        "follows": 0
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Df6mgU6AI6r",
+      "url": "https://www.threads.com/@mirpottera/post/Df6mgU6AI6r",
+      "at": "2026-11-19T08:00:20.000Z",
+      "text": "Эмма Уотсон вспоминает один из самых смешных случаев на съёмках «Гарри Поттера».\n\nВ этом рассказе прекрасно всё: и сама ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:24:20.923Z",
+      "metrics": {
+        "views": 200,
+        "profile_visits": 0,
+        "follows": 0
+      }
+    }
+  ]
+}

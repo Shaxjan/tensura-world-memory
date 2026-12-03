@@ -1,10 +1,12 @@
 {
   "acceptance": "PASS for imported corpus and covered episode rules; editorial review still required",
-  "imported_published": 598,
-  "scheduled": 21,
+  "imported_published": 599,
+  "scheduled": 20,
   "searched_records": 619,
-  "unreviewed_topics": 582,
-  "missing_metrics_records": 618,
+  "searched_replies": 1560,
+  "reply_search_without_publication_number": "PASS",
+  "unreviewed_topics": 561,
+  "missing_metrics_records": 72,
   "semantic_examples": [
     {
       "query": "Молли видит боггарта и боится за детей",
@@ -12,16 +14,16 @@
         112,
         584,
         111,
-        435,
-        537,
         605,
-        541,
         446,
-        480,
-        416
+        541,
+        513,
+        136,
+        537,
+        588
       ],
-      "payload_bytes": 7473,
-      "approx_tokens_chars_div_3": 1859
+      "payload_bytes": 8717,
+      "approx_tokens_chars_div_3": 2402
     },
     {
       "query": "Биннс после смерти продолжает вести уроки",
@@ -29,33 +31,33 @@
         548,
         234,
         500,
-        121,
-        160,
-        514,
-        580,
+        105,
         331,
+        514,
+        160,
         90,
+        580,
         436
       ],
-      "payload_bytes": 7518,
-      "approx_tokens_chars_div_3": 1878
+      "payload_bytes": 8846,
+      "approx_tokens_chars_div_3": 2448
     },
     {
       "query": "Сириус зеркало Гарри",
       "numbers": [
         576,
-        395,
-        304,
-        412,
-        379,
-        22,
-        148,
         163,
+        178,
         156,
-        178
+        325,
+        225,
+        148,
+        152,
+        121,
+        51
       ],
-      "payload_bytes": 7343,
-      "approx_tokens_chars_div_3": 1846
+      "payload_bytes": 8364,
+      "approx_tokens_chars_div_3": 2323
     },
     {
       "query": "Регулус крестраж пещера",
@@ -66,39 +68,54 @@
         232,
         617,
         337,
-        212,
-        100,
-        191,
-        207
+        574,
+        207,
+        null,
+        222
       ],
-      "payload_bytes": 7545,
-      "approx_tokens_chars_div_3": 1888
+      "payload_bytes": 8187,
+      "approx_tokens_chars_div_3": 2279
     },
     {
       "query": "Гермиона логика бутылочки загадка Снегга",
       "numbers": [
         616,
-        406,
-        547,
         619,
-        409,
-        412,
-        62,
+        547,
         498,
-        439,
-        138
+        272,
+        585,
+        412,
+        509,
+        227,
+        409
       ],
-      "payload_bytes": 7636,
-      "approx_tokens_chars_div_3": 1922
+      "payload_bytes": 8466,
+      "approx_tokens_chars_div_3": 2360
     }
   ],
-  "median_search_ms": 56.5,
-  "max_search_ms": 69.93,
-  "full_published_text_bytes": 333762,
-  "full_text_approx_tokens_chars_div_3": 61329,
-  "typical_card_approx_tokens": 1878,
-  "approx_token_reduction_percent": 96.94,
+  "median_search_ms": 272.94,
+  "max_search_ms": 5398.26,
+  "full_published_text_bytes": 334559,
+  "full_text_approx_tokens_chars_div_3": 61474,
+  "typical_card_approx_tokens": 2360,
+  "approx_token_reduction_percent": 96.16,
   "token_estimate_method": "Unicode characters / 3; approximate, not a model tokenizer",
   "history_complete": false,
-  "publication_numbers_sha256": "4d6c25eb72b143a91467e73fff3dd85e86dd61b94f2c6d16bde105eec213d6fb"
+  "publication_numbers_sha256": "4d6c25eb72b143a91467e73fff3dd85e86dd61b94f2c6d16bde105eec213d6fb",
+  "semantic_status": "ready",
+  "paraphrase_without_character_name": [
+    {
+      "number": 234,
+      "similarity": 0.823
+    },
+    {
+      "number": 548,
+      "similarity": 0.764
+    },
+    {
+      "number": 105,
+      "similarity": 0.594
+    }
+  ]
 }

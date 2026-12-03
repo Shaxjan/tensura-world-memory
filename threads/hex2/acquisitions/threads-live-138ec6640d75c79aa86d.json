@@ -1,0 +1,147 @@
+{
+  "source": "threads_live",
+  "acquired_at": "2026-12-03T16:25:34.666Z",
+  "complete": false,
+  "records": [
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Df6LBPRihbl",
+      "url": "https://www.threads.com/@mirpottera/post/Df6LBPRihbl",
+      "at": "2026-11-19T04:00:09.000Z",
+      "text": "На похоронах Арагога Слизнорт произнёс трогательную речь и выпил за умершего паука.\n\nНо была у него и очень практичная п",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:25:34.666Z",
+      "metrics": {
+        "views": 4485,
+        "profile_visits": 149,
+        "follows": 0
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Df5UEJ6DEH4",
+      "url": "https://www.threads.com/@mirpottera/post/Df5UEJ6DEH4",
+      "at": "2026-11-18T19:59:57.000Z",
+      "text": "Волан-де-Морт забрал Бузинную палочку из могилы Дамблдора. Потом приказал убить Снегга, решив, что так станет её хозяино",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:25:34.666Z",
+      "metrics": {
+        "views": 3892,
+        "profile_visits": 86,
+        "follows": 1
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Df4q9_dgsR4",
+      "url": "https://www.threads.com/@mirpottera/post/Df4q9_dgsR4",
+      "at": "2026-11-18T14:00:51.000Z",
+      "text": "В «451° по Фаренгейту» больше всего меня пугает не то, что пожарные сжигают книги.\n\nМилдред мечтает установить четвёртую",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:25:34.666Z",
+      "metrics": {
+        "views": 375,
+        "profile_visits": 0,
+        "follows": 0
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Df4Bwa8iPTv",
+      "url": "https://www.threads.com/@mirpottera/post/Df4Bwa8iPTv",
+      "at": "2026-11-18T08:00:44.000Z",
+      "text": "Каждый раз, когда вижу закулисье «Гарри Поттера», удивляюсь, как актёры умудрялись играть всерьёз.\n\nВокруг камеры, съёмо",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:25:34.666Z",
+      "metrics": {
+        "views": 110520,
+        "profile_visits": 352,
+        "follows": 5
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Df3mTG8jR0U",
+      "url": "https://www.threads.com/@mirpottera/post/Df3mTG8jR0U",
+      "at": "2026-11-18T04:00:48.000Z",
+      "text": "Сириус подарил Гарри зеркало, с помощью которого они могли разговаривать на расстоянии.\n\nГарри даже не распаковал подаро",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:25:34.666Z",
+      "metrics": {
+        "views": 5322,
+        "profile_visits": 76,
+        "follows": 3
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Df2vU87DWAR",
+      "url": "https://www.threads.com/@mirpottera/post/Df2vU87DWAR",
+      "at": "2026-11-17T20:00:27.000Z",
+      "text": "Когда Гарри прятал учебник Принца-полукровки в Выручай-комнате, он придумал, как потом найти его среди тысяч вещей.\n\nПос",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:25:34.666Z",
+      "metrics": {
+        "views": 4007,
+        "profile_visits": 57,
+        "follows": 3
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Df2GFjAAHhH",
+      "url": "https://www.threads.com/@mirpottera/post/Df2GFjAAHhH",
+      "at": "2026-11-17T14:00:05.000Z",
+      "text": "В «Хоббите» Бильбо мог убить Голлума. Он был невидим, Голлум стоял между ним и выходом из пещеры. Один удар мечом, и пут",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:25:34.666Z",
+      "metrics": {
+        "views": 11042,
+        "profile_visits": 36,
+        "follows": 1
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Df1c-w9CQES",
+      "url": "https://www.threads.com/@mirpottera/post/Df1c-w9CQES",
+      "at": "2026-11-17T08:00:54.000Z",
+      "text": "В фильмах Хогвартс выглядит как место, где дети спасают мир через день. А за кадром это иногда самый обычный школьный кл",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:25:34.666Z",
+      "metrics": {
+        "views": 279,
+        "profile_visits": 0,
+        "follows": 0
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Df1BbcjkW5B",
+      "url": "https://www.threads.com/@mirpottera/post/Df1BbcjkW5B",
+      "at": "2026-11-17T04:00:09.000Z",
+      "text": "В конце первого года Гриффиндор выиграл Кубок благодаря десяти очкам Невилла.\n\nНевилл пытался не выпустить ночью Гарри, ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:25:34.666Z",
+      "metrics": {
+        "views": 1424,
+        "profile_visits": 45,
+        "follows": 3
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Df0KeyWDYqw",
+      "url": "https://www.threads.com/@mirpottera/post/Df0KeyWDYqw",
+      "at": "2026-11-16T20:00:00.000Z",
+      "text": "Первое письмо Гарри из Хогвартса пришло с адресом, который меня до сих пор поражает.\n\nНе просто «Тисовая улица, дом 4». ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:25:34.666Z",
+      "metrics": {
+        "views": 3467,
+        "profile_visits": 0,
+        "follows": 0
+      }
+    }
+  ]
+}

@@ -32,7 +32,7 @@ GEO|Джордж|джордж
 GIN|Джинни|джинни
 PET|Петунья|петунь
 TRE|Трелони|трелони
-BIN|Биннс|биннс
+BIN|Биннс|бинн?с
 RIT|Рита Скитер|скитер
 QUI|Квиррелл|квиррелл
 UMR|Амбридж|амбридж
@@ -119,13 +119,17 @@ CAT|Авторский кот|\\bкот[ауе]?\\b|кош|котен|котён
 
 # Each recognizer requires every fragment. IDs remain fixed when wording changes.
 EPISODES = [
+ ('ron-toy-spider','Фред превращает игрушку Рона в паука',['рон','фред','паук|арахнофоб','плюш|медвед']),
+ ('harry-letter-address','Адрес Гарри на письме из Хогвартса',['гарри','письм','адрес|чулан']),
+ ('percy-return-battle','Возвращение Перси перед битвой',['перси','битв','вернул|возвращ']),
+ ('dobby-ministry-warning','Добби колдует, предупреждение получает Гарри',['добби','министерств','несовершеннолетн|предупрежден']),
  ('molly-boggart','Боггарт Молли',['молли','боггарт']),
  ('sirius-death','Смерть Сириуса',['сириус','смерт|погиб|арка|завес']),
  ('sirius-mirror','Зеркало Сириуса',['сириус','зеркал']),
  ('regulus-horcrux','Регулус и крестраж',['регулус','крестраж|пещер|медальон']),
  ('kreacher-locket','Медальон Кикимера',['кикимер|кричер','медальон']),
  ('snape-bottles','Загадка Снегга с бутылочками',['снегг|снейп','бутыл|логик|загадк.*зель']),
- ('binns-death-teaching','Биннс продолжает преподавать после смерти',['биннс','умер|смерт|призрак']),
+ ('binns-death-teaching','Биннс продолжает преподавать после смерти',['бинн?с','умер|смерт|призрак']),
  ('molly-fabian-watch','Часы Фабиана для Гарри',['фабиан','час']),
  ('hagrid-photo-album','Альбом Хагрида',['хагрид','альбом']),
  ('fleur-bill-scars','Флёр и шрамы Билла',['флер|флёр','билл','шрам|ран']),
@@ -165,6 +169,8 @@ def classify(text, fmt):
             if item['category']=='characters':positions.append((match.start(),item['code']))
     codes['format']=[fmt]
     episodes=[e[0] for e in EPISODES if all(re.search(p.replace('ё','е'),folded) for p in e[2])]
+    if 'sirius-mirror' in episodes:
+        episodes.remove('sirius-mirror');episodes.insert(0,'sirius-mirror')
     primary=[c for _,c in sorted(positions)[:2]]
     # Labels are extractive: never assert generated canon facts.
     summary=re.sub(r'\s+',' ',text).strip()[:230]

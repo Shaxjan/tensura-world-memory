@@ -1,0 +1,133 @@
+{
+  "source": "threads_live",
+  "acquired_at": "2026-12-03T16:26:34.002Z",
+  "complete": false,
+  "records": [
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DfbRgpQicnf",
+      "url": "https://www.threads.com/@mirpottera/post/DfbRgpQicnf",
+      "at": "2026-11-07T04:00:25.000Z",
+      "text": "В Средние века маглы сжигали ведьм на кострах. Проблема была в том, что настоящие волшебницы умели зачаровывать огонь та",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:26:34.002Z",
+      "metrics": {
+        "views": 1326,
+        "profile_visits": 27,
+        "follows": 1
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DfZIPISCv7s",
+      "url": "https://www.threads.com/@mirpottera/post/DfZIPISCv7s",
+      "at": "2026-11-06T08:00:54.000Z",
+      "text": "Профессор Биннс умер во сне у камина. А на следующее утро встал, оставил тело позади и отправился вести урок истории маг",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:26:34.002Z",
+      "metrics": {
+        "views": 303,
+        "profile_visits": 0,
+        "follows": 0
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DfYssGXk2l8",
+      "url": "https://www.threads.com/@mirpottera/post/DfYssGXk2l8",
+      "at": "2026-11-06T04:00:11.000Z",
+      "text": "Как смотрят на Снегга те, кто читал книги: 😒🤢\nКак смотрят на Снегга те, кто смотрел только фильмы: 😍❤️\nИ вот почему.\n",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:26:34.002Z",
+      "metrics": {
+        "views": 3641,
+        "profile_visits": 13,
+        "follows": 0
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DfXu-uDAhta",
+      "url": "https://www.threads.com/@mirpottera/post/DfXu-uDAhta",
+      "at": "2026-11-05T19:00:58.000Z",
+      "text": "Мысли снитча перед матчом в квиддич\n\nТак, всё. Газую. Скорость, я - скорость. Один победитель, 14 лузеров. Я таких ем на",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:26:34.002Z",
+      "metrics": {
+        "views": 141,
+        "profile_visits": 0,
+        "follows": 0
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DfXMpd6Aq2f",
+      "url": "https://www.threads.com/@mirpottera/post/DfXMpd6Aq2f",
+      "at": "2026-11-05T14:00:58.000Z",
+      "text": "В битве за Хогвартс профессор Трелони внезапно оказалась опасным противником. Сивый набросился на Лаванду Браун, Гермион",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:26:34.002Z",
+      "metrics": {
+        "views": 1280,
+        "profile_visits": 34,
+        "follows": 1
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DfXMo5RDk4o",
+      "url": "https://www.threads.com/@mirpottera/post/DfXMo5RDk4o",
+      "at": "2026-11-05T14:00:53.000Z",
+      "text": "Малфои такого позора не переживут😂\n212\n3\n39\n3 260\nПросмотры",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:26:34.002Z",
+      "metrics": {
+        "views": 3260,
+        "profile_visits": 43,
+        "follows": 0
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DfWH9PziFr2",
+      "url": "https://www.threads.com/@mirpottera/post/DfWH9PziFr2",
+      "at": "2026-11-05T04:00:44.000Z",
+      "text": "В \"Маленьком принце\" есть мужик, которому срочно нужен отпуск. Работает фонарщиком на крошечной планете. Раньше всё было",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:26:34.002Z",
+      "metrics": {
+        "views": 287,
+        "profile_visits": 0,
+        "follows": 0
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DfVQ-2JCWal",
+      "url": "https://www.threads.com/@mirpottera/post/DfVQ-2JCWal",
+      "at": "2026-11-04T20:00:21.000Z",
+      "text": "Почему Полумна Лавгуд лучшая? В конце Даров смерти Гарри только что победил Воланде Морта, а его уже замучили поздравлен",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:26:34.002Z",
+      "metrics": {
+        "views": 1288,
+        "profile_visits": 23,
+        "follows": 0
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DfUnvvOgDwO",
+      "url": "https://www.threads.com/@mirpottera/post/DfUnvvOgDwO",
+      "at": "2026-11-04T14:00:02.000Z",
+      "text": "У Флёр Делакур одна из самых трогательных историй любви в Поттериане. ❤️ После нападения Грейбека лицо Билла было страшн",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:26:34.002Z",
+      "metrics": {
+        "views": 480,
+        "profile_visits": 50,
+        "follows": 1
+      }
+    }
+  ]
+}

@@ -96,6 +96,33 @@ def run(zip_path,output,db_path):
             if counts[r['source_key']]>1:r['source_key']+=':'+hashlib.sha256(r['text'].encode()).hexdigest()[:20]
         if len({r['source_key'] for r in group})!=len(group):raise ValueError('Duplicate source records')
     db=memory.open_db(db_path)
+    # Enrich author replies separately. They never enter the publication table.
+    published_urls={r[0] for r in db.execute('SELECT url FROM posts WHERE url IS NOT NULL')}
+    reply_times={}
+    for reply in replies:
+        stamp=int(datetime.fromisoformat(reply['at']).timestamp())
+        reply_times.setdefault(stamp,[]).append(reply)
+    reply_updates=0
+    fresh_documents=[]
+    for path in (HERE/'acquisitions').glob('*.json'):
+        doc=json.loads(path.read_text('utf-8'))
+        if doc.get('source')=='threads_live':fresh_documents.append(doc)
+    for doc in sorted(fresh_documents,key=lambda d:d.get('acquired_at','')):
+        for incoming in doc.get('records',[]):
+            if not incoming.get('at') or not incoming.get('url') or incoming['url'] in published_urls:continue
+            stamp=int(datetime.fromisoformat(incoming['at'].replace('Z','+00:00')).timestamp())
+            text=memory.fold(incoming.get('text'))
+            if not text:continue
+            candidates=[r for t in range(stamp-2,stamp+3) for r in reply_times.get(t,[])
+                        if memory.fold(r['text']).startswith(text)]
+            if len(candidates)==1:
+                reply=candidates[0]
+                reply.update(url=incoming['url'],match_confidence=.97,
+                             match_basis='new live timestamp + text matched to export is_reply=true')
+                if incoming.get('metrics') is not None:
+                    reply.setdefault('metrics_history',[]).append({'observed_at':incoming.get('metrics_at',doc['acquired_at']),
+                                                                 'values':incoming['metrics']})
+                reply_updates+=1
     # Reconcile the independently read live sample by exact timestamp+normalized text,
     # never by an arbitrary old publication ID or legacy source.
     for r in posts:
@@ -107,6 +134,7 @@ def run(zip_path,output,db_path):
                          'Reply-parent relationships unavailable; do not infer continuation from proximity'],
          'records':sorted(posts+[r for r in drafts if r['status']=='scheduled'],key=lambda r:(r['at'] or '',r['source_key']))}
     memory.ingest(db,doc)
+    with db:db.execute("INSERT OR REPLACE INTO state VALUES('official_archive_sha',?)",(archive_sha,))
     active_dict=dictionary()
     with db:
         for item in active_dict:
@@ -117,16 +145,26 @@ def run(zip_path,output,db_path):
     topics={}
     visual_path=HERE/'visual_annotations.json'
     visual=json.loads(visual_path.read_text('utf-8')) if visual_path.exists() else {}
+    same_text=Counter(memory.fold(r['text']) for r in db.execute('SELECT text FROM posts') if memory.fold(r['text']))
     for r in db.execute('SELECT * FROM posts').fetchall():
         note=visual.get(r['source_key'])
         a=classify((r['text'] or '')+' '+(note['description'] if note else ''),r['format'])
+        previous=json.loads(r['annotations'])
+        for field in ('insights_url','threads_shortcode','weak_result','manual_override'):
+            if field in previous:a[field]=previous[field]
+        if r['url'] and '/@mirpottera/post/' in r['url']:
+            a['threads_shortcode']=r['url'].split('/post/')[-1].split('?')[0]
+        a['content_fingerprint']=memory.content_fingerprint(r)
         if note:a['visual_annotation']=note
         videos=[m['sha256'] for m in json.loads(r['media']) if m.get('type')=='video']
         a['video_ids']=videos
         a['video_id']=videos[0] if videos else None
         a['content_unknown']=not bool((r['text'] or '').strip()) and not note
         if not a['episode']:
-            a['episode']='unreviewed-'+hashlib.sha256(r['source_key'].encode()).hexdigest()[:16]
+            literal=memory.fold(r['text'])
+            a['episode']=('literal-'+hashlib.sha256(literal.encode()).hexdigest()[:16]
+                          if literal and same_text[literal]>1 else
+                          'unreviewed-'+hashlib.sha256(r['source_key'].encode()).hexdigest()[:16])
             with db:db.execute('INSERT OR IGNORE INTO episodes VALUES(?,?,?)',(a['episode'],a['summary'],'[]'))
         memory.annotate(db,r['number'],a)
         topics.setdefault(a['episode'],{'id':a['episode'],'label':a['summary'],'posts':[],
@@ -138,22 +176,34 @@ def run(zip_path,output,db_path):
     write_rows(output/'posts.jsonl',[r for r in result_posts if r['status']=='published'])
     write_rows(output/'scheduled.jsonl',[r for r in result_posts if r['status']=='scheduled'])
     write_rows(output/'replies.jsonl',replies)
+    for draft in drafts:
+        current=db.execute('SELECT number,status FROM posts WHERE source_key=?',(draft['source_key'],)).fetchone()
+        if current:draft.update(current_status=current['status'],publication_number=current['number'])
     write_rows(output/'drafts.jsonl',drafts)
     write_rows(output/'media.jsonl',sorted(media.values(),key=lambda m:m['path_in_export']))
     write_rows(output/'metrics.jsonl',[dict(r) for r in db.execute('SELECT * FROM metrics')])
+    for table in ('revisions','repeats','post_sources','match_audit'):
+        write_rows(output/(table+'.jsonl'),[dict(r) for r in db.execute('SELECT * FROM '+table)])
     write_rows(output/'topics.jsonl',list(topics.values()))
     write_rows(output/'hex_index.jsonl',[memory.card(db,r) for r in db.execute('SELECT * FROM posts ORDER BY number')])
     used={(k,c) for r in db.execute('SELECT annotations FROM posts') for k,v in json.loads(r[0])['codes'].items() for c in v}
     (output/'dictionary.json').write_text(json.dumps([x for x in active_dict if (x['category'],x['code']) in used],ensure_ascii=False,indent=2),encoding='utf-8')
-    report={'source_sha256':archive_sha,'source_bytes':Path(zip_path).stat().st_size,'posts':len(posts),'replies':len(replies),
+    report={'source_sha256':archive_sha,'source_filename':Path(zip_path).name,'source_bytes':Path(zip_path).stat().st_size,'posts':len(posts),'replies':len(replies),
             'draft_records':len(drafts),'scheduled':sum(r['status']=='scheduled' for r in drafts),'media':len(media),'missing_media':missing,
             'db_posts_including_scheduled':len(result_posts),'classified':len(result_posts),'topics':len(topics),
+            'current_published':sum(r['status']=='published' for r in result_posts),
+            'current_scheduled':sum(r['status']=='scheduled' for r in result_posts),
             'recognized_episode_records':sum(not r['annotations']['episode'].startswith('unreviewed-') for r in result_posts),
             'empty_text_records':sum(not bool(r['text']) for r in result_posts),
             'format_only_records':sum(set(r['annotations']['codes'])=={'format'} for r in result_posts),
+            'original_urls':sum(bool(r['url']) for r in result_posts),
+            'insights_urls':sum(bool(r['annotations'].get('insights_url')) for r in result_posts),
+            'known_views':sum(r['metrics'] is not None and r['metrics'].get('views') is not None for r in result_posts),
+            'replies_with_recovered_urls':sum(bool(r['url']) for r in replies),
             'history_complete':False,'reply_parents_known':0,'unresolved_archived_records':len(next(iter(archived.values()))),
             'range_utc':[min(r['at'] for r in posts),max(r['at'] for r in posts)],'limitations':doc['limitations']}
     (output/'import-report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
+    (output/'retests.json').write_text(json.dumps(memory.retest_queue(db),ensure_ascii=False,indent=2),encoding='utf-8')
     db.close()
     return report
 

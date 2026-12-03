@@ -177,7 +177,7 @@
     "category": "characters",
     "code": "BIN",
     "label": "Биннс",
-    "pattern": "биннс"
+    "pattern": "бинн?с"
   },
   {
     "category": "characters",

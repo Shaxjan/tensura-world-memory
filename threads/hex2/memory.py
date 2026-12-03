@@ -32,6 +32,10 @@ def tokens(text):
     return {w[:max(4, len(w)-2)] for w in fold(text).split() if len(w) > 2 and w not in stop}
 
 
+def content_fingerprint(row):
+    return hashlib.sha256(json.dumps([row['text'],row['format'],json.loads(row['media'])],sort_keys=True).encode()).hexdigest()
+
+
 def open_db(path):
     db = sqlite3.connect(path)
     db.row_factory = sqlite3.Row
@@ -62,14 +66,17 @@ def open_db(path):
         UNIQUE(original, attempt), CHECK(number != original), CHECK(attempt > 0));
       CREATE TABLE IF NOT EXISTS state(key TEXT PRIMARY KEY, value TEXT);
       CREATE TABLE IF NOT EXISTS post_sources(number INTEGER PRIMARY KEY REFERENCES posts(number), acquired_at TEXT NOT NULL);
+      CREATE TABLE IF NOT EXISTS match_audit(acquired_at TEXT, report TEXT, UNIQUE(acquired_at,report));
     ''')
     return db
 
 
 def ingest(db, document):
     required = ('source', 'acquired_at', 'records')
-    if any(k not in document for k in required) or document['source'] not in ('threads_live', 'meta_export'):
+    if any(k not in document for k in required) or document['source'] not in ('threads_live', 'meta_export','editorial_confirmation'):
         raise ValueError('Only new Threads/Meta acquisitions are accepted')
+    if document['source']=='editorial_confirmation' and document.get('confirmed_by_user') is not True:
+        raise ValueError('Editorial registration requires explicit user confirmation')
     acquired=datetime.fromisoformat(document['acquired_at'].replace('Z', '+00:00'))
     if acquired.tzinfo is None:raise ValueError('Acquisition must include timezone')
     rows = document['records']
@@ -151,16 +158,36 @@ def annotate(db, number, annotation):
             raise ValueError('Unknown publication number')
 
 
+def latest_metrics(db, number):
+    values={};times={};latest=None
+    for r in db.execute('SELECT observed_at,payload FROM metrics WHERE number=? ORDER BY datetime(observed_at) DESC,rowid DESC',(number,)):
+        if latest is None:latest=r['observed_at']
+        for key,value in json.loads(r['payload']).items():
+            if key not in values or values[key] is None:
+                values[key]=value
+                if value is not None:times[key]=r['observed_at']
+    return (values if latest else None),times,latest
+
+
 def card(db, row, full=False):
     a = json.loads(row['annotations'])
-    m = db.execute('SELECT observed_at,payload FROM metrics WHERE number=? ORDER BY observed_at DESC LIMIT 1',
-                   (row['number'],)).fetchone()
+    values,metric_times,latest=latest_metrics(db,row['number'])
     blocks = ['-'.join(v) for v in a.get('codes', {}).values() if v]
     out = {'number': row['number'], 'hex': ' | '.join(blocks) + f" — {row['number']:05d}",
-           'episode': a.get('episode'), 'date': row['at'], 'status': row['status'], 'url': row['url'],
-           'summary': a.get('summary'), 'metrics': json.loads(m['payload']) if m else None,
-           'metrics_at': m['observed_at'] if m else None}
+           'episode': a.get('episode'), 'date': row['at'], 'status': row['status'], 'url': row['url'] or a.get('insights_url'),
+           'url_kind':'original' if row['url'] else 'insights' if a.get('insights_url') else None,
+           'summary': a.get('summary')[:180] if a.get('summary') else None,
+           'metrics':{k:v for k,v in values.items() if k in ('views','likes','follows')} if values else None,
+           'metrics_at':latest,'views_observed_at':metric_times.get('views')}
+    repeat=db.execute('SELECT * FROM repeats WHERE number=?',(row['number'],)).fetchone()
+    if repeat:out['repeat']=dict(repeat)
     if full:
+        out['url']=row['url']
+        out['insights_url']=a.get('insights_url')
+        out['threads_shortcode']=a.get('threads_shortcode')
+        out['metrics']=values
+        out['metric_observed_at']=metric_times
+        out['repeat']=dict(repeat) if repeat else {'original':row['number'],'attempt':0,'hex_r':'R0'}
         out.update(text=row['text'], media=json.loads(row['media']), threads_id=row['threads_id'],
                    metrics_history=[dict(x) for x in db.execute('SELECT * FROM metrics WHERE number=?', (row['number'],))])
     return out
@@ -173,6 +200,8 @@ def search(db, idea, limit=10):
     limit = min(10, max(1, int(limit)))
     text = idea.get('text', '')
     q = tokens(text)
+    from semantic import rank
+    semantic_scores,semantic_status=rank(db,text)
     ranked = []
     for r in db.execute("SELECT * FROM posts WHERE status != 'cancelled'"):
         a = json.loads(r['annotations'])
@@ -183,15 +212,32 @@ def search(db, idea, limit=10):
         matches = sum(len(set(v) & set(a.get('codes', {}).get(k, [])))
                       for k, v in idea.get('codes', {}).items() if k != 'format')
         exact = bool(fold(text) and fold(text) == fold(r['text']))
-        score = 1000 * same_episode + 500 * exact + 20 * matches + 100 * overlap
-        if same_episode or exact or matches or overlap >= 0.12:
-            ranked.append((score, r, same_episode, exact, overlap))
+        semantic_score=semantic_scores.get(r['number'],0)
+        score = 1000 * same_episode + 500 * exact + 20 * matches + 100 * overlap + 150*max(0,semantic_score)
+        if same_episode or exact or matches or overlap >= 0.12 or semantic_score>=.6:
+            ranked.append((score, r, same_episode, exact, overlap,semantic_score))
     ranked.sort(key=lambda x: (-x[0], x[1]['number']))
     coverage = db.execute("SELECT value FROM state WHERE key='coverage'").fetchone()
+    result_matches=[dict(card(db,r),kind='publication',score=round(s,2),same_episode=e,exact=x,
+                        lexical_similarity=round(o,3),semantic_similarity=round(v,3)) for s,r,e,x,o,v in ranked[:limit]]
+    from semantic import reply_rows
+    replies=reply_rows(db)
+    for r in replies:
+        rt=tokens(r['text']);overlap=len(q & rt)/max(1,len(q | rt))
+        score=semantic_scores.get(r['number'],0)
+        exact=bool(fold(text) and fold(text)==fold(r['text']))
+        if exact or score>=.6 or overlap>=.18:
+            result_matches.append({'kind':'reply_evidence','number':None,'reply_key':r['source_key'],
+                'parent_number':r.get('parent_post'),'episode':None,'summary':r['text'][:180],
+                'date':r['at'],'url':r.get('url'),'same_episode':False,'exact':exact,
+                'semantic_similarity':round(score,3),'lexical_similarity':round(overlap,3),
+                'score':round(400*exact+120*max(0,score)+50*overlap,2),
+                'warning':'Author reply, not an independent publication; parent not verified.'})
+    result_matches.sort(key=lambda r:-r['score'])
     return {'coverage_known': bool(coverage), 'searched': db.execute('SELECT count(*) FROM posts').fetchone()[0],
-            'matches': [dict(card(db, r), score=round(s, 2), same_episode=e, exact=x,
-                             lexical_similarity=round(o, 3)) for s, r, e, x, o in ranked[:limit]],
-            'warning': 'Lexical ranking requires editorial semantic review; it cannot guarantee paraphrase recall.'}
+            'searched_replies':len(replies),'matches':result_matches[:limit],
+            'semantic_status':semantic_status,
+            'warning': 'Candidate similarity is not proof of duplicate content; unknown coverage prevents a uniqueness guarantee.'}
 
 
 def check(db, idea, at=None, policy=None):
@@ -204,7 +250,8 @@ def check(db, idea, at=None, policy=None):
     for r in db.execute("SELECT * FROM posts WHERE status IN ('published','scheduled','planned')"):
         a = json.loads(r['annotations'])
         age = abs((at - datetime.fromisoformat(r['at'].replace('Z', '+00:00'))).total_seconds()) / 86400 if r['at'] else None
-        same_episode = bool(idea.get('episode') and a.get('episode') == idea['episode'])
+        same_episode = bool(set(idea.get('episodes',[])+([idea['episode']] if idea.get('episode') else [])) &
+                            set(a.get('episodes',[])+([a['episode']] if a.get('episode') else [])))
         query_videos=set(idea.get('video_ids',[])+([idea['video_id']] if idea.get('video_id') else []))
         record_videos=set(a.get('video_ids',[])+([a['video_id']] if a.get('video_id') else []))
         video = bool(query_videos & record_videos)
@@ -255,10 +302,10 @@ def retest_queue(db, at=None, policy=None):
         m = db.execute('SELECT * FROM metrics WHERE number=? ORDER BY observed_at DESC LIMIT 1', (r['number'],)).fetchone()
         if not m:
             continue
-        values = json.loads(m['payload'])
+        values,metric_times,_ = latest_metrics(db,r['number'])
         views = values.get('views')
         published = datetime.fromisoformat(r['at'].replace('Z', '+00:00'))
-        measured = datetime.fromisoformat(m['observed_at'].replace('Z', '+00:00'))
+        measured = datetime.fromisoformat(metric_times.get('views',m['observed_at']).replace('Z', '+00:00'))
         exposure = (measured - published).total_seconds() / 86400
         if views is None or exposure < 3:
             continue
@@ -291,10 +338,54 @@ def retest_queue(db, at=None, policy=None):
     return out
 
 
-def serve(db_path, port):
+def serve(db_path, port, source_zip=None):
     class Handler(BaseHTTPRequestHandler):
+        def do_POST(self):
+            if self.path!='/intake':self.send_error(404);return
+            allowed={f'http://127.0.0.1:{port}',f'http://localhost:{port}'}
+            if self.headers.get('Origin') not in allowed|{None}:self.send_error(403);return
+            length=int(self.headers.get('Content-Length','0'))
+            if length<1 or length>5_000_000:self.send_error(413);return
+            try:
+                raw=self.rfile.read(length).decode('utf-8')
+                payload=parse_qs(raw).get('payload',[''])[0]
+                document=json.loads(payload)
+                from sync import reconcile
+                for r in document['records']:
+                    u=urlparse(r.get('url') or r.get('observed_insights_url',''))
+                    if u.hostname not in ('www.threads.com','threads.com') or not (u.path.startswith('/@mirpottera/post/') or
+                            document.get('account')=='mirpottera' and u.path.startswith('/insights/post/')):
+                        raise ValueError('Only observed mirpottera post URLs accepted')
+                with open_db(db_path) as db:report=reconcile(db,document,persist=True)
+                digest=hashlib.sha256(payload.encode()).hexdigest()[:20]
+                directory=HERE/'acquisitions';directory.mkdir(exist_ok=True)
+                (directory/f'threads-live-{digest}.json').write_text(json.dumps(document,ensure_ascii=False,indent=2),encoding='utf-8')
+                result={'accepted':sum(r.get('accepted') is True for r in report),'review':sum(r.get('accepted') is False for r in report),'matches':report}
+                body=json.dumps(result).encode();self.send_response(200)
+                self.send_header('Content-Type','application/json');self.end_headers();self.wfile.write(body)
+            except (ValueError,KeyError) as e:
+                self.send_error(400,str(e))
         def do_GET(self):
             q = urlparse(self.path); args = parse_qs(q.query)
+            if re.fullmatch('/media/[a-f0-9]{64}',q.path):
+                import zipfile,mimetypes
+                report=HERE/'data/import-report.json'
+                info=json.loads(report.read_text('utf-8')) if report.exists() else {}
+                archive=Path(source_zip) if source_zip else Path.home()/'Downloads'/info.get('source_filename','missing-source.zip')
+                entry=next((json.loads(line) for line in (HERE/'data/media.jsonl').read_text('utf-8').splitlines()
+                            if json.loads(line).get('sha256')==q.path.split('/')[-1]),None)
+                if not entry:self.send_error(404);return
+                if not archive.is_file():self.send_error(503,'Official source ZIP unavailable');return
+                with zipfile.ZipFile(archive) as z:
+                    member=entry['path_in_export'];size=z.getinfo(member).file_size
+                    self.send_response(200);self.send_header('Content-Type',mimetypes.guess_type(member)[0] or 'application/octet-stream')
+                    self.send_header('Content-Length',str(size));self.end_headers()
+                    with z.open(member) as f:
+                        while chunk:=f.read(65536):self.wfile.write(chunk)
+                return
+            if q.path=='/intake':
+                body=b'<!doctype html><meta charset="utf-8"><title>HEX live intake</title><h1>Import authorized Threads snapshot</h1><form method="post"><label>JSON snapshot<textarea name="payload" rows="18" cols="100"></textarea></label><button type="submit">Import snapshot</button></form>'
+                self.send_response(200);self.send_header('Content-Type','text/html; charset=utf-8');self.end_headers();self.wfile.write(body);return
             with open_db(db_path) as db:
                 if q.path == '/search':
                     result = search(db, {'text': args.get('q', [''])[0], 'episode': args.get('episode', [None])[0]})
@@ -314,6 +405,15 @@ def serve(db_path, port):
                 elif q.path == '/status':
                     report=HERE/'data/import-report.json'
                     result=json.loads(report.read_text('utf-8')) if report.exists() else {'error':'not imported'}
+                elif q.path == '/dictionary':
+                    code=args.get('code',[None])[0];category=args.get('category',[None])[0]
+                    result=[dict(r) for r in db.execute('SELECT category,code,label FROM dictionary WHERE (? IS NULL OR code=?) AND (? IS NULL OR category=?) LIMIT 10',(code,code,category,category))]
+                elif q.path == '/replies':
+                    from semantic import reply_rows
+                    key=args.get('key',[''])[0]
+                    result=next((r for r in reply_rows(db) if r['source_key']==key),{'error':'not found'})
+                    result={k:v for k,v in result.items() if k not in ('number','annotations')}
+                    result['kind']='reply'
                 elif re.fullmatch('/posts/\d+', q.path):
                     row = db.execute('SELECT * FROM posts WHERE number=?', (int(q.path.split('/')[-1]),)).fetchone()
                     result = card(db, row, full=True) if row else {'error': 'not found'}
@@ -334,11 +434,13 @@ if __name__ == '__main__':
     imp = sub.add_parser('import'); imp.add_argument('document')
     s = sub.add_parser('search'); s.add_argument('text')
     c = sub.add_parser('check'); c.add_argument('text')
-    web = sub.add_parser('serve'); web.add_argument('--port', type=int, default=8765)
+    web = sub.add_parser('serve'); web.add_argument('--port', type=int, default=8765);web.add_argument('--source-zip')
+    rep=sub.add_parser('repeat');rep.add_argument('number',type=int);rep.add_argument('original',type=int);rep.add_argument('reason');rep.add_argument('--changes',default='[]')
     args = parser.parse_args()
     if args.command == 'serve':
-        serve(args.db, args.port)
+        serve(args.db, args.port,args.source_zip)
     else:
         with open_db(args.db) as db:
-            result = ingest(db, json.loads(Path(args.document).read_text('utf-8'))) if args.command == 'import' else (search if args.command == 'search' else check)(db, {'text': args.text})
+            if args.command=='repeat':result=register_repeat(db,args.number,args.original,args.reason,json.loads(args.changes))
+            else:result = ingest(db, json.loads(Path(args.document).read_text('utf-8'))) if args.command == 'import' else (search if args.command == 'search' else check)(db, {'text': args.text})
             print(json.dumps(result, ensure_ascii=False))
