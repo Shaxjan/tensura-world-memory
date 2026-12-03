@@ -1,0 +1,27 @@
+{
+  "source_sha256": "699924f13f812b1229930aaa20315ee37b2ff894c876e70fd4837cfe26f6efbb",
+  "source_bytes": 609141286,
+  "posts": 598,
+  "replies": 1560,
+  "draft_records": 21,
+  "scheduled": 21,
+  "media": 1022,
+  "missing_media": [],
+  "db_posts_including_scheduled": 619,
+  "classified": 619,
+  "topics": 600,
+  "recognized_episode_records": 37,
+  "empty_text_records": 7,
+  "format_only_records": 0,
+  "history_complete": false,
+  "reply_parents_known": 0,
+  "unresolved_archived_records": 2,
+  "range_utc": [
+    "2026-06-28T05:53:46+00:00",
+    "2026-12-03T08:00:50+00:00"
+  ],
+  "limitations": [
+    "Full account coverage unproven; URLs, numeric post IDs and metrics missing in export",
+    "Reply-parent relationships unavailable; do not infer continuation from proximity"
+  ]
+}

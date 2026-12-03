@@ -1,0 +1,164 @@
+"""Import only publication-related fields from an immutable official Meta ZIP."""
+import argparse
+import hashlib
+import json
+import sqlite3
+import zipfile
+from collections import Counter
+from datetime import datetime, timezone
+from pathlib import Path
+import memory
+from catalog import dictionary, classify, EPISODES
+
+HERE=Path(__file__).resolve().parent
+
+
+def repair(value):
+    if not isinstance(value,str):return value
+    try:
+        candidate=value.encode('latin1').decode('utf-8')
+        return candidate
+    except (UnicodeEncodeError,UnicodeDecodeError):return value
+
+
+def iso(timestamp):
+    return datetime.fromtimestamp(timestamp,timezone.utc).isoformat() if timestamp else None
+
+
+def write_rows(path,rows):
+    path.parent.mkdir(parents=True,exist_ok=True)
+    tmp=path.with_suffix(path.suffix+'.tmp')
+    tmp.write_text(''.join(json.dumps(r,ensure_ascii=False,separators=(',',':'))+'\n' for r in rows),encoding='utf-8')
+    tmp.replace(path)
+
+
+def run(zip_path,output,db_path):
+    output=Path(output); output.mkdir(parents=True,exist_ok=True)
+    with open(zip_path,'rb') as f: archive_sha=hashlib.file_digest(f,'sha256').hexdigest()
+    acquired_at=iso(Path(zip_path).stat().st_mtime)
+    posts=[];replies=[];drafts=[];media={};missing=[]
+    with zipfile.ZipFile(zip_path) as z:
+        if z.testzip():raise ValueError('Corrupt archive')
+        profile=json.loads(z.read('threads/personal_information.json'))
+        def find_username(x):
+            if isinstance(x,dict):
+                if 'Username' in x:return x['Username'].get('value')
+                for v in x.values():
+                    result=find_username(v)
+                    if result:return result
+            elif isinstance(x,list):
+                for v in x:
+                    result=find_username(v)
+                    if result:return result
+        if find_username(profile)!='mirpottera':raise ValueError('Unexpected account')
+        rows=json.loads(z.read('threads/threads_and_replies.json'))['text_post_app_text_posts']
+        for r in rows:
+            parts=r.get('media',[])
+            flags={p.get('text_app_post',{}).get('is_reply') for p in parts}
+            if flags not in ({True},{False}):raise ValueError('Mixed or missing reply flag')
+            texts=list(dict.fromkeys(repair(p.get('title','')) for p in [r]+parts if p.get('title')))
+            timestamp=min(p['creation_timestamp'] for p in parts)
+            related=[]
+            for p in parts:
+                uri=p.get('uri')
+                if not uri:continue
+                if uri not in z.namelist():missing.append(uri);continue
+                if uri not in media:
+                    with z.open(uri) as f:digest=hashlib.file_digest(f,'sha256').hexdigest()
+                    media[uri]={'path_in_export':uri,'sha256':digest,'bytes':z.getinfo(uri).file_size,
+                                'type':'video' if uri.endswith('.mp4') else 'image'}
+                related.append(media[uri])
+            fmt='VID' if any(m['type']=='video' for m in related) else 'CAR' if len(related)>1 else 'IMG' if related else 'TXT'
+            text='\n\n'.join(texts)
+            key=f"meta:{'reply' if flags=={True} else 'post'}:{timestamp}"
+            record={'source_key':key,'threads_id':None,'url':None,'at':iso(r.get('creation_timestamp') or timestamp),'text':text,
+                    'status':'published','format':fmt,'media':related,'metrics':None,
+                    'source':{'archive_sha256':archive_sha,'file':'threads/threads_and_replies.json'},
+                    'parent_post':None,'parent_confidence':None,
+                    'media_creation_timestamp':iso(timestamp)}
+            (replies if flags=={True} else posts).append(record)
+        for r in json.loads(z.read('threads/your_drafts.json')):
+            labels={x.get('label'):x for x in r.get('label_values',[]) if x.get('label')}
+            text=repair(labels.get('Text',{}).get('value',''))
+            scheduled=labels.get('Publish status',{}).get('value')=='Scheduled'
+            stamp=labels.get('Scheduled publish time',{}).get('timestamp_value')
+            key='meta:scheduled:'+str(stamp) if scheduled and stamp else 'meta:draft:'+hashlib.sha256(text.encode()).hexdigest()[:20]
+            record={'source_key':key,'threads_id':None,'url':None,'at':iso(stamp),'text':text,
+                    'status':'scheduled' if scheduled else 'draft','format':'TXT','media':[],
+                    'metrics':None,'media_completeness':'unknown',
+                    'source':{'archive_sha256':archive_sha,'file':'threads/your_drafts.json'}}
+            drafts.append(record)
+        archived=json.loads(z.read('threads/archived_threads.json'))
+    # Timestamp collisions are never silently merged.
+    for group in (posts,replies,drafts):
+        counts=Counter(r['source_key'] for r in group)
+        for r in group:
+            if counts[r['source_key']]>1:r['source_key']+=':'+hashlib.sha256(r['text'].encode()).hexdigest()[:20]
+        if len({r['source_key'] for r in group})!=len(group):raise ValueError('Duplicate source records')
+    db=memory.open_db(db_path)
+    # Reconcile the independently read live sample by exact timestamp+normalized text,
+    # never by an arbitrary old publication ID or legacy source.
+    for r in posts:
+        same=db.execute('SELECT * FROM posts WHERE datetime(at)=datetime(?)',(r['at'],)).fetchall()
+        for old in same:
+            if memory.fold(old['text'])==memory.fold(r['text']):r['source_key']=old['source_key'];break
+    doc={'source':'meta_export','acquired_at':acquired_at,'complete':False,
+         'limitations':['Full account coverage unproven; URLs, numeric post IDs and metrics missing in export',
+                         'Reply-parent relationships unavailable; do not infer continuation from proximity'],
+         'records':sorted(posts+[r for r in drafts if r['status']=='scheduled'],key=lambda r:(r['at'] or '',r['source_key']))}
+    memory.ingest(db,doc)
+    active_dict=dictionary()
+    with db:
+        for item in active_dict:
+            old=db.execute('SELECT label FROM dictionary WHERE category=? AND code=?',(item['category'],item['code'])).fetchone()
+            if old and old['label']!=item['label']:raise ValueError('Conflicting HEX code')
+            db.execute('INSERT OR IGNORE INTO dictionary VALUES(?,?,?,?)',(item['category'],item['code'],item['label'],'[]'))
+        for eid,label,patterns in EPISODES:db.execute('INSERT OR IGNORE INTO episodes VALUES(?,?,?)',(eid,label,json.dumps(patterns)))
+    topics={}
+    visual_path=HERE/'visual_annotations.json'
+    visual=json.loads(visual_path.read_text('utf-8')) if visual_path.exists() else {}
+    for r in db.execute('SELECT * FROM posts').fetchall():
+        note=visual.get(r['source_key'])
+        a=classify((r['text'] or '')+' '+(note['description'] if note else ''),r['format'])
+        if note:a['visual_annotation']=note
+        videos=[m['sha256'] for m in json.loads(r['media']) if m.get('type')=='video']
+        a['video_ids']=videos
+        a['video_id']=videos[0] if videos else None
+        a['content_unknown']=not bool((r['text'] or '').strip()) and not note
+        if not a['episode']:
+            a['episode']='unreviewed-'+hashlib.sha256(r['source_key'].encode()).hexdigest()[:16]
+            with db:db.execute('INSERT OR IGNORE INTO episodes VALUES(?,?,?)',(a['episode'],a['summary'],'[]'))
+        memory.annotate(db,r['number'],a)
+        topics.setdefault(a['episode'],{'id':a['episode'],'label':a['summary'],'posts':[],
+                                       'review_required':a['episode'].startswith('unreviewed-')})['posts'].append(r['number'])
+    result_posts=[]
+    for r in db.execute('SELECT * FROM posts ORDER BY number'):
+        out=memory.card(db,r,True); out['source_key']=r['source_key'];out['annotations']=json.loads(r['annotations'])
+        result_posts.append(out)
+    write_rows(output/'posts.jsonl',[r for r in result_posts if r['status']=='published'])
+    write_rows(output/'scheduled.jsonl',[r for r in result_posts if r['status']=='scheduled'])
+    write_rows(output/'replies.jsonl',replies)
+    write_rows(output/'drafts.jsonl',drafts)
+    write_rows(output/'media.jsonl',sorted(media.values(),key=lambda m:m['path_in_export']))
+    write_rows(output/'metrics.jsonl',[dict(r) for r in db.execute('SELECT * FROM metrics')])
+    write_rows(output/'topics.jsonl',list(topics.values()))
+    write_rows(output/'hex_index.jsonl',[memory.card(db,r) for r in db.execute('SELECT * FROM posts ORDER BY number')])
+    used={(k,c) for r in db.execute('SELECT annotations FROM posts') for k,v in json.loads(r[0])['codes'].items() for c in v}
+    (output/'dictionary.json').write_text(json.dumps([x for x in active_dict if (x['category'],x['code']) in used],ensure_ascii=False,indent=2),encoding='utf-8')
+    report={'source_sha256':archive_sha,'source_bytes':Path(zip_path).stat().st_size,'posts':len(posts),'replies':len(replies),
+            'draft_records':len(drafts),'scheduled':sum(r['status']=='scheduled' for r in drafts),'media':len(media),'missing_media':missing,
+            'db_posts_including_scheduled':len(result_posts),'classified':len(result_posts),'topics':len(topics),
+            'recognized_episode_records':sum(not r['annotations']['episode'].startswith('unreviewed-') for r in result_posts),
+            'empty_text_records':sum(not bool(r['text']) for r in result_posts),
+            'format_only_records':sum(set(r['annotations']['codes'])=={'format'} for r in result_posts),
+            'history_complete':False,'reply_parents_known':0,'unresolved_archived_records':len(next(iter(archived.values()))),
+            'range_utc':[min(r['at'] for r in posts),max(r['at'] for r in posts)],'limitations':doc['limitations']}
+    (output/'import-report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
+    db.close()
+    return report
+
+
+if __name__=='__main__':
+    p=argparse.ArgumentParser();p.add_argument('zip');p.add_argument('--output',default=str(HERE/'data'))
+    p.add_argument('--db',default=str(HERE/'memory.sqlite'));a=p.parse_args()
+    print(json.dumps(run(a.zip,a.output,a.db),ensure_ascii=False))

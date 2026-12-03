@@ -1,0 +1,104 @@
+{
+  "acceptance": "PASS for imported corpus and covered episode rules; editorial review still required",
+  "imported_published": 598,
+  "scheduled": 21,
+  "searched_records": 619,
+  "unreviewed_topics": 582,
+  "missing_metrics_records": 618,
+  "semantic_examples": [
+    {
+      "query": "Молли видит боггарта и боится за детей",
+      "numbers": [
+        112,
+        584,
+        111,
+        435,
+        537,
+        605,
+        541,
+        446,
+        480,
+        416
+      ],
+      "payload_bytes": 7473,
+      "approx_tokens_chars_div_3": 1859
+    },
+    {
+      "query": "Биннс после смерти продолжает вести уроки",
+      "numbers": [
+        548,
+        234,
+        500,
+        121,
+        160,
+        514,
+        580,
+        331,
+        90,
+        436
+      ],
+      "payload_bytes": 7518,
+      "approx_tokens_chars_div_3": 1878
+    },
+    {
+      "query": "Сириус зеркало Гарри",
+      "numbers": [
+        576,
+        395,
+        304,
+        412,
+        379,
+        22,
+        148,
+        163,
+        156,
+        178
+      ],
+      "payload_bytes": 7343,
+      "approx_tokens_chars_div_3": 1846
+    },
+    {
+      "query": "Регулус крестраж пещера",
+      "numbers": [
+        583,
+        64,
+        123,
+        232,
+        617,
+        337,
+        212,
+        100,
+        191,
+        207
+      ],
+      "payload_bytes": 7545,
+      "approx_tokens_chars_div_3": 1888
+    },
+    {
+      "query": "Гермиона логика бутылочки загадка Снегга",
+      "numbers": [
+        616,
+        406,
+        547,
+        619,
+        409,
+        412,
+        62,
+        498,
+        439,
+        138
+      ],
+      "payload_bytes": 7636,
+      "approx_tokens_chars_div_3": 1922
+    }
+  ],
+  "median_search_ms": 56.5,
+  "max_search_ms": 69.93,
+  "full_published_text_bytes": 333762,
+  "full_text_approx_tokens_chars_div_3": 61329,
+  "typical_card_approx_tokens": 1878,
+  "approx_token_reduction_percent": 96.94,
+  "token_estimate_method": "Unicode characters / 3; approximate, not a model tokenizer",
+  "history_complete": false,
+  "publication_numbers_sha256": "4d6c25eb72b143a91467e73fff3dd85e86dd61b94f2c6d16bde105eec213d6fb"
+}

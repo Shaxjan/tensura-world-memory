@@ -1,0 +1,31 @@
+{
+  "source": "threads_live",
+  "acquired_at": "2026-12-03T16:03:34.575213+00:00",
+  "complete": false,
+  "limitations": [
+    "Numeric Threads ID unavailable in visible page metadata; canonical URL verified",
+    "Views, likes, profile visits and follows independently read from authenticated Threads insights; other metrics remain unknown"
+  ],
+  "records": [
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DgepsPcjkMe",
+      "threads_id": null,
+      "url": "https://www.threads.com/@mirpottera/post/DgepsPcjkMe",
+      "at": "2026-12-03T08:00:50.000Z",
+      "status": "published",
+      "format": "VID",
+      "text": "На съёмках первого «Гарри Поттера» Эмма Уотсон настолько хорошо знала сценарий, что иногда беззвучно повторяла реплики других актёров.\n\nПрисмотритесь к Гермионе в этих кадрах 😁\n\nРоль ей досталась удивительно подходящая.",
+      "metrics": {
+        "likes": 9,
+        "views": 259,
+        "replies": null,
+        "reposts": null,
+        "shares": null,
+        "follows": 0,
+        "profile_visits": 0
+      },
+      "metrics_at": "2026-12-03T16:03:34.575213+00:00",
+      "media": []
+    }
+  ]
+}
