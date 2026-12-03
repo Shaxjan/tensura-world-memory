@@ -1,0 +1,57 @@
+{
+  "browser": "Codex in-app browser",
+  "method": "UI navigation and rendered JSON reads via cua_repl; no Python HTTP client",
+  "connector": {
+    "name": "Mir Pottera Chrome",
+    "list_pages_attempts": 2,
+    "result": "429 before tabs; not verified",
+    "fallback": "User directed use of built-in browser"
+  },
+  "routes": [
+    {
+      "path": "/recent",
+      "pass": true,
+      "published": 5,
+      "scheduled": 5
+    },
+    {
+      "path": "/search?q=Луна потолок друзья",
+      "pass": true,
+      "searched": 619,
+      "first_number": 421
+    },
+    {
+      "path": "/check?q=Литературный эксперимент: боггарт Молли сам испугался матери и попросился в отпуск",
+      "pass": true,
+      "result": "REC",
+      "plot_repeat": false,
+      "cadence_only": true
+    },
+    {
+      "path": "/ideas",
+      "pass": true,
+      "items": 10,
+      "first_audit": "new_angle_candidate"
+    },
+    {
+      "path": "/retests",
+      "pass": true,
+      "items": 10
+    }
+  ],
+  "scheduled_ui": {
+    "observed_cards": 20,
+    "accepted": 20,
+    "review": 0,
+    "new_records": 0,
+    "confidence": 0.99,
+    "existing_numbers_preserved": true
+  },
+  "metrics": {
+    "pages_read": 20,
+    "accepted": 20,
+    "known_views_before": 268,
+    "known_views_after": 285,
+    "newly_known": 17
+  }
+}

@@ -143,6 +143,8 @@ def run(zip_path,output,db_path):
             db.execute('INSERT OR IGNORE INTO dictionary VALUES(?,?,?,?)',(item['category'],item['code'],item['label'],'[]'))
         for eid,label,patterns in EPISODES:db.execute('INSERT OR IGNORE INTO episodes VALUES(?,?,?)',(eid,label,json.dumps(patterns)))
     topics={}
+    import curation
+    curation.register(db)
     visual_path=HERE/'visual_annotations.json'
     visual=json.loads(visual_path.read_text('utf-8')) if visual_path.exists() else {}
     same_text=Counter(memory.fold(r['text']) for r in db.execute('SELECT text FROM posts') if memory.fold(r['text']))
@@ -150,7 +152,7 @@ def run(zip_path,output,db_path):
         note=visual.get(r['source_key'])
         a=classify((r['text'] or '')+' '+(note['description'] if note else ''),r['format'])
         previous=json.loads(r['annotations'])
-        for field in ('insights_url','threads_shortcode','weak_result','manual_override'):
+        for field in ('insights_url','threads_shortcode','weak_result','manual_override','scheduled_ui','date_precision','media_completeness'):
             if field in previous:a[field]=previous[field]
         if r['url'] and '/@mirpottera/post/' in r['url']:
             a['threads_shortcode']=r['url'].split('/post/')[-1].split('?')[0]
@@ -166,9 +168,10 @@ def run(zip_path,output,db_path):
                           if literal and same_text[literal]>1 else
                           'unreviewed-'+hashlib.sha256(r['source_key'].encode()).hexdigest()[:16])
             with db:db.execute('INSERT OR IGNORE INTO episodes VALUES(?,?,?)',(a['episode'],a['summary'],'[]'))
+        a=curation.apply(r,a)
         memory.annotate(db,r['number'],a)
         topics.setdefault(a['episode'],{'id':a['episode'],'label':a['summary'],'posts':[],
-                                       'review_required':a['episode'].startswith('unreviewed-')})['posts'].append(r['number'])
+                                       'review_required':a.get('classification_review_required',True)})['posts'].append(r['number'])
     result_posts=[]
     for r in db.execute('SELECT * FROM posts ORDER BY number'):
         out=memory.card(db,r,True); out['source_key']=r['source_key'];out['annotations']=json.loads(r['annotations'])
@@ -193,7 +196,7 @@ def run(zip_path,output,db_path):
             'db_posts_including_scheduled':len(result_posts),'classified':len(result_posts),'topics':len(topics),
             'current_published':sum(r['status']=='published' for r in result_posts),
             'current_scheduled':sum(r['status']=='scheduled' for r in result_posts),
-            'recognized_episode_records':sum(not r['annotations']['episode'].startswith('unreviewed-') for r in result_posts),
+            'recognized_episode_records':sum(r['annotations'].get('episode_review',{}).get('status')=='event_reviewed' and r['annotations']['episode_review'].get('kind')=='episode' for r in result_posts),
             'empty_text_records':sum(not bool(r['text']) for r in result_posts),
             'format_only_records':sum(set(r['annotations']['codes'])=={'format'} for r in result_posts),
             'original_urls':sum(bool(r['url']) for r in result_posts),
@@ -201,9 +204,15 @@ def run(zip_path,output,db_path):
             'known_views':sum(r['metrics'] is not None and r['metrics'].get('views') is not None for r in result_posts),
             'replies_with_recovered_urls':sum(bool(r['url']) for r in replies),
             'history_complete':False,'reply_parents_known':0,'unresolved_archived_records':len(next(iter(archived.values()))),
-            'range_utc':[min(r['at'] for r in posts),max(r['at'] for r in posts)],'limitations':doc['limitations']}
+            'range_utc':[min(r['at'] for r in posts),max(r['at'] for r in posts)],'limitations':doc['limitations'],
+            'episode_review':curation.summary(db)}
     (output/'import-report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
     (output/'retests.json').write_text(json.dumps(memory.retest_queue(db),ensure_ascii=False,indent=2),encoding='utf-8')
+    # One portable schema for both live sync and repeat Meta imports.
+    if Path(output).resolve()==(HERE/'data').resolve():
+        from sync import export_state
+        export_state(db)
+        report=json.loads((output/'import-report.json').read_text('utf-8'))
     db.close()
     return report
 

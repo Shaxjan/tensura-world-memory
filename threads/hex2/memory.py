@@ -179,12 +179,18 @@ def card(db, row, full=False):
            'summary': a.get('summary')[:180] if a.get('summary') else None,
            'metrics':{k:v for k,v in values.items() if k in ('views','likes','follows')} if values else None,
            'metrics_at':latest,'views_observed_at':metric_times.get('views')}
+    if a.get('episode_review'):
+        out['episode_review_status']=a['episode_review']['status']
+        if full:out['episode_review']=a['episode_review']
     repeat=db.execute('SELECT * FROM repeats WHERE number=?',(row['number'],)).fetchone()
     if repeat:out['repeat']=dict(repeat)
     if full:
         out['url']=row['url']
         out['insights_url']=a.get('insights_url')
         out['threads_shortcode']=a.get('threads_shortcode')
+        out['date_precision']=a.get('date_precision','second' if row['at'] else None)
+        out['scheduled_ui']=a.get('scheduled_ui')
+        out['media_completeness']=a.get('media_completeness')
         out['metrics']=values
         out['metric_observed_at']=metric_times
         out['repeat']=dict(repeat) if repeat else {'original':row['number'],'attempt':0,'hex_r':'R0'}
@@ -207,6 +213,8 @@ def search(db, idea, limit=10):
         a = json.loads(r['annotations'])
         same_episode = bool(set(idea.get('episodes', []) + ([idea['episode']] if idea.get('episode') else [])) &
                             set(a.get('episodes', []) + ([a['episode']] if a.get('episode') else [])))
+        if a.get('episode_review',{}).get('status') in ('caption_only','insufficient_content','stale_content'):
+            same_episode=False
         rt = tokens((r['text'] or '') + ' ' + (a.get('summary') or ''))
         overlap = len(q & rt) / max(1, len(q | rt))
         matches = sum(len(set(v) & set(a.get('codes', {}).get(k, [])))
@@ -234,7 +242,7 @@ def search(db, idea, limit=10):
                 'score':round(400*exact+120*max(0,score)+50*overlap,2),
                 'warning':'Author reply, not an independent publication; parent not verified.'})
     result_matches.sort(key=lambda r:-r['score'])
-    return {'coverage_known': bool(coverage), 'searched': db.execute('SELECT count(*) FROM posts').fetchone()[0],
+    return {'coverage_known': bool(coverage), 'searched': db.execute("SELECT count(*) FROM posts WHERE status!='cancelled'").fetchone()[0],
             'searched_replies':len(replies),'matches':result_matches[:limit],
             'semantic_status':semantic_status,
             'warning': 'Candidate similarity is not proof of duplicate content; unknown coverage prevents a uniqueness guarantee.'}
@@ -252,6 +260,8 @@ def check(db, idea, at=None, policy=None):
         age = abs((at - datetime.fromisoformat(r['at'].replace('Z', '+00:00'))).total_seconds()) / 86400 if r['at'] else None
         same_episode = bool(set(idea.get('episodes',[])+([idea['episode']] if idea.get('episode') else [])) &
                             set(a.get('episodes',[])+([a['episode']] if a.get('episode') else [])))
+        if a.get('episode_review',{}).get('status') in ('caption_only','insufficient_content','stale_content'):
+            same_episode=False
         query_videos=set(idea.get('video_ids',[])+([idea['video_id']] if idea.get('video_id') else []))
         record_videos=set(a.get('video_ids',[])+([a['video_id']] if a.get('video_id') else []))
         video = bool(query_videos & record_videos)
@@ -278,6 +288,8 @@ def check(db, idea, at=None, policy=None):
     if not risks and found['coverage_known'] and idea.get('semantic_review_complete') is True:
         status = 'SIM' if found['matches'] else 'NEW'
     return dict(found, result=status, reasons=risks,
+                plot_repeat=any(r[2]=='episode or identical text' for r in risks),
+                cadence_only=bool(risks) and not any(r[2]=='episode or identical text' for r in risks),
                 explanation='Check includes all available planned and published rows; missing coverage or semantic review prevents a uniqueness guarantee.')
 
 
@@ -351,7 +363,10 @@ def serve(db_path, port, source_zip=None):
                 payload=parse_qs(raw).get('payload',[''])[0]
                 document=json.loads(payload)
                 from sync import reconcile
-                for r in document['records']:
+                if document.get('capture_kind')=='scheduled_ui':
+                    from scheduled import normalize
+                    normalize(document)
+                for r in document.get('records',[]):
                     u=urlparse(r.get('url') or r.get('observed_insights_url',''))
                     if u.hostname not in ('www.threads.com','threads.com') or not (u.path.startswith('/@mirpottera/post/') or
                             document.get('account')=='mirpottera' and u.path.startswith('/insights/post/')):
@@ -401,7 +416,7 @@ def serve(db_path, port, source_zip=None):
                     result = diversity(db)
                 elif q.path == '/ideas':
                     path=HERE/'data/ideas.json'
-                    result=json.loads(path.read_text('utf-8'))['ideas'][:10] if path.exists() else {'error':'idea bank not built'}
+                    result=[r for r in json.loads(path.read_text('utf-8'))['ideas'] if args.get('all',[''])[0]=='1' or r.get('audit',{}).get('decision') not in ('exclude','rewrite_before_use')][:10] if path.exists() else {'error':'idea bank not built'}
                 elif q.path == '/status':
                     report=HERE/'data/import-report.json'
                     result=json.loads(report.read_text('utf-8')) if report.exists() else {'error':'not imported'}

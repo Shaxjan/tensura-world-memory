@@ -10,15 +10,15 @@
   "missing_media": [],
   "db_posts_including_scheduled": 619,
   "classified": 619,
-  "topics": 589,
+  "topics": 551,
   "current_published": 599,
   "current_scheduled": 20,
-  "recognized_episode_records": 58,
+  "recognized_episode_records": 112,
   "empty_text_records": 7,
   "format_only_records": 0,
   "original_urls": 559,
   "insights_urls": 311,
-  "known_views": 268,
+  "known_views": 285,
   "replies_with_recovered_urls": 388,
   "history_complete": false,
   "reply_parents_known": 0,
@@ -30,5 +30,17 @@
   "limitations": [
     "Full account coverage unproven; URLs, numeric post IDs and metrics missing in export",
     "Reply-parent relationships unavailable; do not infer continuation from proximity"
-  ]
+  ],
+  "episode_review": {
+    "reviewed_assignments": 619,
+    "status_counts": {
+      "event_reviewed": 133,
+      "boundary_reviewed": 429,
+      "insufficient_content": 50,
+      "caption_only": 7
+    },
+    "groups": 551,
+    "multi_record_groups": 54,
+    "different_event_controls": 37
+  }
 }

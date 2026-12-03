@@ -14,10 +14,11 @@ def run():
     scheduled=db.execute("SELECT * FROM posts WHERE status='scheduled'").fetchall()
     assert len(posts)==report.get('current_published',report['posts'])
     assert len(scheduled)==report.get('current_scheduled',report['scheduled'])
-    total=len(posts)+len(scheduled)
-    assert len({r['number'] for r in posts+scheduled})==total
-    assert all(json.loads(r['annotations']).get('codes') for r in posts+scheduled)
-    assert all(json.loads(r['annotations']).get('episode') for r in posts+scheduled)
+    active=db.execute("SELECT * FROM posts WHERE status!='cancelled'").fetchall()
+    total=len(active)
+    assert len({r['number'] for r in active})==total
+    assert all(json.loads(r['annotations']).get('codes') for r in active)
+    assert all(json.loads(r['annotations']).get('episode') for r in active)
     queries=['Молли видит боггарта и боится за детей','Биннс после смерти продолжает вести уроки',
              'Сириус зеркало Гарри','Регулус крестраж пещера','Гермиона логика бутылочки загадка Снегга']
     timings=[];examples=[]
@@ -63,6 +64,8 @@ def run():
             'token_estimate_method':'Unicode characters / 3; approximate, not a model tokenizer',
             'history_complete':False,'publication_numbers_sha256':hashlib.sha256(json.dumps(before).encode()).hexdigest()}
     result['semantic_status']=paraphrase['semantic_status']
+    import curation
+    result['episode_review']=curation.summary(db)
     result['paraphrase_without_character_name']=[{'number':m['number'],'similarity':m['semantic_similarity']} for m in paraphrase['matches'][:3]]
     (memory.HERE/'data/acceptance.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8')
     print(json.dumps(result,ensure_ascii=False,indent=2));db.close()

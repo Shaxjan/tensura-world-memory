@@ -1,0 +1,8 @@
+{
+  "repeat_import": "PASS",
+  "unchanged_jsonl_files": 14,
+  "restore": "PASS",
+  "publication_numbers_sha256": "4d6c25eb72b143a91467e73fff3dd85e86dd61b94f2c6d16bde105eec213d6fb",
+  "scheduled_video_types_preserved": 5,
+  "semantic_after_restore": "ready"
+}

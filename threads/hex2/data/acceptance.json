@@ -5,7 +5,7 @@
   "searched_records": 619,
   "searched_replies": 1560,
   "reply_search_without_publication_number": "PASS",
-  "unreviewed_topics": 561,
+  "unreviewed_topics": 0,
   "missing_metrics_records": 72,
   "semantic_examples": [
     {
@@ -22,8 +22,8 @@
         537,
         588
       ],
-      "payload_bytes": 8717,
-      "approx_tokens_chars_div_3": 2402
+      "payload_bytes": 9200,
+      "approx_tokens_chars_div_3": 2563
     },
     {
       "query": "Биннс после смерти продолжает вести уроки",
@@ -39,8 +39,8 @@
         580,
         436
       ],
-      "payload_bytes": 8846,
-      "approx_tokens_chars_div_3": 2448
+      "payload_bytes": 9246,
+      "approx_tokens_chars_div_3": 2582
     },
     {
       "query": "Сириус зеркало Гарри",
@@ -56,8 +56,8 @@
         121,
         51
       ],
-      "payload_bytes": 8364,
-      "approx_tokens_chars_div_3": 2323
+      "payload_bytes": 8854,
+      "approx_tokens_chars_div_3": 2487
     },
     {
       "query": "Регулус крестраж пещера",
@@ -65,16 +65,16 @@
         583,
         64,
         123,
-        232,
-        617,
         337,
         574,
         207,
         null,
-        222
+        222,
+        216,
+        100
       ],
-      "payload_bytes": 8187,
-      "approx_tokens_chars_div_3": 2279
+      "payload_bytes": 8640,
+      "approx_tokens_chars_div_3": 2430
     },
     {
       "query": "Гермиона логика бутылочки загадка Снегга",
@@ -90,20 +90,32 @@
         227,
         409
       ],
-      "payload_bytes": 8466,
-      "approx_tokens_chars_div_3": 2360
+      "payload_bytes": 8813,
+      "approx_tokens_chars_div_3": 2476
     }
   ],
-  "median_search_ms": 272.94,
-  "max_search_ms": 5398.26,
+  "median_search_ms": 122.22,
+  "max_search_ms": 1824.24,
   "full_published_text_bytes": 334559,
   "full_text_approx_tokens_chars_div_3": 61474,
-  "typical_card_approx_tokens": 2360,
-  "approx_token_reduction_percent": 96.16,
+  "typical_card_approx_tokens": 2487,
+  "approx_token_reduction_percent": 95.95,
   "token_estimate_method": "Unicode characters / 3; approximate, not a model tokenizer",
   "history_complete": false,
   "publication_numbers_sha256": "4d6c25eb72b143a91467e73fff3dd85e86dd61b94f2c6d16bde105eec213d6fb",
   "semantic_status": "ready",
+  "episode_review": {
+    "reviewed_assignments": 619,
+    "status_counts": {
+      "event_reviewed": 133,
+      "boundary_reviewed": 429,
+      "insufficient_content": 50,
+      "caption_only": 7
+    },
+    "groups": 551,
+    "multi_record_groups": 54,
+    "different_event_controls": 37
+  },
   "paraphrase_without_character_name": [
     {
       "number": 234,

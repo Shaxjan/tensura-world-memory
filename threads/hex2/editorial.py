@@ -101,8 +101,10 @@ def build_bank(db, output):
     # Explicitly flag shared concepts: different angles do not prove unique themes.
     for concept in CONCEPTS:
         internal.append({'concept':concept,'related_ideas':[r['id'] for r in rows if r['title'].startswith(concept+' — ')]})
+    from idea_audit import audit_bank
+    audit=audit_bank(rows)
     path=Path(output);path.parent.mkdir(parents=True,exist_ok=True)
-    path.write_text(json.dumps({'ideas':rows,'internal_overlap_groups':internal,
+    path.write_text(json.dumps({'ideas':rows,'audit_summary':audit,'internal_overlap_groups':internal,
         'screened_against_records':db.execute('SELECT count(*) FROM posts').fetchone()[0],
         'limitations':['240 screened candidates, not 240 verified unique canonical episodes.',
                        'Related concept variants are explicitly linked; review before choosing.',

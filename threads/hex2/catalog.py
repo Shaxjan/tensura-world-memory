@@ -168,7 +168,9 @@ def classify(text, fmt):
             codes.setdefault(item['category'],[]).append(item['code'])
             if item['category']=='characters':positions.append((match.start(),item['code']))
     codes['format']=[fmt]
-    episodes=[e[0] for e in EPISODES if all(re.search(p.replace('ё','е'),folded) for p in e[2])]
+    hypothetical=bool(re.search(r'литературн\w* эксперимент|альтернативн\w* сцен|воображаем\w*|не канон|что,? если',folded))
+    from curation import query_episodes
+    episodes=[] if hypothetical else list(dict.fromkeys(query_episodes(text)+[e[0] for e in EPISODES if all(re.search(p.replace('ё','е'),folded) for p in e[2])]))
     if 'sirius-mirror' in episodes:
         episodes.remove('sirius-mirror');episodes.insert(0,'sirius-mirror')
     primary=[c for _,c in sorted(positions)[:2]]
@@ -179,5 +181,5 @@ def classify(text, fmt):
                 secondary_characters=[c for _,c in positions if c not in primary],
                 narrow_themes=episodes,classification_method='rules-v1',
                 classification_review_required=True,
-                structure=None,
+                content_mode='hypothetical' if hypothetical else 'unspecified',structure=None,
                 structure_family='question' if text.strip().endswith('?') else 'list' if re.search(r'(?m)^\s*[1-9][.)]',text) else 'narrative')
