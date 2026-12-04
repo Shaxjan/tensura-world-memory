@@ -1,0 +1,11 @@
+{
+  "historical_source": true,
+  "source_sha256": "2cdfdfb72841d916d86b2dc498e51be5ff03877c48da8d35f2029be8f0b3a25d",
+  "mode": "moving_faces",
+  "action": "unresolved",
+  "render_blocked": true,
+  "reason": "Embedded text unresolved; no acceptable removal is available",
+  "source_unchanged": true,
+  "render_stage_created": false,
+  "retouch_attempted": false
+}

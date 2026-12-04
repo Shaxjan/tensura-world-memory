@@ -1,0 +1,16 @@
+[
+  {
+    "model": "base.en",
+    "revision": null,
+    "state": "download_failed",
+    "error": "<urlopen error _ssl.c:989: The handshake operation timed out>",
+    "seconds": 15.031
+  },
+  {
+    "model": "small.en",
+    "revision": "d1d751a5f8271d482d14ca55d9e2deeebbae577f",
+    "state": "download_cancelled_stalled",
+    "error": "Xet token TLS unexpected EOF; model.bin remained 0 bytes after several minutes; stopped only this download process",
+    "inference_tested": false
+  }
+]
