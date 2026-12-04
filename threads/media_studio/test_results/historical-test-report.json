@@ -1,0 +1,26 @@
+{
+  "historical_source": true,
+  "source_name": "Emma Watson Memorized Everyone’s Lines in Harry Potter !.mp4",
+  "project": "2cdfdfb72841d916d86b2dc4",
+  "source_sha256": "2cdfdfb72841d916d86b2dc498e51be5ff03877c48da8d35f2029be8f0b3a25d",
+  "metadata": {
+    "duration": 50.689161,
+    "width": 1080,
+    "height": 1920,
+    "fps": "24000/1001"
+  },
+  "asr": {
+    "backend": "faster-whisper",
+    "model": "tiny.en",
+    "cues": 30,
+    "review_required": true
+  },
+  "asr_seconds": 4.115,
+  "render_blocked": true,
+  "restoration": "unsatisfactory/unsupported",
+  "full_translation_verified": false,
+  "asr_reused_on_repeat": true,
+  "low_confidence_word_flags": 33,
+  "model_revision": "0d3d19a32d3338f10357c0889762bd8d64bbdeba",
+  "review_required": true
+}

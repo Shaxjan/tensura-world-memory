@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-04",
+  "studio_tests": 28,
+  "studio_result": "PASS including real FFmpeg and HTTP tests",
+  "hex_tests": 55,
+  "hex_result": "PASS",
+  "unchanged_hex_files": true,
+  "asr_ci": false,
+  "asr_local": true,
+  "publishing": false
+}

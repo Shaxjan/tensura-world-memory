@@ -1,0 +1,11 @@
+{
+  "status": "review_pending",
+  "technical_pass": true,
+  "failed_dimensions": [],
+  "pending_dimensions": [
+    "temporal_flicker"
+  ],
+  "ready_for_editorial_selection": false,
+  "publication_authorized": false,
+  "strict_v4": false
+}

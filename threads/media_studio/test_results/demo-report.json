@@ -1,0 +1,246 @@
+{
+  "synthetic": true,
+  "historical_source": false,
+  "source_words": 17,
+  "asr_tested": true,
+  "asr_word_errors": 0,
+  "asr_wer": 0,
+  "scope": "Three controlled synthetic phrases, not a benchmark of interviews, accents, overlap or other languages",
+  "clean": {
+    "project": "a698c56c9b5f8e99fa161ddf",
+    "source_sha256": "a698c56c9b5f8e99fa161ddf060aef5e41f16d4fcd41d49cabc650f71e75d7d6",
+    "render": {
+      "filename": "preview.mp4",
+      "status": "preview_not_editorially_accepted",
+      "embedded_mode": "clean",
+      "restoration": "not_needed",
+      "audio_mode": "copy",
+      "full_frames_unchanged": false,
+      "image_generation": false,
+      "translation_revision": "6d8dd11c3ba94c74",
+      "subtitles_key": "26a0b3e872c4124535c24557872b4c72aeb75c97e7fe84bfb9c1183cfc9f8556"
+    },
+    "qc": {
+      "status": "technical_pass_visual_review_pending",
+      "checks": [
+        {
+          "name": "duration",
+          "passed": true,
+          "source": 10.72,
+          "output": 10.72,
+          "tolerance": 0.12
+        },
+        {
+          "name": "dimensions",
+          "passed": true
+        },
+        {
+          "name": "fps",
+          "passed": true,
+          "source": "25/1",
+          "output": "25/1"
+        },
+        {
+          "name": "mp4_h264_yuv420",
+          "passed": true
+        },
+        {
+          "name": "full_decode",
+          "passed": true
+        },
+        {
+          "name": "audio_presence",
+          "passed": true
+        },
+        {
+          "name": "audio_not_truncated",
+          "passed": true,
+          "source": 10.712,
+          "output": 10.712
+        },
+        {
+          "name": "audio_compressed_payload_preserved",
+          "passed": true,
+          "source": "SHA256=f5b9da3b39d84554c86bf9fc6edecfd982cb617fd3d06907a199b1d3869a28d2",
+          "output": "SHA256=f5b9da3b39d84554c86bf9fc6edecfd982cb617fd3d06907a199b1d3869a28d2"
+        },
+        {
+          "name": "decoded_peak_below_full_scale",
+          "passed": true,
+          "peak_dbfs": -6.941209
+        },
+        {
+          "name": "subtitle_files_available",
+          "passed": true
+        },
+        {
+          "name": "delivery_file_readable",
+          "passed": true,
+          "sha256": "3e2334ba1f49c408183a6f58f38021b2fb268aa9f6ede077f356006d7bbd5f95",
+          "bytes": 1575423
+        },
+        {
+          "name": "outside_overlay_psnr",
+          "passed": true,
+          "average_db": 53.342153,
+          "region": "top 216 pixels; excludes bottom subtitle area",
+          "not_a_face_or_flicker_certification": true
+        }
+      ],
+      "issues": [],
+      "review_dimensions": {
+        "asr_accuracy": "pending",
+        "translation_fidelity": "pending",
+        "speech_sync": "pending",
+        "subtitle_readability": "pending",
+        "english_remnants": "pending",
+        "image_distortion": "pending",
+        "temporal_flicker": "pending",
+        "face_integrity": "pending",
+        "audio_naturalness": "pending"
+      },
+      "control_frames": 3,
+      "full_visual_review": false,
+      "automatic_quality_approval": false,
+      "render_key": "efd95eb540e7064bb8d441dc5d4b280ae722be43d31fb21c3be7e95f4ddad431",
+      "render_sha256": "3e2334ba1f49c408183a6f58f38021b2fb268aa9f6ede077f356006d7bbd5f95",
+      "checked_at": "2026-12-04T13:34:39.172293+00:00",
+      "restoration": "not_needed",
+      "limits": [
+        "No automatic OCR/facial identity/flicker certification.",
+        "Clean/plate mode classification needs source inspection.",
+        "ASR/translation alignment is reviewed independently."
+      ]
+    },
+    "repeat_render_reused": true,
+    "stage_seconds": {
+      "probe": 0.062,
+      "frames": 0.405,
+      "audio": 0.07,
+      "transcript": 1.62,
+      "subtitles": 0.008,
+      "render": 0.562,
+      "qc": 0.651
+    }
+  },
+  "uniform_plate": {
+    "project": "4f6425b8f82efb8b55b33d21",
+    "render": {
+      "filename": "preview.mp4",
+      "status": "preview_not_editorially_accepted",
+      "embedded_mode": "uniform_plate",
+      "restoration": "compromise_not_pixel_restoration",
+      "audio_mode": "copy",
+      "full_frames_unchanged": false,
+      "image_generation": false,
+      "translation_revision": "527a06f9450a4dbc",
+      "subtitles_key": "de3ea1faa046516b12c8b594f1a9ab563469cd98c3de7db10fc308a91fe573bd"
+    },
+    "qc": {
+      "status": "technical_pass_visual_review_pending",
+      "checks": [
+        {
+          "name": "duration",
+          "passed": true,
+          "source": 10.72,
+          "output": 10.72,
+          "tolerance": 0.12
+        },
+        {
+          "name": "dimensions",
+          "passed": true
+        },
+        {
+          "name": "fps",
+          "passed": true,
+          "source": "25/1",
+          "output": "25/1"
+        },
+        {
+          "name": "mp4_h264_yuv420",
+          "passed": true
+        },
+        {
+          "name": "full_decode",
+          "passed": true
+        },
+        {
+          "name": "audio_presence",
+          "passed": true
+        },
+        {
+          "name": "audio_not_truncated",
+          "passed": true,
+          "source": 10.712,
+          "output": 10.712
+        },
+        {
+          "name": "audio_compressed_payload_preserved",
+          "passed": true,
+          "source": "SHA256=f5b9da3b39d84554c86bf9fc6edecfd982cb617fd3d06907a199b1d3869a28d2",
+          "output": "SHA256=f5b9da3b39d84554c86bf9fc6edecfd982cb617fd3d06907a199b1d3869a28d2"
+        },
+        {
+          "name": "decoded_peak_below_full_scale",
+          "passed": true,
+          "peak_dbfs": -6.941209
+        },
+        {
+          "name": "subtitle_files_available",
+          "passed": true
+        },
+        {
+          "name": "delivery_file_readable",
+          "passed": true,
+          "sha256": "dc81a47be3276869d8f73c34fb9a0eb074ff41d0d6fc22b576211aea22e0e9b7",
+          "bytes": 768262
+        }
+      ],
+      "issues": [],
+      "review_dimensions": {
+        "asr_accuracy": "pending",
+        "translation_fidelity": "pending",
+        "speech_sync": "pending",
+        "subtitle_readability": "pending",
+        "english_remnants": "pending",
+        "image_distortion": "pending",
+        "temporal_flicker": "pending",
+        "face_integrity": "pending",
+        "audio_naturalness": "pending"
+      },
+      "control_frames": 3,
+      "full_visual_review": false,
+      "automatic_quality_approval": false,
+      "render_key": "2169e7e8e4e3606923c27c43e60822df6794f4c73335aaf8754857591c07befd",
+      "render_sha256": "dc81a47be3276869d8f73c34fb9a0eb074ff41d0d6fc22b576211aea22e0e9b7",
+      "checked_at": "2026-12-04T13:34:41.249968+00:00",
+      "restoration": "compromise_not_pixel_restoration",
+      "limits": [
+        "No automatic OCR/facial identity/flicker certification.",
+        "Clean/plate mode classification needs source inspection.",
+        "ASR/translation alignment is reviewed independently."
+      ]
+    },
+    "strict_v4": false
+  },
+  "blocked_unresolved_modes": [
+    "complex_background",
+    "moving_faces",
+    "uniform_plate"
+  ],
+  "full_visual_review": false,
+  "publication": false,
+  "implementation_sha256": {
+    "asr_worker.py": "5f54ad65cdbc14da2904bf521f079b6f295906bfd743f75421c2b20361093615",
+    "catalog.py": "0f6941c22fd4c6761319a2866402844d2d75d71bf3a24b3053cb2ad73e2f53a0",
+    "core.py": "37a5d274b32bb3c308e60b1a78df084ba17981012d04cf7570217f7241edc4b4",
+    "demo.py": "bf8ab83db3ab6424145d2d5cf3d2d60a67cc89fa4e9facb88016eb19fbc4af4d",
+    "pipeline.py": "6cc7107318e8ac3a4b96110061aacee4057928b9aa89a4e9426eaeaa1c107b10",
+    "quality.py": "d20a455f0d88e466ffec709902a55dbffbc7d7642b819871a4064b6461c6e5e0",
+    "studio.py": "80026bb809e1dc2afda301afa8831b6d5612f0518bb351c72744dc72a13559e9",
+    "subtitles.py": "4fe850a4b1f5b1881ca9a6bbd9cd7bf2104b2ffeac7c17af0cd72f3bbcb396f1",
+    "test_studio.py": "20e6e8e9d0fe02363e0e1767b31e41260a4e5c26e52c8461ad80369078dc9921",
+    "webui.py": "e2f4cba4f7a84c03d915e6e13233e45bc9b1c3a25910a2a96a322cdd6804c9c5",
+    "__init__.py": "8c7d18438fd7dd7358d76e9524c18adafa922e7f5dba59dae5cb59a7257eddc4"
+  }
+}
