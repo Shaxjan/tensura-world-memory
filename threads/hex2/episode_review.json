@@ -338,7 +338,19 @@
         "потол"
       ],
       "review_status": "event_reviewed",
-      "kind": "episode"
+      "kind": "episode",
+      "pattern_sets": [
+        [
+          "лун",
+          "потол"
+        ],
+        [
+          "лун",
+          "портрет",
+          "друз",
+          "золот|постел|кроват"
+        ]
+      ]
     },
     {
       "id": "percy-return-battle",
@@ -601,7 +613,25 @@
         "урок"
       ],
       "review_status": "event_reviewed",
-      "kind": "episode"
+      "kind": "episode",
+      "pattern_sets": [
+        [
+          "истори[а-я]*|историк",
+          "преподав|учител|профессор",
+          "умер|мертв|смерт",
+          "призрак|бестелес",
+          "урок|занят|препода|вести"
+        ],
+        [
+          "бинн?с",
+          "умер|смерт|скончал",
+          "продолж|снова|все равно|не прекрат",
+          "работ|препода|урок|занят"
+        ]
+      ],
+      "negative_patterns": [
+        "остал[а-я]* жив|не (?:умер|скончал)"
+      ]
     },
     {
       "id": "hagrid-photo-album",
@@ -759,7 +789,24 @@
         "метк"
       ],
       "review_status": "event_reviewed",
-      "kind": "episode"
+      "kind": "episode",
+      "pattern_sets": [
+        [
+          "гермион",
+          "монет|галлеон",
+          "отряд|\\bда\\b",
+          "метк|связ|сообщ|сигнал|общен|собран"
+        ],
+        [
+          "гермион",
+          "монет|галлеон",
+          "черн[а-я]* метк"
+        ]
+      ],
+      "negative_patterns": [
+        "(?:монет|галлеон)[^.?!]{0,40}ни при чем",
+        "не (?:созда[а-я]*|зачарова[а-я]*|использова[а-я]*)[^.?!]{0,40}(?:монет|галлеон)"
+      ]
     },
     {
       "id": "dramione-touch-branch",
@@ -1607,8 +1654,10 @@
         81
       ],
       "patterns": [],
-      "review_status": "insufficient_content",
-      "kind": "standalone_topic"
+      "review_status": "UNKNOWN",
+      "kind": "standalone_topic",
+      "resolution": "UNKNOWN",
+      "resolution_reason": "В исходном экспорте только «ЧТО ХУЖЕ?▓»: вариантов опроса и медиа нет. Авторский поиск Threads не восстановил эту запись."
     },
     {
       "id": "topic-00082",
@@ -4172,8 +4221,10 @@
         407
       ],
       "patterns": [],
-      "review_status": "video_sampled",
-      "kind": "standalone_topic"
+      "review_status": "media_boundary_reviewed",
+      "kind": "media_event_or_collection",
+      "resolution": "BOUNDARY",
+      "resolution_reason": "Сценическая реприза взрослого Гарри и Драко, а не школьная дуэль в фильме. Реплики и сценическая обстановка различимы на кадрах."
     },
     {
       "id": "topic-00408",
@@ -4202,8 +4253,10 @@
         410
       ],
       "patterns": [],
-      "review_status": "video_sampled",
-      "kind": "standalone_topic"
+      "review_status": "UNKNOWN",
+      "kind": "standalone_topic",
+      "resolution": "UNKNOWN",
+      "resolution_reason": "Два фрагмента одного телешоу: Слизерин и театральная постановка. По выборке кадров нельзя установить полный состав вопросов и совпадение с другими интервью."
     },
     {
       "id": "topic-00411",
@@ -4412,8 +4465,10 @@
         441
       ],
       "patterns": [],
-      "review_status": "video_sampled",
-      "kind": "standalone_topic"
+      "review_status": "media_boundary_reviewed",
+      "kind": "media_event_or_collection",
+      "resolution": "BOUNDARY",
+      "resolution_reason": "Бытовая пародия на АЗС с бензозаправочным пистолетом. Это не канонический поступок Рона."
     },
     {
       "id": "topic-00442",
@@ -4482,8 +4537,10 @@
         449
       ],
       "patterns": [],
-      "review_status": "video_sampled",
-      "kind": "standalone_topic"
+      "review_status": "UNKNOWN",
+      "kind": "standalone_topic",
+      "resolution": "UNKNOWN",
+      "resolution_reason": "Молодой Фелтон в интервью; полные вопросы и ответы не восстановлены. Совпадение имени не доказывает общий сюжет с №410."
     },
     {
       "id": "topic-00451",
@@ -4492,8 +4549,10 @@
         451
       ],
       "patterns": [],
-      "review_status": "video_sampled",
-      "kind": "standalone_topic"
+      "review_status": "media_boundary_reviewed",
+      "kind": "media_event_or_collection",
+      "resolution": "BOUNDARY",
+      "resolution_reason": "Несколько сцен потери Фреда и Седрика под редакционным тезисом об ответственности. Подборка, а не единое событие."
     },
     {
       "id": "topic-00452",
@@ -4522,8 +4581,10 @@
         454
       ],
       "patterns": [],
-      "review_status": "video_sampled",
-      "kind": "standalone_topic"
+      "review_status": "media_boundary_reviewed",
+      "kind": "media_event_or_collection",
+      "resolution": "BOUNDARY",
+      "resolution_reason": "Демонстрация удара телеведущему; №487 рассказывает о съёмке удара Драко. События различаются действием и собеседником."
     },
     {
       "id": "topic-00455",
@@ -4562,8 +4623,10 @@
         459
       ],
       "patterns": [],
-      "review_status": "video_sampled",
-      "kind": "standalone_topic"
+      "review_status": "media_boundary_reviewed",
+      "kind": "media_event_or_collection",
+      "resolution": "BOUNDARY",
+      "resolution_reason": "Телевизионная демонстрация движения языка. Подпись о Джинни — авторская шутка, не канонический эпизод."
     },
     {
       "id": "topic-00460",
@@ -4602,8 +4665,10 @@
         463
       ],
       "patterns": [],
-      "review_status": "video_sampled",
-      "kind": "standalone_topic"
+      "review_status": "media_boundary_reviewed",
+      "kind": "media_event_or_collection",
+      "resolution": "BOUNDARY",
+      "resolution_reason": "Демонстрация съёмочного реквизита вязания и реакция собеседника. Это не сюжет подаренных Молли свитеров."
     },
     {
       "id": "topic-00465",
@@ -4672,8 +4737,10 @@
         471
       ],
       "patterns": [],
-      "review_status": "video_sampled",
-      "kind": "standalone_topic"
+      "review_status": "media_boundary_reviewed",
+      "kind": "media_event_or_collection",
+      "resolution": "BOUNDARY",
+      "resolution_reason": "Подборка проб и интервью о выборе роли Драко. Не отождествлять с альтернативой пророчества о Невилле."
     },
     {
       "id": "topic-00472",
@@ -4712,8 +4779,10 @@
         475
       ],
       "patterns": [],
-      "review_status": "video_sampled",
-      "kind": "standalone_topic"
+      "review_status": "UNKNOWN",
+      "kind": "standalone_topic",
+      "resolution": "UNKNOWN",
+      "resolution_reason": "Рассказ о режиссёре и реакции Алана на приближение. Точная сцена и контекст не установлены; возможное пересечение с №585."
     },
     {
       "id": "topic-00476",
@@ -4752,8 +4821,10 @@
         479
       ],
       "patterns": [],
-      "review_status": "video_sampled",
-      "kind": "standalone_topic"
+      "review_status": "UNKNOWN",
+      "kind": "standalone_topic",
+      "resolution": "UNKNOWN",
+      "resolution_reason": "Выступление с гитарой. Та же категория, что №445, но название песни и тождество исполнения неизвестны. Разные SHA не доказывают разные выступления."
     },
     {
       "id": "topic-00480",
@@ -4792,8 +4863,10 @@
         483
       ],
       "patterns": [],
-      "review_status": "video_sampled",
-      "kind": "standalone_topic"
+      "review_status": "media_boundary_reviewed",
+      "kind": "media_event_or_collection",
+      "resolution": "BOUNDARY",
+      "resolution_reason": "Подборка сорванных смехом дублей у хижины и в доме Лавгуда. Не объединять со всеми интервью Эммы."
     },
     {
       "id": "topic-00484",
@@ -4832,8 +4905,10 @@
         487
       ],
       "patterns": [],
-      "review_status": "video_sampled",
-      "kind": "standalone_topic"
+      "review_status": "media_boundary_reviewed",
+      "kind": "media_event_or_collection",
+      "resolution": "BOUNDARY",
+      "resolution_reason": "Кадр удара Гермионы Драко и рассказ о его съёмке. Отдельно от демонстрации удара ведущему №454."
     },
     {
       "id": "topic-00488",
@@ -4862,8 +4937,10 @@
         490
       ],
       "patterns": [],
-      "review_status": "video_sampled",
-      "kind": "standalone_topic"
+      "review_status": "media_boundary_reviewed",
+      "kind": "media_event_or_collection",
+      "resolution": "BOUNDARY",
+      "resolution_reason": "Рассказ о сломанных на съёмках палочках. Число 80 записано как утверждение клипа; не как проверенный факт."
     },
     {
       "id": "topic-00491",
@@ -5312,8 +5389,10 @@
         544
       ],
       "patterns": [],
-      "review_status": "video_sampled",
-      "kind": "standalone_topic"
+      "review_status": "media_boundary_reviewed",
+      "kind": "media_event_or_collection",
+      "resolution": "BOUNDARY",
+      "resolution_reason": "Монтаж распределения актёров по факультетам. Результат Фелтона — содержание клипа, не канонический выбор Драко."
     },
     {
       "id": "topic-00546",
@@ -5332,8 +5411,10 @@
         549
       ],
       "patterns": [],
-      "review_status": "video_sampled",
-      "kind": "standalone_topic"
+      "review_status": "UNKNOWN",
+      "kind": "standalone_topic",
+      "resolution": "UNKNOWN",
+      "resolution_reason": "Интервью о том, как Эмма дразнила партнёров. Без полных ответов не исключено пересечение с №454/483/581."
     },
     {
       "id": "topic-00550",
@@ -5552,8 +5633,10 @@
         573
       ],
       "patterns": [],
-      "review_status": "video_sampled",
-      "kind": "standalone_topic"
+      "review_status": "media_boundary_reviewed",
+      "kind": "media_event_or_collection",
+      "resolution": "BOUNDARY",
+      "resolution_reason": "Подборка смешных дублей: квиддич и компания школьников. Общая тема с №483 не основание объявлять одним эпизодом."
     },
     {
       "id": "topic-00574",
@@ -5582,8 +5665,10 @@
         577
       ],
       "patterns": [],
-      "review_status": "video_sampled",
-      "kind": "standalone_topic"
+      "review_status": "media_boundary_reviewed",
+      "kind": "media_event_or_collection",
+      "resolution": "BOUNDARY",
+      "resolution_reason": "Монтаж работы до спецэффектов: декорации, зелёный экран, бой, коридор. Нельзя назначить один канонический эпизод всей подборке."
     },
     {
       "id": "topic-00578",
@@ -5602,8 +5687,10 @@
         581
       ],
       "patterns": [],
-      "review_status": "video_sampled",
-      "kind": "standalone_topic"
+      "review_status": "UNKNOWN",
+      "kind": "standalone_topic",
+      "resolution": "UNKNOWN",
+      "resolution_reason": "Розыгрыш Эммы Дэном и Рупертом у витрины. Объект розыгрыша и полные обстоятельства не восстановлены."
     },
     {
       "id": "topic-00582",
@@ -5622,8 +5709,10 @@
         585
       ],
       "patterns": [],
-      "review_status": "video_sampled",
-      "kind": "standalone_topic"
+      "review_status": "UNKNOWN",
+      "kind": "standalone_topic",
+      "resolution": "UNKNOWN",
+      "resolution_reason": "Рикман, рисунок Снегга и воспоминания о съёмках. Не исключено пересечение отдельных историй с №475."
     },
     {
       "id": "topic-00586",
@@ -5702,8 +5791,10 @@
         603
       ],
       "patterns": [],
-      "review_status": "insufficient_content",
-      "kind": "standalone_topic"
+      "review_status": "UNKNOWN",
+      "kind": "standalone_topic",
+      "resolution": "UNKNOWN",
+      "resolution_reason": "В Chrome восстановлены оригинал, дата и статистика. В новом ZIP видео отсутствует; подпись про Рона и Гермиону не устанавливает конкретное интервью."
     },
     {
       "id": "topic-00604",
@@ -5722,8 +5813,10 @@
         607
       ],
       "patterns": [],
-      "review_status": "insufficient_content",
-      "kind": "standalone_topic"
+      "review_status": "UNKNOWN",
+      "kind": "standalone_topic",
+      "resolution": "UNKNOWN",
+      "resolution_reason": "Живая запланированная карточка подтверждает видео и подпись о Фелтоне с поклонниками. В ZIP бинарного вложения нет."
     },
     {
       "id": "topic-00609",
@@ -5752,8 +5845,10 @@
         611
       ],
       "patterns": [],
-      "review_status": "insufficient_content",
-      "kind": "standalone_topic"
+      "review_status": "UNKNOWN",
+      "kind": "standalone_topic",
+      "resolution": "UNKNOWN",
+      "resolution_reason": "Живая карточка подтверждает видео Паттинсона о Седрике, но конкретные вопросы неизвестны; медиа отсутствует в ZIP."
     },
     {
       "id": "topic-00612",
@@ -5782,8 +5877,10 @@
         615
       ],
       "patterns": [],
-      "review_status": "insufficient_content",
-      "kind": "standalone_topic"
+      "review_status": "UNKNOWN",
+      "kind": "standalone_topic",
+      "resolution": "UNKNOWN",
+      "resolution_reason": "Подпись связывает сцену «Избранного» с интервью и закулисьем. Это многосоставный монтаж без видео в ZIP."
     },
     {
       "id": "topic-00618",

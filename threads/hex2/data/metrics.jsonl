@@ -913,3 +913,6 @@
 {"number":349,"observed_at":"2026-12-03T17:49:03.804Z","payload":"{\"follows\": 4, \"profile_visits\": 170, \"views\": 29232}"}
 {"number":78,"observed_at":"2026-12-03T18:19:29.393Z","payload":"{\"follows\": 0, \"profile_visits\": 0, \"views\": 172}"}
 {"number":306,"observed_at":"2026-12-03T18:20:10.905Z","payload":"{\"follows\": 0, \"likes\": 11, \"profile_visits\": 27, \"views\": 739}"}
+{"number":601,"observed_at":"2026-12-04T11:34:20.307Z","payload":"{\"follows\": 2, \"profile_visits\": 10, \"viewers\": 1505, \"views\": 1840}"}
+{"number":602,"observed_at":"2026-12-04T11:33:50.494Z","payload":"{\"follows\": 2, \"profile_visits\": 18, \"viewers\": 1171, \"views\": 1413}"}
+{"number":603,"observed_at":"2026-12-04T11:32:47.609Z","payload":"{\"follows\": 2, \"profile_visits\": 3, \"viewers\": 2743, \"views\": 3807}"}

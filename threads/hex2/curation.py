@@ -29,8 +29,17 @@ def query_episodes(text):
     # A hypothetical new scene sharing props/characters is not the canonical scene.
     if re.search(r'литературн\w* эксперимент|альтернативн\w* сцен|воображаем\w*|не канон|что,? если',text,re.I):return []
     normalized=text.lower().replace('ё','е').replace('снейп','снегг').replace('полумн','лун')
-    return [g['id'] for g in review()[1].values() if g['patterns'] and g['review_status'] in ('event_reviewed','media_reviewed')
-            and all(re.search(p.replace('ё','е'),normalized) for p in g['patterns'])]
+    result=[]
+    for g in review()[1].values():
+        if g['review_status'] not in ('event_reviewed','media_reviewed'):continue
+        if any(re.search(p,normalized) for p in g.get('negative_patterns',[])):continue
+        # Each alternative requires a complete event signature. An unnamed actor
+        # can be resolved through role + action + distinctive context, never a
+        # character code or embedding score alone.
+        variants=g.get('pattern_sets') or ([g['patterns']] if g['patterns'] else [])
+        if any(all(re.search(p.replace('ё','е'),normalized) for p in parts) for parts in variants):
+            result.append(g['id'])
+    return result
 
 def apply(row,annotation):
     import memory
@@ -45,10 +54,11 @@ def apply(row,annotation):
         return annotation
     group=groups[decision['primary']]
     annotation.update(episode=group['id'],episodes=list(dict.fromkeys([group['id']]+decision['secondary'])),
-        narrow_themes=[] if group['review_status'] in ('caption_only','insufficient_content','video_sampled') else [group['id']],classification_method='editorial-boundaries-v1',
-        classification_review_required=group['review_status'] in ('insufficient_content','caption_only','video_sampled'),
+        narrow_themes=[] if group['review_status'] in ('caption_only','insufficient_content','video_sampled','UNKNOWN','media_boundary_reviewed') else [group['id']],classification_method='editorial-boundaries-v1',
+        classification_review_required=group['review_status'] in ('insufficient_content','caption_only','video_sampled','UNKNOWN','media_boundary_reviewed'),
         episode_review={'status':group['review_status'],'kind':group['kind'],'label':group['label'],
-                        'fingerprint':decision['content_fingerprint'],'scope':decision['scope']})
+                        'fingerprint':decision['content_fingerprint'],'scope':decision['scope'],
+                        **({'resolution':group['resolution'],'reason':group.get('resolution_reason')} if group.get('resolution') else {})})
     return annotation
 
 def register(db):

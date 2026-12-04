@@ -36,9 +36,9 @@ CASES=[
  ('Альтернативная сцена: Невилл организовал музей фантиков, а билеты продавала его бабушка',[]),
 ]
 
-def run(destination):
+def run(destination, cases=None):
     db=memory.open_db(memory.HERE/'memory.sqlite');results=[]
-    for i,(query,expected) in enumerate(CASES,1):
+    for i,(query,expected) in enumerate(cases or CASES,1):
         start=time.perf_counter();found=memory.check(db,{'text':query})
         matches=found['matches'];top=[r['number'] for r in matches]
         plot=[r for r in found.get('reasons',[]) if r[2]=='episode or identical text']
@@ -66,7 +66,10 @@ def run(destination):
         'REC due to character/format cadence is not counted as a plot-duplicate decision.',
         'Potentially similar candidates are not duplicate assertions; review remains required.',
         'Negative canon proposals are ideas, not verified canonical claims.']}
-    out['limitations'].append('Case 22 concerns the specific circumstances of the mother’s death; scheduled 609 is a related grief conversation, not an account of those circumstances. Boundary remains arguable.')
+    if cases is None:
+        out['limitations'].append('Case 22 concerns the specific circumstances of the mother’s death; scheduled 609 is a related grief conversation, not an account of those circumstances. Boundary remains arguable.')
+    else:
+        out['scope']='Separate new-wording set: 20 used plots and 10 other-event/negative/hypothetical controls. First-run results retained separately; subsequent results are development regressions.'
     Path(destination).write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding='utf-8');db.close()
     print(json.dumps(out['metrics']))
     return out

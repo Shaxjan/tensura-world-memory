@@ -169,8 +169,9 @@ def classify(text, fmt):
             if item['category']=='characters':positions.append((match.start(),item['code']))
     codes['format']=[fmt]
     hypothetical=bool(re.search(r'литературн\w* эксперимент|альтернативн\w* сцен|воображаем\w*|не канон|что,? если',folded))
-    from curation import query_episodes
-    episodes=[] if hypothetical else list(dict.fromkeys(query_episodes(text)+[e[0] for e in EPISODES if all(re.search(p.replace('ё','е'),folded) for p in e[2])]))
+    from curation import query_episodes,review
+    customized={g['id'] for g in review()[1].values() if g.get('pattern_sets') or g.get('negative_patterns')}
+    episodes=[] if hypothetical else list(dict.fromkeys(query_episodes(text)+[e[0] for e in EPISODES if e[0] not in customized and all(re.search(p.replace('ё','е'),folded) for p in e[2])]))
     if 'sirius-mirror' in episodes:
         episodes.remove('sirius-mirror');episodes.insert(0,'sirius-mirror')
     primary=[c for _,c in sorted(positions)[:2]]

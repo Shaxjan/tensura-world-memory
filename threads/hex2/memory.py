@@ -217,7 +217,7 @@ def search(db, idea, limit=10):
         a = json.loads(r['annotations'])
         same_episode = bool(set(idea.get('episodes', []) + ([idea['episode']] if idea.get('episode') else [])) &
                             set(a.get('episodes', []) + ([a['episode']] if a.get('episode') else [])))
-        if a.get('episode_review',{}).get('status') in ('caption_only','insufficient_content','stale_content','video_sampled'):
+        if a.get('episode_review',{}).get('status') in ('caption_only','insufficient_content','stale_content','video_sampled','UNKNOWN','media_boundary_reviewed'):
             same_episode=False
         rt = tokens((r['text'] or '') + ' ' + (a.get('summary') or ''))
         overlap = len(q & rt) / max(1, len(q | rt))
@@ -266,7 +266,7 @@ def check(db, idea, at=None, policy=None):
         age = abs((at - datetime.fromisoformat(r['at'].replace('Z', '+00:00'))).total_seconds()) / 86400 if r['at'] else None
         same_episode = bool(set(idea.get('episodes',[])+([idea['episode']] if idea.get('episode') else [])) &
                             set(a.get('episodes',[])+([a['episode']] if a.get('episode') else [])))
-        uncertain_caption=a.get('episode_review',{}).get('status') in ('caption_only','insufficient_content','stale_content','video_sampled')
+        uncertain_caption=a.get('episode_review',{}).get('status') in ('caption_only','insufficient_content','stale_content','video_sampled','UNKNOWN','media_boundary_reviewed')
         if uncertain_caption:
             same_episode=False
         query_videos=set(idea.get('video_ids',[])+([idea['video_id']] if idea.get('video_id') else []))
@@ -362,6 +362,7 @@ def serve(db_path, port, source_zip=None):
         def do_POST(self):
             if self.path!='/intake':self.send_error(404);return
             allowed={f'http://127.0.0.1:{port}',f'http://localhost:{port}'}
+            if self.headers.get('Host') not in {f'127.0.0.1:{port}',f'localhost:{port}'}:self.send_error(403);return
             if self.headers.get('Origin') not in allowed|{None}:self.send_error(403);return
             length=int(self.headers.get('Content-Length','0'))
             if length<1 or length>5_000_000:self.send_error(413);return
@@ -369,26 +370,24 @@ def serve(db_path, port, source_zip=None):
                 raw=self.rfile.read(length).decode('utf-8')
                 payload=parse_qs(raw).get('payload',[''])[0]
                 document=json.loads(payload)
-                from sync import reconcile
-                if document.get('capture_kind')=='scheduled_ui':
-                    from scheduled import normalize
-                    normalize(document)
-                for r in document.get('records',[]):
-                    u=urlparse(r.get('url') or r.get('observed_insights_url',''))
-                    if u.hostname not in ('www.threads.com','threads.com') or not (u.path.startswith('/@mirpottera/post/') or
-                            document.get('account')=='mirpottera' and u.path.startswith('/insights/post/')):
-                        raise ValueError('Only observed mirpottera post URLs accepted')
-                with open_db(db_path) as db:report=reconcile(db,document,persist=True)
+                from bridge import intake
+                with open_db(db_path) as db:report=intake(db,document)
                 digest=hashlib.sha256(payload.encode()).hexdigest()[:20]
                 directory=HERE/'acquisitions';directory.mkdir(exist_ok=True)
                 (directory/f'threads-live-{digest}.json').write_text(json.dumps(document,ensure_ascii=False,indent=2),encoding='utf-8')
+                from semantic import request_build
+                request_build(db_path)
                 result={'accepted':sum(r.get('accepted') is True for r in report),'review':sum(r.get('accepted') is False for r in report),'matches':report}
                 body=json.dumps(result).encode();self.send_response(200)
                 self.send_header('Content-Type','application/json');self.end_headers();self.wfile.write(body)
             except (ValueError,KeyError) as e:
                 self.send_error(400,str(e))
         def do_GET(self):
+            if self.headers.get('Host') not in {f'127.0.0.1:{port}',f'localhost:{port}'}:self.send_error(403);return
             q = urlparse(self.path); args = parse_qs(q.query)
+            if q.path=='/':
+                from bridge import HOME
+                body=HOME.encode('utf-8');self.send_response(200);self.send_header('Content-Type','text/html; charset=utf-8');self.end_headers();self.wfile.write(body);return
             if re.fullmatch('/media/[a-f0-9]{64}',q.path):
                 import zipfile,mimetypes
                 report=HERE/'data/import-report.json'
@@ -406,7 +405,7 @@ def serve(db_path, port, source_zip=None):
                         while chunk:=f.read(65536):self.wfile.write(chunk)
                 return
             if q.path=='/intake':
-                body=b'<!doctype html><meta charset="utf-8"><title>HEX live intake</title><h1>Import authorized Threads snapshot</h1><form method="post"><label>JSON snapshot<textarea name="payload" rows="18" cols="100"></textarea></label><button type="submit">Import snapshot</button></form>'
+                body='<!doctype html><meta charset="utf-8"><title>Обновление HEX</title><h1>Обновить редакционную память</h1><p>Только уже полученные данные @mirpottera. Эта форма не публикует и не планирует посты в Threads.</p><form method="post"><label>Данные для ChatGPT<textarea name="payload" rows="18" cols="100"></textarea></label><button type="submit">Обновить архив</button></form>'.encode('utf-8')
                 self.send_response(200);self.send_header('Content-Type','text/html; charset=utf-8');self.end_headers();self.wfile.write(body);return
             with open_db(db_path) as db:
                 if q.path == '/search':
@@ -415,7 +414,7 @@ def serve(db_path, port, source_zip=None):
                     result = check(db, {'text': args.get('q', [''])[0], 'episode': args.get('episode', [None])[0]})
                 elif q.path == '/recent':
                     result = {'published':[card(db,r) for r in db.execute("SELECT * FROM posts WHERE status='published' ORDER BY at DESC LIMIT 5")],
-                              'scheduled':[card(db,r) for r in db.execute("SELECT * FROM posts WHERE status='scheduled' ORDER BY at LIMIT 5")]}
+                              'scheduled':[card(db,r) for r in db.execute("SELECT * FROM posts WHERE status IN ('scheduled','planned') ORDER BY at LIMIT 5")]}
                 elif q.path == '/retests':
                     result = retest_queue(db)[:10]
                 elif q.path == '/diversity':
@@ -425,8 +424,14 @@ def serve(db_path, port, source_zip=None):
                     path=HERE/'data/ideas.json'
                     result=[r for r in json.loads(path.read_text('utf-8'))['ideas'] if args.get('all',[''])[0]=='1' or r.get('audit',{}).get('decision') not in ('exclude','rewrite_before_use')][:10] if path.exists() else {'error':'idea bank not built'}
                 elif q.path == '/status':
-                    report=HERE/'data/import-report.json'
-                    result=json.loads(report.read_text('utf-8')) if report.exists() else {'error':'not imported'}
+                    from bridge import status
+                    result=status(db)
+                elif q.path == '/workflow':
+                    query=args.get('q',[''])[0]
+                    result={'recent':{'published':[card(db,r) for r in db.execute("SELECT * FROM posts WHERE status='published' ORDER BY at DESC LIMIT 5")],
+                                      'scheduled':[card(db,r) for r in db.execute("SELECT * FROM posts WHERE status IN ('scheduled','planned') ORDER BY at LIMIT 5")]},
+                            'check':check(db,{'text':query}),
+                            'next_step':'Read relevant /posts/N, distinguish plot_repeat from cadence_only, then prepare and check the final text. UNKNOWN is not a uniqueness guarantee.'}
                 elif q.path == '/dictionary':
                     code=args.get('code',[None])[0];category=args.get('category',[None])[0]
                     result=[dict(r) for r in db.execute('SELECT category,code,label FROM dictionary WHERE (? IS NULL OR code=?) AND (? IS NULL OR category=?) LIMIT 10',(code,code,category,category))]

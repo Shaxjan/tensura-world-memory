@@ -3,10 +3,33 @@ import hashlib
 import json
 from pathlib import Path
 from functools import lru_cache
+import threading
 
 HERE=Path(__file__).resolve().parent
 MODEL='sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2'
 CACHE=HERE.parents[2]/'hex-model-cache'
+_build_lock=threading.Lock()
+_build_status={'state':'idle'}
+
+
+def build_state():return dict(_build_status)
+
+
+def request_build(db_path):
+    """One background refresh per server; stale indexes never rank new content."""
+    if not (HERE/'data/semantic.npz').exists() or not _build_lock.acquire(blocking=False):return
+    def worker():
+        import memory
+        try:
+            _build_status.update(state='running',error=None)
+            with memory.open_db(db_path) as db:
+                path=HERE/'data/semantic.npz'
+                current=load_index(str(path),path.stat().st_mtime_ns)
+                if current['signature'].item()!=signature(index_rows(db)):build(db)
+            _build_status.update(state='idle')
+        except Exception as e:_build_status.update(state='unavailable',error=type(e).__name__)
+        finally:_build_lock.release()
+    threading.Thread(target=worker,daemon=True).start()
 
 
 def signature(rows):

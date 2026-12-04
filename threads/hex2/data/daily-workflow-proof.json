@@ -1,0 +1,294 @@
+{
+  "connector": "mir-pottera-chrome",
+  "check": {
+    "url": "http://127.0.0.1:8765/check?q=%D0%9B%D0%B8%D1%82%D0%B5%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%8B%D0%B9%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D0%B8%D0%BC%D0%B5%D0%BD%D1%82%2C%20%D0%BD%D0%B5%20%D0%BA%D0%B0%D0%BD%D0%BE%D0%BD%3A%20%D0%BF%D1%80%D0%B8%D1%91%D0%BC%D0%BD%D0%B0%D1%8F%20%D0%BA%D0%BE%D0%BC%D0%B8%D1%81%D1%81%D0%B8%D1%8F%20%D0%A5%D0%BE%D0%B3%D0%B2%D0%B0%D1%80%D1%82%D1%81%D0%B0%20%D0%B2%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%20%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D1%83%D1%8E%20%D0%BE%D1%87%D0%B5%D1%80%D0%B5%D0%B4%D1%8C%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%BE%D0%B2%2C%20%D0%BD%D0%BE%20%D0%BA%D0%B0%D0%B6%D0%B4%D1%83%D1%8E%20%D0%B7%D0%B0%D1%8F%D0%B2%D0%BA%D1%83%20%D0%B2%D1%81%D1%91%20%D1%80%D0%B0%D0%B2%D0%BD%D0%BE%20%D0%BD%D1%83%D0%B6%D0%BD%D0%BE%20%D0%BF%D1%80%D0%B8%D0%BD%D0%B5%D1%81%D1%82%D0%B8%20%D0%B2%20%D0%BA%D0%BB%D1%8E%D0%B2%D0%B5.",
+    "response": {
+      "coverage_known": false,
+      "searched": 619,
+      "searched_replies": 1560,
+      "matches": [
+        {
+          "number": 199,
+          "hex": "HOG | FAM | BOOK | TXT — 00199",
+          "episode": "topic-00199",
+          "date": "2026-08-23T01:59:57.000Z",
+          "status": "published",
+          "url": "https://www.threads.com/@mirpottera/post/DcXXT5sjmWS",
+          "url_kind": "original",
+          "summary": "Хогвартс умеет двигать лестницы, оживлять картины и превращать один предмет в другой. Но школьники всё равно семь лет пишут перьями, макая их в чернила. Видимо, шариковая ручка — э",
+          "metrics": {
+            "likes": 206
+          },
+          "metrics_at": "2026-12-03T16:42:34.956Z",
+          "views_observed_at": null,
+          "episode_review_status": "boundary_reviewed",
+          "kind": "publication",
+          "score": 117.21,
+          "same_episode": false,
+          "exact": false,
+          "lexical_similarity": 0.049,
+          "semantic_similarity": 0.482
+        },
+        {
+          "number": 401,
+          "hex": "HAR-HER-DRA | HOG | FIC | BOOK | CAR — 00401",
+          "episode": "topic-00401",
+          "date": "2026-10-01T08:00:00.000Z",
+          "status": "published",
+          "url": "https://www.threads.com/@mirpottera/post/Dd8bhEMj90K",
+          "url_kind": "original",
+          "summary": "Психотерапия по-хогвартски выглядит примерно так. Фанатский комикс Смешарики/Драмиона: книга «Как быть честным с собой» запирает Гермиону и Драко в комнате, пока они не признают чу",
+          "metrics": {
+            "likes": 8,
+            "views": 327
+          },
+          "metrics_at": "2026-12-03T16:36:01.649Z",
+          "views_observed_at": "2026-12-03T16:31:59.966Z",
+          "episode_review_status": "visual_boundary_reviewed",
+          "kind": "publication",
+          "score": 100.61,
+          "same_episode": false,
+          "exact": false,
+          "lexical_similarity": 0.024,
+          "semantic_similarity": 0.388
+        },
+        {
+          "number": 86,
+          "hex": "HAL-HOG | WRK-EDU | DIF | BOOK | TXT — 00086",
+          "episode": "topic-00086",
+          "date": "2026-07-27T05:59:57.000Z",
+          "status": "published",
+          "url": "https://www.threads.com/@mirpottera/post/DbSRUBGkwrz",
+          "url_kind": "original",
+          "summary": "Мне иногда жаль, что фильмы так мало показали обычный быт Хогвартса.Нормальную школьную жизнь: завтраки в Большом зале, домашки😏, гостиные факультетов, совятню, библиотеку, дурацки",
+          "metrics": {
+            "likes": 7
+          },
+          "metrics_at": "2026-12-03T16:43:48.722Z",
+          "views_observed_at": null,
+          "episode_review_status": "boundary_reviewed",
+          "kind": "publication",
+          "score": 99.42,
+          "same_episode": false,
+          "exact": false,
+          "lexical_similarity": 0.02,
+          "semantic_similarity": 0.383
+        },
+        {
+          "number": 157,
+          "hex": "HOG | HUM | BOOK | TXT — 00157",
+          "episode": "topic-00157",
+          "date": "2026-08-12T02:59:57.000Z",
+          "status": "published",
+          "url": "https://www.threads.com/@mirpottera/post/Db7Jbufk5A9",
+          "url_kind": "original",
+          "summary": "В Хогвартсе по коридорам могли самостоятельно ходить старые доспехи. И мне нравится, насколько спокойно книги относятся к подобным вещам 😂 Представьте: два часа ночи. Пустой коридо",
+          "metrics": {
+            "likes": 24
+          },
+          "metrics_at": "2026-12-03T16:43:06.937Z",
+          "views_observed_at": null,
+          "episode_review_status": "boundary_reviewed",
+          "kind": "publication",
+          "score": 99.27,
+          "same_episode": false,
+          "exact": false,
+          "lexical_similarity": 0.023,
+          "semantic_similarity": 0.38
+        },
+        {
+          "number": 207,
+          "hex": "VOL | HRX | HOG-CHM | BOOK | TXT — 00207",
+          "episode": "topic-00207",
+          "date": "2026-08-24T20:59:57.000Z",
+          "status": "published",
+          "url": "https://www.threads.com/@mirpottera/post/Dcb-kXsjAJI",
+          "url_kind": "original",
+          "summary": "Волан-де-Морт спрятал диадему Когтевран в Выручай-комнате, потому что был уверен: тайны Хогвартса он понимает лучше остальных. Есть только одна проблема. Комната была забита тысяча",
+          "metrics": {
+            "likes": 211
+          },
+          "metrics_at": "2026-12-03T16:42:34.956Z",
+          "views_observed_at": null,
+          "episode_review_status": "boundary_reviewed",
+          "kind": "publication",
+          "score": 98.2,
+          "same_episode": false,
+          "exact": false,
+          "lexical_similarity": 0.048,
+          "semantic_similarity": 0.356
+        },
+        {
+          "number": 510,
+          "hex": "HAR-RON-DRA-VOL-TRE | DRG | LAK-HOG | BET | BOOK | TXT — 00510",
+          "episode": "topic-00510",
+          "date": "2026-10-27T20:00:35.000Z",
+          "status": "published",
+          "url": "https://www.threads.com/@mirpottera/post/DfAqpicEU2w",
+          "url_kind": "original",
+          "summary": "Одна из причин, почему я бы хотел учиться в Хогвартсе, это домашние задания. Трелони велела Гарри и Рону предсказать будущее на месяц. Они не мелочились: ожоги, потеря чего-то доро",
+          "metrics": {
+            "likes": 75
+          },
+          "metrics_at": "2026-12-03T16:34:51.971Z",
+          "views_observed_at": null,
+          "episode_review_status": "boundary_reviewed",
+          "kind": "publication",
+          "score": 97.06,
+          "same_episode": false,
+          "exact": false,
+          "lexical_similarity": 0.014,
+          "semantic_similarity": 0.371
+        },
+        {
+          "number": 189,
+          "hex": "HER | HOG | LOV-CHO | DEB | TXT — 00189",
+          "episode": "topic-00189",
+          "date": "2026-08-20T07:59:56.000Z",
+          "status": "published",
+          "url": "https://www.threads.com/@mirpottera/post/DcQSH4QCezc",
+          "url_kind": "original",
+          "summary": "Есть вопрос важнее, чем «кто ваш любимый персонаж». С кем из учеников Хогвартса вы бы реально согласились сидеть за одной партой весь учебный год? Гермиона — очевидный выбор, если ",
+          "metrics": {
+            "likes": 12
+          },
+          "metrics_at": "2026-12-03T16:42:34.956Z",
+          "views_observed_at": null,
+          "episode_review_status": "boundary_reviewed",
+          "kind": "publication",
+          "score": 96.37,
+          "same_episode": false,
+          "exact": false,
+          "lexical_similarity": 0.015,
+          "semantic_similarity": 0.499
+        },
+        {
+          "number": 208,
+          "hex": "HOG | HUM | TXT — 00208",
+          "episode": "topic-00208",
+          "date": "2026-08-25T04:16:57.000Z",
+          "status": "published",
+          "url": "https://www.threads.com/@mirpottera/post/DccwlFWCLql",
+          "url_kind": "original",
+          "summary": "Мне нравится, что в Хогвартсе домашку измеряют длиной пергамента. Профессор задаёт эссе — и ты потом берёшь рулетку и меришь, хватило ли тебе футов 😂",
+          "metrics": {
+            "likes": 221
+          },
+          "metrics_at": "2026-12-03T16:42:34.956Z",
+          "views_observed_at": null,
+          "episode_review_status": "boundary_reviewed",
+          "kind": "publication",
+          "score": 92.26,
+          "same_episode": false,
+          "exact": false,
+          "lexical_similarity": 0.03,
+          "semantic_similarity": 0.462
+        },
+        {
+          "number": 79,
+          "hex": "ALB | HOG-MIN | MEM | DEB-NOS | BOOK | TXT — 00079",
+          "episode": "topic-00079",
+          "date": "2026-07-25T07:00:01.000Z",
+          "status": "published",
+          "url": "https://www.threads.com/@mirpottera/post/DbNOmLRgrJa",
+          "url_kind": "original",
+          "summary": "Я тут вечно душню по Поттериане. Про книги, фильмы, странный Хогвартс, Дамблдора, Министерство, слитых персонажей и моменты, которые в детстве казались нормальными, а сейчас 🤨 Ну и",
+          "metrics": {
+            "likes": 1
+          },
+          "metrics_at": "2026-12-03T16:43:48.722Z",
+          "views_observed_at": null,
+          "episode_review_status": "boundary_reviewed",
+          "kind": "publication",
+          "score": 91.94,
+          "same_episode": false,
+          "exact": false,
+          "lexical_similarity": 0,
+          "semantic_similarity": 0.346
+        },
+        {
+          "number": 255,
+          "hex": "HAR | HOG | WRK | FCT | BOOK | IMG — 00255",
+          "episode": "topic-00255",
+          "date": "2026-09-05T07:59:57.000Z",
+          "status": "published",
+          "url": "https://www.threads.com/@mirpottera/post/Dc5e17okmlu",
+          "url_kind": "original",
+          "summary": "Вот где мне Филча неожиданно стало жалко. Он живёт и работает в Хогвартсе, окружён магией буквально каждый день. И при этом сам — сквиб. А потом Гарри находит у него книгу для начи",
+          "metrics": {
+            "likes": 158,
+            "views": 9815
+          },
+          "metrics_at": "2026-12-03T16:39:52.898Z",
+          "views_observed_at": "2026-12-03T16:31:59.966Z",
+          "episode_review_status": "boundary_reviewed",
+          "kind": "publication",
+          "score": 90.84,
+          "same_episode": false,
+          "exact": false,
+          "lexical_similarity": 0.052,
+          "semantic_similarity": 0.304
+        }
+      ],
+      "semantic_status": "ready",
+      "warning": "Candidate similarity is not proof of duplicate content; unknown coverage prevents a uniqueness guarantee.",
+      "result": "SIM",
+      "reasons": [],
+      "plot_repeat": false,
+      "cadence_only": false,
+      "explanation": "Check includes all available planned and published rows; missing coverage or semantic review prevents a uniqueness guarantee."
+    }
+  },
+  "full_cards_read": [
+    {
+      "number": 199,
+      "text": "Хогвартс умеет двигать лестницы, оживлять картины и превращать один предмет в другой.\n\nНо школьники всё равно семь лет пишут перьями, макая их в чернила.\n\nВидимо, шариковая ручка — это уже слишком сложная магия.",
+      "episode": "topic-00199",
+      "review": {
+        "status": "boundary_reviewed",
+        "kind": "standalone_topic",
+        "label": "Хогвартс умеет двигать лестницы, оживлять картины и превращать один предмет в другой. Но школьники всё равно семь лет пишут перьями, макая их в чернила. Видимо, шариковая ручка — э",
+        "fingerprint": "0f4007e52b8dafddc3b838b0edaca2059f796a61063395eb786dcfecce65c710",
+        "scope": "explicit event comparison for merged groups; conservative singleton boundary; no canon verification"
+      }
+    },
+    {
+      "number": 401,
+      "text": "Психотерапия по-хогвартски выглядит примерно так.",
+      "episode": "topic-00401",
+      "review": {
+        "status": "visual_boundary_reviewed",
+        "kind": "standalone_topic",
+        "label": "Фанатский комикс Смешарики/Драмиона: книга «Как быть честным с собой» запирает Гермиону и Драко в комнате, пока они не признают чувства. Гарри в конце забирает книгу. Не канон.",
+        "fingerprint": "c1f4c1ba9198206d2b0f3738b7f538a8d083371ceba60eaf23b187bee1ea96cc",
+        "scope": "explicit event comparison for merged groups; conservative singleton boundary; no canon verification"
+      }
+    },
+    {
+      "number": 86,
+      "text": "Мне иногда жаль, что фильмы так мало показали обычный быт Хогвартса.Нормальную школьную жизнь: завтраки в Большом зале, домашки😏, гостиные факультетов, совятню, библиотеку, дурацкие слухи, расписание, уроки, мелкие странности магического мира. В книгах Хогвартс живёт между событиями.",
+      "episode": "topic-00086",
+      "review": {
+        "status": "boundary_reviewed",
+        "kind": "standalone_topic",
+        "label": "Мне иногда жаль, что фильмы так мало показали обычный быт Хогвартса.Нормальную школьную жизнь: завтраки в Большом зале, домашки😏, гостиные факультетов, совятню, библиотеку, дурацки",
+        "fingerprint": "fa89fd3b4dbbe441e3b42c2e80347b9c661c0281f6c06190a69d5c1dc01b34fb",
+        "scope": "explicit event comparison for merged groups; conservative singleton boundary; no canon verification"
+      }
+    }
+  ],
+  "editorial_decision": "Candidate for an explicitly fictional short joke about the queue of owl applications. Related broad theme of school technology in 199, not a confirmed new canonical episode; no identical queue premise in the inspected matches. Requires final-text check before scheduling.",
+  "threads_write": false,
+  "archive_registration_of_unplanned_candidate": false,
+  "fallback_without_model": {
+    "real_browser": true,
+    "isolated_python_without_site_packages": true,
+    "searched": 619,
+    "semantic_status": "optional_dependencies_missing",
+    "top3": [
+      548,
+      234,
+      500
+    ]
+  }
+}

@@ -1,0 +1,892 @@
+{
+  "reviewed": 25,
+  "boundary_clarified": 13,
+  "UNKNOWN": 12,
+  "scope": "Full archive captions, associated already inspected images/frames, current original/scheduled UI context and corpus candidate comparison. No complete audio transcription; no uniqueness claim.",
+  "entries": [
+    {
+      "number": 81,
+      "group": "topic-00081",
+      "resolution": "UNKNOWN",
+      "reason": "В исходном экспорте только «ЧТО ХУЖЕ?▓»: вариантов опроса и медиа нет. Авторский поиск Threads не восстановил эту запись.",
+      "remaining": "Нужна исходная карточка опроса",
+      "related_reviewed_numbers": [],
+      "text": "ЧТО ХУЖЕ?▓",
+      "source_url": null,
+      "media_sha256": [],
+      "visual_evidence": null,
+      "full_audiovisual_review": false,
+      "unique_episode_claim": false,
+      "automatic_merge": false
+    },
+    {
+      "number": 407,
+      "group": "topic-00407",
+      "resolution": "BOUNDARY",
+      "reason": "Сценическая реприза взрослого Гарри и Драко, а не школьная дуэль в фильме. Реплики и сценическая обстановка различимы на кадрах.",
+      "remaining": "Не считать весь спектакль одним эпизодом",
+      "related_reviewed_numbers": [
+        408
+      ],
+      "text": "Прошли годы, а Гарри и Драко всё ещё могут за пару секунд снова стать теми самыми школьниками 😄\n\nПеревёл этот момент для вас.❤️",
+      "source_url": "https://www.threads.com/@mirpottera/post/Dd-3hpLCErH",
+      "media_sha256": [
+        "eb4028a2d2d2c535e0b91aca933849194ca2e7188285a31f26cef3e3140096f8"
+      ],
+      "visual_evidence": {
+        "description": "Сценический диалог взрослых Гарри и Драко: «Испугался, Поттер?», ответ про тренировку Драко и возраст. Театральное представление, не эпизод школьной дуэли из книг.",
+        "basis": "Four sampled frames per clip (not full audiovisual review)",
+        "confidence": "scene/premise boundary only; source assertions and identities are not independently verified",
+        "video_samples": [
+          {
+            "number": 407,
+            "media_index": 0,
+            "sha256": "eb4028a2d2d2c535e0b91aca933849194ca2e7188285a31f26cef3e3140096f8",
+            "duration": 40.47,
+            "video_stream": true,
+            "sampled_seconds": [
+              4.05,
+              12.14,
+              24.28,
+              34.4
+            ]
+          }
+        ]
+      },
+      "full_audiovisual_review": false,
+      "unique_episode_claim": false,
+      "automatic_merge": false
+    },
+    {
+      "number": 410,
+      "group": "topic-00410",
+      "resolution": "UNKNOWN",
+      "reason": "Два фрагмента одного телешоу: Слизерин и театральная постановка. По выборке кадров нельзя установить полный состав вопросов и совпадение с другими интервью.",
+      "remaining": "Нужна полная расшифровка двух вложений",
+      "related_reviewed_numbers": [
+        449,
+        544
+      ],
+      "text": "Слизерин forever 🐍\n\nНекоторые вещи вообще не меняются 😁\n\nРусскую магию навёл mirpottera ✨",
+      "source_url": "https://www.threads.com/@mirpottera/post/DeAL12cDDNd",
+      "media_sha256": [
+        "4d8216c388515240e3db80c5864e491ce7f4734601467d2fd58c3595b818c774",
+        "8fc9566ec99c26bedf449942d4609011493aa0b7aa03ca4ffefc24a32ad16787"
+      ],
+      "visual_evidence": {
+        "description": "Телевизионное интервью с подписями «Том» и «Джимми»: дружелюбие, The Roots, качества Слизерина, три брата-пуффендуйца, сценическая постановка «Проклятого дитя». Два видеовложения.",
+        "basis": "Four sampled frames per clip (not full audiovisual review)",
+        "confidence": "scene/premise boundary only; source assertions and identities are not independently verified",
+        "video_samples": [
+          {
+            "number": 410,
+            "media_index": 0,
+            "sha256": "4d8216c388515240e3db80c5864e491ce7f4734601467d2fd58c3595b818c774",
+            "duration": 240.16,
+            "video_stream": true,
+            "sampled_seconds": [
+              24.02,
+              72.05,
+              144.1,
+              204.14
+            ]
+          },
+          {
+            "number": 410,
+            "media_index": 1,
+            "sha256": "8fc9566ec99c26bedf449942d4609011493aa0b7aa03ca4ffefc24a32ad16787",
+            "duration": 132.82,
+            "video_stream": true,
+            "sampled_seconds": [
+              13.28,
+              39.85,
+              79.69,
+              112.9
+            ]
+          }
+        ]
+      },
+      "full_audiovisual_review": false,
+      "unique_episode_claim": false,
+      "automatic_merge": false
+    },
+    {
+      "number": 441,
+      "group": "topic-00441",
+      "resolution": "BOUNDARY",
+      "reason": "Бытовая пародия на АЗС с бензозаправочным пистолетом. Это не канонический поступок Рона.",
+      "remaining": "Личность исполнителя не подтверждена",
+      "related_reviewed_numbers": [
+        168
+      ],
+      "text": "Рон Уизли наконец понял, зачем волшебникам метлы 😁",
+      "source_url": "https://www.threads.com/@mirpottera/post/DeUP3qfjcph",
+      "media_sha256": [
+        "528e233ec2d6b059138e593822f9722b05cf8e2a70e6e4e08bb9fef42430da69"
+      ],
+      "visual_evidence": {
+        "description": "Пародия на колдовство на АЗС: человек размахивает бензозаправочным пистолетом и произносит «Экспенсив петролиум» — дорогущий бензин. Подпись ссылается на Рона; личность человека не подтверждалась.",
+        "basis": "Four sampled frames per clip (not full audiovisual review)",
+        "confidence": "scene/premise boundary only; source assertions and identities are not independently verified",
+        "video_samples": [
+          {
+            "number": 441,
+            "media_index": 0,
+            "sha256": "528e233ec2d6b059138e593822f9722b05cf8e2a70e6e4e08bb9fef42430da69",
+            "duration": 9.75,
+            "video_stream": true,
+            "sampled_seconds": [
+              0.98,
+              2.92,
+              5.85,
+              8.29
+            ]
+          }
+        ]
+      },
+      "full_audiovisual_review": false,
+      "unique_episode_claim": false,
+      "automatic_merge": false
+    },
+    {
+      "number": 449,
+      "group": "topic-00449",
+      "resolution": "UNKNOWN",
+      "reason": "Молодой Фелтон в интервью; полные вопросы и ответы не восстановлены. Совпадение имени не доказывает общий сюжет с №410.",
+      "remaining": "Нужны полные субтитры",
+      "related_reviewed_numbers": [
+        410,
+        544
+      ],
+      "text": "Я нашёл старое интервью юного Тома Фелтона. Кажется, это самое обаятельное видео, которое я переводил. ❤️",
+      "source_url": "https://www.threads.com/@mirpottera/post/DeZZdZTD5wb",
+      "media_sha256": [
+        "ecafeb5e9aab0a6cfae971e4a785c5fc1d3db3a56bde7d6a1b69d1ea7b4bd123"
+      ],
+      "visual_evidence": {
+        "description": "Старое интервью, названное в подписи интервью юного Тома Фелтона: вопросы о позднем времени, чувствах и смехе. Полные ответы не прослушаны.",
+        "basis": "Four sampled frames per clip (not full audiovisual review)",
+        "confidence": "scene/premise boundary only; source assertions and identities are not independently verified",
+        "video_samples": [
+          {
+            "number": 449,
+            "media_index": 0,
+            "sha256": "ecafeb5e9aab0a6cfae971e4a785c5fc1d3db3a56bde7d6a1b69d1ea7b4bd123",
+            "duration": 75.49,
+            "video_stream": true,
+            "sampled_seconds": [
+              7.55,
+              22.65,
+              45.29,
+              64.17
+            ]
+          }
+        ]
+      },
+      "full_audiovisual_review": false,
+      "unique_episode_claim": false,
+      "automatic_merge": false
+    },
+    {
+      "number": 451,
+      "group": "topic-00451",
+      "resolution": "BOUNDARY",
+      "reason": "Несколько сцен потери Фреда и Седрика под редакционным тезисом об ответственности. Подборка, а не единое событие.",
+      "remaining": "Состав всех сцен не исчерпывающий",
+      "related_reviewed_numbers": [
+        584,
+        587
+      ],
+      "text": "Вернусь к тому, что я говорил ранее: мир Поттерианы - это мир безответственных взрослых и крайне ответственных детей!",
+      "source_url": null,
+      "media_sha256": [
+        "dc93e7dfd47c5bd1db18df50f775f0adb3249682b6305b255b47062b5e5c94db",
+        "3936d39d8765618f5e32b866a521acfba253b4e9a104badd1ceb67cf7770f2bb",
+        "b1a8062827378070c02ede6bad2fabad784a61ac2589152a15a75ac0f5ce03e3"
+      ],
+      "visual_evidence": {
+        "description": "Монтаж последствий войны: близнецы и сцены у тела Фреда; Седрик в лабиринте, его гибель и горе Гарри и Амоса. Контраст ответственности детей и взрослых. Два видео и иллюстрация.",
+        "basis": "Four sampled frames per clip (not full audiovisual review)",
+        "confidence": "scene/premise boundary only; source assertions and identities are not independently verified",
+        "video_samples": [
+          {
+            "number": 451,
+            "media_index": 1,
+            "sha256": "3936d39d8765618f5e32b866a521acfba253b4e9a104badd1ceb67cf7770f2bb",
+            "duration": 36.62,
+            "video_stream": true,
+            "sampled_seconds": [
+              3.66,
+              10.99,
+              21.97,
+              31.13
+            ]
+          },
+          {
+            "number": 451,
+            "media_index": 2,
+            "sha256": "b1a8062827378070c02ede6bad2fabad784a61ac2589152a15a75ac0f5ce03e3",
+            "duration": 59.91,
+            "video_stream": true,
+            "sampled_seconds": [
+              5.99,
+              17.97,
+              35.95,
+              50.92
+            ]
+          }
+        ]
+      },
+      "full_audiovisual_review": false,
+      "unique_episode_claim": false,
+      "automatic_merge": false
+    },
+    {
+      "number": 454,
+      "group": "topic-00454",
+      "resolution": "BOUNDARY",
+      "reason": "Демонстрация удара телеведущему; №487 рассказывает о съёмке удара Драко. События различаются действием и собеседником.",
+      "remaining": "Фактические рассказы актёров требуют отдельного источника",
+      "related_reviewed_numbers": [
+        487,
+        549
+      ],
+      "text": "Драко хотя бы по сценарию получил. 😂",
+      "source_url": "https://www.threads.com/@mirpottera/post/Deb-VPkk1P-",
+      "media_sha256": [
+        "3e57b482912f2fcc28c3f2becbe833ff79556a374d4164d354c36fa1a73caeb3"
+      ],
+      "visual_evidence": {
+        "description": "Телевизионное интервью с подписью «Эмма»: демонстрация удара ведущему, шутки об умении защищаться и извинение. Это не сама съёмка удара Гермионы Драко.",
+        "basis": "Four sampled frames per clip (not full audiovisual review)",
+        "confidence": "scene/premise boundary only; source assertions and identities are not independently verified",
+        "video_samples": [
+          {
+            "number": 454,
+            "media_index": 0,
+            "sha256": "3e57b482912f2fcc28c3f2becbe833ff79556a374d4164d354c36fa1a73caeb3",
+            "duration": 56.75,
+            "video_stream": true,
+            "sampled_seconds": [
+              5.68,
+              17.02,
+              34.05,
+              48.24
+            ]
+          }
+        ]
+      },
+      "full_audiovisual_review": false,
+      "unique_episode_claim": false,
+      "automatic_merge": false
+    },
+    {
+      "number": 459,
+      "group": "topic-00459",
+      "resolution": "BOUNDARY",
+      "reason": "Телевизионная демонстрация движения языка. Подпись о Джинни — авторская шутка, не канонический эпизод.",
+      "remaining": "Имя из титра не независимая идентификация",
+      "related_reviewed_numbers": [
+        454
+      ],
+      "text": "Джинни Уизли явно знала больше, чем мы.▓",
+      "source_url": null,
+      "media_sha256": [
+        "e41b83c92d4c8040461ef2c7143920a2f4623c803a15e7fe5ea874ddfe51ea81"
+      ],
+      "visual_evidence": {
+        "description": "Телевизионный фрагмент с подписью «Дэниел»: демонстрация необычного движения языка. Шутка подписи о Джинни, не каноническая сцена.",
+        "basis": "Four sampled frames per clip (not full audiovisual review)",
+        "confidence": "scene/premise boundary only; source assertions and identities are not independently verified",
+        "video_samples": [
+          {
+            "number": 459,
+            "media_index": 0,
+            "sha256": "e41b83c92d4c8040461ef2c7143920a2f4623c803a15e7fe5ea874ddfe51ea81",
+            "duration": 35.62,
+            "video_stream": true,
+            "sampled_seconds": [
+              3.56,
+              10.69,
+              21.37,
+              30.28
+            ]
+          }
+        ]
+      },
+      "full_audiovisual_review": false,
+      "unique_episode_claim": false,
+      "automatic_merge": false
+    },
+    {
+      "number": 463,
+      "group": "topic-00463",
+      "resolution": "BOUNDARY",
+      "reason": "Демонстрация съёмочного реквизита вязания и реакция собеседника. Это не сюжет подаренных Молли свитеров.",
+      "remaining": "Не утверждать полноту интервью",
+      "related_reviewed_numbers": [
+        361,
+        544
+      ],
+      "text": "Посмотрите на его лицо. Он же искренне в шоке.",
+      "source_url": null,
+      "media_sha256": [
+        "b8c3daf12b0b70d46164353f6764b2c3973f8dc7be4951f55c3a3f6df854e777"
+      ],
+      "visual_evidence": {
+        "description": "Закулисная демонстрация реквизита вязания и реакция собеседника с подписью «Том». Не канонический эпизод вязания, а техника съёмки и реакция.",
+        "basis": "Four sampled frames per clip (not full audiovisual review)",
+        "confidence": "scene/premise boundary only; source assertions and identities are not independently verified",
+        "video_samples": [
+          {
+            "number": 463,
+            "media_index": 0,
+            "sha256": "b8c3daf12b0b70d46164353f6764b2c3973f8dc7be4951f55c3a3f6df854e777",
+            "duration": 9.66,
+            "video_stream": true,
+            "sampled_seconds": [
+              0.97,
+              2.9,
+              5.8,
+              8.21
+            ]
+          }
+        ]
+      },
+      "full_audiovisual_review": false,
+      "unique_episode_claim": false,
+      "automatic_merge": false
+    },
+    {
+      "number": 471,
+      "group": "topic-00471",
+      "resolution": "BOUNDARY",
+      "reason": "Подборка проб и интервью о выборе роли Драко. Не отождествлять с альтернативой пророчества о Невилле.",
+      "remaining": "Состав монтажа не равен одному событию",
+      "related_reviewed_numbers": [
+        41,
+        335
+      ],
+      "text": "Он мог стать мальчиком, который выжил. Но стал мальчиком,которого шипперят с тем, кто выжил.",
+      "source_url": "https://www.threads.com/@mirpottera/post/DemRhHEDdmE",
+      "media_sha256": [
+        "b83d76b49b88d5523f190caf0b28b134486adbd77fa88684512a86773efdbdf1"
+      ],
+      "visual_evidence": {
+        "description": "Монтаж интервью и проб на роль: чтение книг, вопрос о любимой сцене, титр «ему подходит Драко Малфой». Рассказ о подборе роли, не сюжет о Невилле как Избранном.",
+        "basis": "Four sampled frames per clip (not full audiovisual review)",
+        "confidence": "scene/premise boundary only; source assertions and identities are not independently verified",
+        "video_samples": [
+          {
+            "number": 471,
+            "media_index": 0,
+            "sha256": "b83d76b49b88d5523f190caf0b28b134486adbd77fa88684512a86773efdbdf1",
+            "duration": 60.02,
+            "video_stream": true,
+            "sampled_seconds": [
+              6.0,
+              18.01,
+              36.01,
+              51.02
+            ]
+          }
+        ]
+      },
+      "full_audiovisual_review": false,
+      "unique_episode_claim": false,
+      "automatic_merge": false
+    },
+    {
+      "number": 475,
+      "group": "topic-00475",
+      "resolution": "UNKNOWN",
+      "reason": "Рассказ о режиссёре и реакции Алана на приближение. Точная сцена и контекст не установлены; возможное пересечение с №585.",
+      "remaining": "Нужны полные субтитры и привязка фрагмента",
+      "related_reviewed_numbers": [
+        585
+      ],
+      "text": "Кажется, Снейп впервые захотел снять очки со Слизерина.",
+      "source_url": "https://www.threads.com/@mirpottera/post/Deo2SlMD9Sh",
+      "media_sha256": [
+        "142a58297a22a767b1ea5879a8ac5bf8b9ae4f8796773cdb2b9aea09961e5411"
+      ],
+      "visual_evidence": {
+        "description": "Закулисный рассказ: режиссёр велел приблизиться к Алану, тот обернулся и испугал взглядом. Клип содержит лицо Снегга и интервью; точный инцидент целиком не восстановлен.",
+        "basis": "Four sampled frames per clip (not full audiovisual review)",
+        "confidence": "scene/premise boundary only; source assertions and identities are not independently verified",
+        "video_samples": [
+          {
+            "number": 475,
+            "media_index": 0,
+            "sha256": "142a58297a22a767b1ea5879a8ac5bf8b9ae4f8796773cdb2b9aea09961e5411",
+            "duration": 38.54,
+            "video_stream": true,
+            "sampled_seconds": [
+              3.85,
+              11.56,
+              23.12,
+              32.76
+            ]
+          }
+        ]
+      },
+      "full_audiovisual_review": false,
+      "unique_episode_claim": false,
+      "automatic_merge": false
+    },
+    {
+      "number": 479,
+      "group": "topic-00479",
+      "resolution": "UNKNOWN",
+      "reason": "Выступление с гитарой. Та же категория, что №445, но название песни и тождество исполнения неизвестны. Разные SHA не доказывают разные выступления.",
+      "remaining": "Сравнить полные выступления",
+      "related_reviewed_numbers": [
+        445,
+        449
+      ],
+      "text": "Драко Малфой семь книг не мог нормально говорить о чувствах. Том Фелтон решил просто спеть.",
+      "source_url": "https://www.threads.com/@mirpottera/post/DerbBhxj5ai",
+      "media_sha256": [
+        "b1fd368c14493a8341d068b4750d1e7d8dcc178a6f99865644e263b396ab8bf3"
+      ],
+      "visual_evidence": {
+        "description": "Музыкальное выступление под акустическую гитару; русские субтитры лирической песни о том, где быть рядом с другим человеком. Согласно подписи — Том Фелтон.",
+        "basis": "Four sampled frames per clip (not full audiovisual review)",
+        "confidence": "scene/premise boundary only; source assertions and identities are not independently verified",
+        "video_samples": [
+          {
+            "number": 479,
+            "media_index": 0,
+            "sha256": "b1fd368c14493a8341d068b4750d1e7d8dcc178a6f99865644e263b396ab8bf3",
+            "duration": 99.57,
+            "video_stream": true,
+            "sampled_seconds": [
+              9.96,
+              29.87,
+              59.74,
+              84.63
+            ]
+          }
+        ]
+      },
+      "full_audiovisual_review": false,
+      "unique_episode_claim": false,
+      "automatic_merge": false
+    },
+    {
+      "number": 483,
+      "group": "topic-00483",
+      "resolution": "BOUNDARY",
+      "reason": "Подборка сорванных смехом дублей у хижины и в доме Лавгуда. Не объединять со всеми интервью Эммы.",
+      "remaining": "Полное пересечение с другими подборками не установлено",
+      "related_reviewed_numbers": [
+        549,
+        573
+      ],
+      "text": "Гермиона бы сняла эту сцену с первого дубля. А вот Эмма... 😂",
+      "source_url": "https://www.threads.com/@mirpottera/post/Det_5m6ieca",
+      "media_sha256": [
+        "403adff9ff18d977aedb5371fd06a4ab19e4de03dafc1d5d50f3e5fda7577b40"
+      ],
+      "visual_evidence": {
+        "description": "Неудачные дубли: сцена Гермионы и Рона у хижины, смех в доме Лавгуда, интервью о том, как Эмма срывала дубли смехом. Не одна каноническая история.",
+        "basis": "Four sampled frames per clip (not full audiovisual review)",
+        "confidence": "scene/premise boundary only; source assertions and identities are not independently verified",
+        "video_samples": [
+          {
+            "number": 483,
+            "media_index": 0,
+            "sha256": "403adff9ff18d977aedb5371fd06a4ab19e4de03dafc1d5d50f3e5fda7577b40",
+            "duration": 39.1,
+            "video_stream": true,
+            "sampled_seconds": [
+              3.91,
+              11.73,
+              23.46,
+              33.23
+            ]
+          }
+        ]
+      },
+      "full_audiovisual_review": false,
+      "unique_episode_claim": false,
+      "automatic_merge": false
+    },
+    {
+      "number": 487,
+      "group": "topic-00487",
+      "resolution": "BOUNDARY",
+      "reason": "Кадр удара Гермионы Драко и рассказ о его съёмке. Отдельно от демонстрации удара ведущему №454.",
+      "remaining": "Не считать рассказ каноническим диалогом",
+      "related_reviewed_numbers": [
+        454
+      ],
+      "text": "Драко Малфой доигрался. Причём не только в фильме.",
+      "source_url": "https://www.threads.com/@mirpottera/post/DewkrqeDTwF",
+      "media_sha256": [
+        "a4678f981013466b53038334743b3b7a691eca5908aa3d37b0c83ac532b27626"
+      ],
+      "visual_evidence": {
+        "description": "Кадр удара Гермионы Драко и интервью с рассказом о том, как снимали удар: «она сказала, что не ударит», «получилось здорово». Закулисье конкретной сцены.",
+        "basis": "Four sampled frames per clip (not full audiovisual review)",
+        "confidence": "scene/premise boundary only; source assertions and identities are not independently verified",
+        "video_samples": [
+          {
+            "number": 487,
+            "media_index": 0,
+            "sha256": "a4678f981013466b53038334743b3b7a691eca5908aa3d37b0c83ac532b27626",
+            "duration": 25.03,
+            "video_stream": true,
+            "sampled_seconds": [
+              2.5,
+              7.51,
+              15.02,
+              21.28
+            ]
+          }
+        ]
+      },
+      "full_audiovisual_review": false,
+      "unique_episode_claim": false,
+      "automatic_merge": false
+    },
+    {
+      "number": 490,
+      "group": "topic-00490",
+      "resolution": "BOUNDARY",
+      "reason": "Рассказ о сломанных на съёмках палочках. Число 80 записано как утверждение клипа; не как проверенный факт.",
+      "remaining": "Требуется первоисточник для публикации числа",
+      "related_reviewed_numbers": [
+        249
+      ],
+      "text": "Олливандер бы заплакал, узнав, что творилось на съёмках.",
+      "source_url": "https://www.threads.com/@mirpottera/post/DezJgPcDUWn",
+      "media_sha256": [
+        "d0cba8daae4e30f10f64e1ecc41b482777b2c48bb994ecf6047210cc00a44529"
+      ],
+      "visual_evidence": {
+        "description": "Клип утверждает, что Дэниел сломал 80 палочек, и показывает интервью/обращение с реквизитом. Число — утверждение источника, независимо не проверено.",
+        "basis": "Four sampled frames per clip (not full audiovisual review)",
+        "confidence": "scene/premise boundary only; source assertions and identities are not independently verified",
+        "video_samples": [
+          {
+            "number": 490,
+            "media_index": 0,
+            "sha256": "d0cba8daae4e30f10f64e1ecc41b482777b2c48bb994ecf6047210cc00a44529",
+            "duration": 50.71,
+            "video_stream": true,
+            "sampled_seconds": [
+              5.07,
+              15.21,
+              30.43,
+              43.1
+            ]
+          }
+        ]
+      },
+      "full_audiovisual_review": false,
+      "unique_episode_claim": false,
+      "automatic_merge": false
+    },
+    {
+      "number": 544,
+      "group": "topic-00544",
+      "resolution": "BOUNDARY",
+      "reason": "Монтаж распределения актёров по факультетам. Результат Фелтона — содержание клипа, не канонический выбор Драко.",
+      "remaining": "Полный перечень участников не установлен",
+      "related_reviewed_numbers": [
+        410,
+        463
+      ],
+      "text": "Малфои такого позора не переживут😂",
+      "source_url": "https://www.threads.com/@mirpottera/post/DfXMo5RDk4o",
+      "media_sha256": [
+        "a88b9e9eaae07da07b8257694c95c654da82e63572530260209eab046c54ae1d"
+      ],
+      "visual_evidence": {
+        "description": "Монтаж тестов актёров на факультет: разные результаты, в конце титр «Том Фелтон — гриффиндорец» и его реакция. Результаты представлены как содержание видео, не независимый факт.",
+        "basis": "Four sampled frames per clip (not full audiovisual review)",
+        "confidence": "scene/premise boundary only; source assertions and identities are not independently verified",
+        "video_samples": [
+          {
+            "number": 544,
+            "media_index": 0,
+            "sha256": "a88b9e9eaae07da07b8257694c95c654da82e63572530260209eab046c54ae1d",
+            "duration": 53.2,
+            "video_stream": true,
+            "sampled_seconds": [
+              5.32,
+              15.96,
+              31.92,
+              45.22
+            ]
+          }
+        ]
+      },
+      "full_audiovisual_review": false,
+      "unique_episode_claim": false,
+      "automatic_merge": false
+    },
+    {
+      "number": 549,
+      "group": "topic-00549",
+      "resolution": "UNKNOWN",
+      "reason": "Интервью о том, как Эмма дразнила партнёров. Без полных ответов не исключено пересечение с №454/483/581.",
+      "remaining": "Нужны полные ответы",
+      "related_reviewed_numbers": [
+        454,
+        483,
+        581
+      ],
+      "text": "Эмма и её жертвы 😂",
+      "source_url": "https://www.threads.com/@mirpottera/post/DfaTvtUj39j",
+      "media_sha256": [
+        "46c64a7b5aee8812c58786948d10338ef6a212469c6a0448d0ca6e28bf18aeef"
+      ],
+      "visual_evidence": {
+        "description": "Раннее совместное интервью троицы: Эмму спрашивают о том, как она дразнила мальчиков на съёмках. Не злодеяния Гермионы в каноне.",
+        "basis": "Four sampled frames per clip (not full audiovisual review)",
+        "confidence": "scene/premise boundary only; source assertions and identities are not independently verified",
+        "video_samples": [
+          {
+            "number": 549,
+            "media_index": 0,
+            "sha256": "46c64a7b5aee8812c58786948d10338ef6a212469c6a0448d0ca6e28bf18aeef",
+            "duration": 21.34,
+            "video_stream": true,
+            "sampled_seconds": [
+              2.13,
+              6.4,
+              12.8,
+              18.14
+            ]
+          }
+        ]
+      },
+      "full_audiovisual_review": false,
+      "unique_episode_claim": false,
+      "automatic_merge": false
+    },
+    {
+      "number": 573,
+      "group": "topic-00573",
+      "resolution": "BOUNDARY",
+      "reason": "Подборка смешных дублей: квиддич и компания школьников. Общая тема с №483 не основание объявлять одним эпизодом.",
+      "remaining": "Отдельные повторённые фрагменты могут оставаться",
+      "related_reviewed_numbers": [
+        483
+      ],
+      "text": "В фильмах Хогвартс выглядит как место, где дети спасают мир через день. А за кадром это иногда самый обычный школьный класс, который невозможно заставить перестать смеяться 😂\n\nОбожаю такие моменты со съёмок.",
+      "source_url": "https://www.threads.com/@mirpottera/post/Df1c-w9CQES",
+      "media_sha256": [
+        "8ab3318eeca7240f9793ff8556bd8f24b791d34515acf917ec0fd2df0c7a78a7"
+      ],
+      "visual_evidence": {
+        "description": "Подборка смешных дублей: квиддичная сцена, школьная компания и реплика о том, что «Ежедневный пророк» — чушь. Съёмки срываются смехом.",
+        "basis": "Four sampled frames per clip (not full audiovisual review)",
+        "confidence": "scene/premise boundary only; source assertions and identities are not independently verified",
+        "video_samples": [
+          {
+            "number": 573,
+            "media_index": 0,
+            "sha256": "8ab3318eeca7240f9793ff8556bd8f24b791d34515acf917ec0fd2df0c7a78a7",
+            "duration": 29.56,
+            "video_stream": true,
+            "sampled_seconds": [
+              2.96,
+              8.87,
+              17.74,
+              25.13
+            ]
+          }
+        ]
+      },
+      "full_audiovisual_review": false,
+      "unique_episode_claim": false,
+      "automatic_merge": false
+    },
+    {
+      "number": 577,
+      "group": "topic-00577",
+      "resolution": "BOUNDARY",
+      "reason": "Монтаж работы до спецэффектов: декорации, зелёный экран, бой, коридор. Нельзя назначить один канонический эпизод всей подборке.",
+      "remaining": "Для фрагментных пересечений нужна разметка каждой сцены",
+      "related_reviewed_numbers": [
+        573
+      ],
+      "text": "Каждый раз, когда вижу закулисье «Гарри Поттера», удивляюсь, как актёры умудрялись играть всерьёз.\n\nВокруг камеры, съёмочная группа, зелёные экраны, а им нужно делать вид, будто всё происходящее действительно магия 😁\n\nВот таким был Хогвартс до спецэффектов.",
+      "source_url": "https://www.threads.com/@mirpottera/post/Df4Bwa8iPTv",
+      "media_sha256": [
+        "eab4651c13a654945ed122e507dc3a1a1272bda29fbb6d67cafcb7769f4e3ec7"
+      ],
+      "visual_evidence": {
+        "description": "Съёмки до спецэффектов: декорации, зелёный экран, бой, обломки, бег по коридору и съёмочная группа. Общая подборка, не одна сюжетная сцена.",
+        "basis": "Four sampled frames per clip (not full audiovisual review)",
+        "confidence": "scene/premise boundary only; source assertions and identities are not independently verified",
+        "video_samples": [
+          {
+            "number": 577,
+            "media_index": 0,
+            "sha256": "eab4651c13a654945ed122e507dc3a1a1272bda29fbb6d67cafcb7769f4e3ec7",
+            "duration": 38.06,
+            "video_stream": true,
+            "sampled_seconds": [
+              3.81,
+              11.42,
+              22.84,
+              32.35
+            ]
+          }
+        ]
+      },
+      "full_audiovisual_review": false,
+      "unique_episode_claim": false,
+      "automatic_merge": false
+    },
+    {
+      "number": 581,
+      "group": "topic-00581",
+      "resolution": "UNKNOWN",
+      "reason": "Розыгрыш Эммы Дэном и Рупертом у витрины. Объект розыгрыша и полные обстоятельства не восстановлены.",
+      "remaining": "Нужна полная расшифровка",
+      "related_reviewed_numbers": [
+        549
+      ],
+      "text": "Эмма Уотсон вспоминает один из самых смешных случаев на съёмках «Гарри Поттера».\n\nВ этом рассказе прекрасно всё: и сама ситуация, и то, как она пытается объяснить, что произошло 😂\n\nЗа кадром Хогвартса скучно точно не было.",
+      "source_url": "https://www.threads.com/@mirpottera/post/Df6mgU6AI6r",
+      "media_sha256": [
+        "4a13216bd39021e5240ef54115e130dfd25767bcc723c7adbfa1999c4595751d"
+      ],
+      "visual_evidence": {
+        "description": "Рассказ Эммы по субтитрам: Дэн и Руперт разыграли её, отправив посмотреть в витрину и ожидая реакции. Упоминается почти раздетый персонаж/объект; детали полностью не восстановлены.",
+        "basis": "Four sampled frames per clip (not full audiovisual review)",
+        "confidence": "scene/premise boundary only; source assertions and identities are not independently verified",
+        "video_samples": [
+          {
+            "number": 581,
+            "media_index": 0,
+            "sha256": "4a13216bd39021e5240ef54115e130dfd25767bcc723c7adbfa1999c4595751d",
+            "duration": 39.77,
+            "video_stream": true,
+            "sampled_seconds": [
+              3.98,
+              11.93,
+              23.86,
+              33.8
+            ]
+          }
+        ]
+      },
+      "full_audiovisual_review": false,
+      "unique_episode_claim": false,
+      "automatic_merge": false
+    },
+    {
+      "number": 585,
+      "group": "topic-00585",
+      "resolution": "UNKNOWN",
+      "reason": "Рикман, рисунок Снегга и воспоминания о съёмках. Не исключено пересечение отдельных историй с №475.",
+      "remaining": "Нужны полные субтитры",
+      "related_reviewed_numbers": [
+        475
+      ],
+      "text": "Алан Рикман и редкие кадры со съёмок «Гарри Поттера».\n\nВ фильмах Снегг почти всегда холоден и строг. Но стоит увидеть, что происходило между дублями, и на знакомые сцены смотришь совсем иначе.\n\nТакие моменты из истории Хогвартса хочется сохранять 🖤",
+      "source_url": "https://www.threads.com/@mirpottera/post/Df9LTjJERTl",
+      "media_sha256": [
+        "f3aa841521cd6ae959275531346081660f7a6c865d03ca2121d062335417d406"
+      ],
+      "visual_evidence": {
+        "description": "Подборка закулисья с рассказом о рисунке Снегга, реакции актёра и воспоминаниями о съёмках. Не монолог канонического Снегга.",
+        "basis": "Four sampled frames per clip (not full audiovisual review)",
+        "confidence": "scene/premise boundary only; source assertions and identities are not independently verified",
+        "video_samples": [
+          {
+            "number": 585,
+            "media_index": 0,
+            "sha256": "f3aa841521cd6ae959275531346081660f7a6c865d03ca2121d062335417d406",
+            "duration": 59.58,
+            "video_stream": true,
+            "sampled_seconds": [
+              5.96,
+              17.87,
+              35.75,
+              50.64
+            ]
+          }
+        ]
+      },
+      "full_audiovisual_review": false,
+      "unique_episode_claim": false,
+      "automatic_merge": false
+    },
+    {
+      "number": 603,
+      "group": "topic-00603",
+      "resolution": "UNKNOWN",
+      "reason": "В Chrome восстановлены оригинал, дата и статистика. В новом ZIP видео отсутствует; подпись про Рона и Гермиону не устанавливает конкретное интервью.",
+      "remaining": "Нужна полная расшифровка опубликованного клипа",
+      "related_reviewed_numbers": [
+        549,
+        607
+      ],
+      "text": "Любопытно пересматривать старые интервью актёров «Гарри Поттера», записанные ещё до финала киносаги.\n\nВот они обсуждают отношения Рона и Гермионы, а мы уже знаем, чем всё закончилось 😁\n\nВ какой момент вы поняли, что эти двое всё-таки будут вместе?",
+      "source_url": "https://www.threads.com/@mirpottera/post/DghOaRUj39W",
+      "media_sha256": [],
+      "visual_evidence": null,
+      "full_audiovisual_review": false,
+      "unique_episode_claim": false,
+      "automatic_merge": false
+    },
+    {
+      "number": 607,
+      "group": "topic-00607",
+      "resolution": "UNKNOWN",
+      "reason": "Живая запланированная карточка подтверждает видео и подпись о Фелтоне с поклонниками. В ZIP бинарного вложения нет.",
+      "remaining": "Нужна содержательная расшифровка клипа; расписание не открывать для правки",
+      "related_reviewed_numbers": [
+        408,
+        479
+      ],
+      "text": "Люблю смотреть старые встречи актёров «Гарри Поттера» с поклонниками. Особенно Тома Фелтона: столько лет играл Малфоя, а за пределами Хогвартса вызывает совсем другие эмоции 😁\n\nИнтересно, кто из актёров вам нравится больше своего персонажа?",
+      "source_url": null,
+      "media_sha256": [],
+      "visual_evidence": null,
+      "full_audiovisual_review": false,
+      "unique_episode_claim": false,
+      "automatic_merge": false
+    },
+    {
+      "number": 611,
+      "group": "topic-00611",
+      "resolution": "UNKNOWN",
+      "reason": "Живая карточка подтверждает видео Паттинсона о Седрике, но конкретные вопросы неизвестны; медиа отсутствует в ZIP.",
+      "remaining": "Нужен контекст интервью",
+      "related_reviewed_numbers": [],
+      "text": "Ещё до «Сумерек» Роберт Паттинсон давал интервью о Седрике Диггори.\n\nСейчас особенно забавно смотреть эти старые записи времён «Кубка огня» 😁\n\nДля вас Паттинсон в первую очередь Седрик или Эдвард?",
+      "source_url": null,
+      "media_sha256": [],
+      "visual_evidence": null,
+      "full_audiovisual_review": false,
+      "unique_episode_claim": false,
+      "automatic_merge": false
+    },
+    {
+      "number": 615,
+      "group": "topic-00615",
+      "resolution": "UNKNOWN",
+      "reason": "Подпись связывает сцену «Избранного» с интервью и закулисьем. Это многосоставный монтаж без видео в ZIP.",
+      "remaining": "Не сводить весь клип к одной названной сцене",
+      "related_reviewed_numbers": [
+        483,
+        573
+      ],
+      "text": "У Гарри в шестом фильме внезапно появляется чувство юмора, которого ему так не хватало в предыдущих частях 😁\n\nОсобенно люблю сцену, в которой Гермиона напоминает Избранному, что он всё-таки не центр Вселенной.\n\nИ немного кадров из интервью и со съёмок.",
+      "source_url": null,
+      "media_sha256": [],
+      "visual_evidence": null,
+      "full_audiovisual_review": false,
+      "unique_episode_claim": false,
+      "automatic_merge": false
+    }
+  ]
+}

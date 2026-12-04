@@ -71,10 +71,12 @@
         "not_canon_fact": true,
         "related_concept": "Распределяющая шляпа",
         "angle": "privacy",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-0e4748369f7da637",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "privacy"
     },
     {
       "id": "idea-97c2789ab6832ced",
@@ -147,10 +149,12 @@
         "not_canon_fact": true,
         "related_concept": "Распределяющая шляпа",
         "angle": "access",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-97c2789ab6832ced",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "access"
     },
     {
       "id": "idea-2592614ef20e3f7c",
@@ -223,10 +227,12 @@
         "not_canon_fact": true,
         "related_concept": "Распределяющая шляпа",
         "angle": "consent",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-2592614ef20e3f7c",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "consent"
     },
     {
       "id": "idea-e7fcef874e32603a",
@@ -302,10 +308,12 @@
         "not_canon_fact": true,
         "related_concept": "Распределяющая шляпа",
         "angle": "failure",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-e7fcef874e32603a",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "failure"
     },
     {
       "id": "idea-929c637d85f2a0e6",
@@ -381,10 +389,12 @@
         "not_canon_fact": true,
         "related_concept": "Распределяющая шляпа",
         "angle": "report",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-929c637d85f2a0e6",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "report"
     },
     {
       "id": "idea-8d75a87c3e9d1c1a",
@@ -457,15 +467,17 @@
         "not_canon_fact": true,
         "related_concept": "Распределяющая шляпа",
         "angle": "review",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-8d75a87c3e9d1c1a",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "review"
     },
     {
       "id": "idea-84c92c0a704c186d",
       "title": "Омут памяти — privacy",
-      "description": "Какую норму приватности пришлось бы обсудить, если бы Омут памяти появился в обычной школе? Уточнение: Не объявлять наблюдаемое воспоминание автоматически полным и объективным доказательством без проверки контекста.",
+      "description": "Фанатская гипотеза: владелец воспоминания разрешил один просмотр, а зритель хочет пересказать его третьему лицу. Обсудить границу согласия на пересказ, не разыгрывать тайный просмотр Гарри. Уточнение: Не объявлять наблюдаемое воспоминание автоматически полным и объективным доказательством без проверки контекста.",
       "hex": "MEM | DEB | TXT",
       "characters": [],
       "episode": null,
@@ -523,8 +535,8 @@
       "canon_claims": false,
       "review_required": true,
       "audit": {
-        "status": "overlap_archive",
-        "decision": "rewrite_before_use",
+        "status": "reworked_known_theme",
+        "decision": "candidate_with_overlap",
         "related_publications": [
           411
         ],
@@ -535,10 +547,15 @@
         "not_canon_fact": true,
         "related_concept": "Омут памяти",
         "angle": "privacy",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "revision_reason": "Specific conflict rewritten; related archive theme retained explicitly.",
+        "content_type": "new_angle_known_theme",
+        "new_episode": false
       },
       "prospective_topic_id": "idea-84c92c0a704c186d",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "original_description": "Какую норму приватности пришлось бы обсудить, если бы Омут памяти появился в обычной школе? Уточнение: Не объявлять наблюдаемое воспоминание автоматически полным и объективным доказательством без проверки контекста.",
+      "template_family": "privacy"
     },
     {
       "id": "idea-ce6b6db0342983de",
@@ -611,10 +628,12 @@
         "not_canon_fact": true,
         "related_concept": "Омут памяти",
         "angle": "access",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-ce6b6db0342983de",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "access"
     },
     {
       "id": "idea-de7c73f1aba31af7",
@@ -687,10 +706,12 @@
         "not_canon_fact": true,
         "related_concept": "Омут памяти",
         "angle": "consent",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-de7c73f1aba31af7",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "consent"
     },
     {
       "id": "idea-6fbc29dd5329875e",
@@ -764,10 +785,12 @@
         "not_canon_fact": true,
         "related_concept": "Омут памяти",
         "angle": "failure",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-6fbc29dd5329875e",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "failure"
     },
     {
       "id": "idea-e74399758b437254",
@@ -843,10 +866,12 @@
         "not_canon_fact": true,
         "related_concept": "Омут памяти",
         "angle": "report",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-e74399758b437254",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "report"
     },
     {
       "id": "idea-435e225dec6599e8",
@@ -919,10 +944,12 @@
         "not_canon_fact": true,
         "related_concept": "Омут памяти",
         "angle": "review",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-435e225dec6599e8",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "review"
     },
     {
       "id": "idea-0482e366d19af9db",
@@ -995,10 +1022,12 @@
         "not_canon_fact": true,
         "related_concept": "Маховик времени",
         "angle": "privacy",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-0482e366d19af9db",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "privacy"
     },
     {
       "id": "idea-5e7e495a232585e0",
@@ -1071,10 +1100,12 @@
         "not_canon_fact": true,
         "related_concept": "Маховик времени",
         "angle": "access",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-5e7e495a232585e0",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "access"
     },
     {
       "id": "idea-637a7def6dcac71e",
@@ -1147,15 +1178,17 @@
         "not_canon_fact": true,
         "related_concept": "Маховик времени",
         "angle": "consent",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-637a7def6dcac71e",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "consent"
     },
     {
       "id": "idea-f775807ec833dde7",
       "title": "Маховик времени — failure",
-      "description": "Литературный эксперимент, не канон. Написать короткую комическую сцену: Маховик времени работает по инструкции, но пользователь понял задачу буквально. Уточнение: Не утверждать произвольное безопасное изменение прошлого: конкретные ограничения требуют отдельной проверки.",
+      "description": "Литературный эксперимент, не канон: бухгалтерия получила два отчёта об одном отработанном часе и требует единственную квитанцию. Комедия о правилах отчётности; не инструкция по изменению прошлого. Уточнение: Не утверждать произвольное безопасное изменение прошлого: конкретные ограничения требуют отдельной проверки.",
       "hex": "TMT | WRK | TXT | HUM",
       "characters": [],
       "episode": null,
@@ -1216,8 +1249,8 @@
       "canon_claims": false,
       "review_required": true,
       "audit": {
-        "status": "overlap_archive",
-        "decision": "rewrite_before_use",
+        "status": "reworked_known_theme",
+        "decision": "candidate_with_overlap",
         "related_publications": [
           404
         ],
@@ -1228,10 +1261,15 @@
         "not_canon_fact": true,
         "related_concept": "Маховик времени",
         "angle": "failure",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "revision_reason": "Specific conflict rewritten; related archive theme retained explicitly.",
+        "content_type": "new_angle_known_theme",
+        "new_episode": false
       },
       "prospective_topic_id": "idea-f775807ec833dde7",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "original_description": "Литературный эксперимент, не канон. Написать короткую комическую сцену: Маховик времени работает по инструкции, но пользователь понял задачу буквально. Уточнение: Не утверждать произвольное безопасное изменение прошлого: конкретные ограничения требуют отдельной проверки.",
+      "template_family": "failure"
     },
     {
       "id": "idea-d2b349c3d58aeb5f",
@@ -1307,10 +1345,12 @@
         "not_canon_fact": true,
         "related_concept": "Маховик времени",
         "angle": "report",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-d2b349c3d58aeb5f",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "report"
     },
     {
       "id": "idea-3ff6bff6d33cd276",
@@ -1376,10 +1416,12 @@
         "not_canon_fact": true,
         "related_concept": "Маховик времени",
         "angle": "review",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-3ff6bff6d33cd276",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "review"
     },
     {
       "id": "idea-06f27220b982fe4f",
@@ -1451,10 +1493,12 @@
         "not_canon_fact": true,
         "related_concept": "Карта Мародёров",
         "angle": "privacy",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-06f27220b982fe4f",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "privacy"
     },
     {
       "id": "idea-9c15e014b4ae0a46",
@@ -1524,10 +1568,12 @@
         "not_canon_fact": true,
         "related_concept": "Карта Мародёров",
         "angle": "access",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-9c15e014b4ae0a46",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "access"
     },
     {
       "id": "idea-70650628e27361cc",
@@ -1597,10 +1643,12 @@
         "not_canon_fact": true,
         "related_concept": "Карта Мародёров",
         "angle": "consent",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-70650628e27361cc",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "consent"
     },
     {
       "id": "idea-35fe6418d2ad6535",
@@ -1673,10 +1721,12 @@
         "not_canon_fact": true,
         "related_concept": "Карта Мародёров",
         "angle": "failure",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-35fe6418d2ad6535",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "failure"
     },
     {
       "id": "idea-f3799285e06fe258",
@@ -1749,10 +1799,12 @@
         "not_canon_fact": true,
         "related_concept": "Карта Мародёров",
         "angle": "report",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-f3799285e06fe258",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "report"
     },
     {
       "id": "idea-6aed9d3c5b5c4077",
@@ -1794,10 +1846,12 @@
         "not_canon_fact": true,
         "related_concept": "Карта Мародёров",
         "angle": "review",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-6aed9d3c5b5c4077",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "review"
     },
     {
       "id": "idea-3209bf347e86b6bc",
@@ -1870,10 +1924,12 @@
         "not_canon_fact": true,
         "related_concept": "Зеркало Еиналеж",
         "angle": "privacy",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-3209bf347e86b6bc",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "privacy"
     },
     {
       "id": "idea-b0227b83ef839b59",
@@ -1946,10 +2002,12 @@
         "not_canon_fact": true,
         "related_concept": "Зеркало Еиналеж",
         "angle": "access",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-b0227b83ef839b59",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "access"
     },
     {
       "id": "idea-f68155698e25474b",
@@ -2022,10 +2080,12 @@
         "not_canon_fact": true,
         "related_concept": "Зеркало Еиналеж",
         "angle": "consent",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-f68155698e25474b",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "consent"
     },
     {
       "id": "idea-0cff7212a8ab3ed7",
@@ -2101,10 +2161,12 @@
         "not_canon_fact": true,
         "related_concept": "Зеркало Еиналеж",
         "angle": "failure",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-0cff7212a8ab3ed7",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "failure"
     },
     {
       "id": "idea-6af12cfead408118",
@@ -2180,10 +2242,12 @@
         "not_canon_fact": true,
         "related_concept": "Зеркало Еиналеж",
         "angle": "report",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-6af12cfead408118",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "report"
     },
     {
       "id": "idea-dca66912ab958118",
@@ -2256,10 +2320,12 @@
         "not_canon_fact": true,
         "related_concept": "Зеркало Еиналеж",
         "angle": "review",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-dca66912ab958118",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "review"
     },
     {
       "id": "idea-ffa02ccdd02a29b9",
@@ -2329,10 +2395,12 @@
         "not_canon_fact": true,
         "related_concept": "Омнинокль",
         "angle": "privacy",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-ffa02ccdd02a29b9",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "privacy"
     },
     {
       "id": "idea-e1bed874ec1bc1f9",
@@ -2402,10 +2470,12 @@
         "not_canon_fact": true,
         "related_concept": "Омнинокль",
         "angle": "access",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-e1bed874ec1bc1f9",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "access"
     },
     {
       "id": "idea-f8d6daf6f2625aa3",
@@ -2475,10 +2545,12 @@
         "not_canon_fact": true,
         "related_concept": "Омнинокль",
         "angle": "consent",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-f8d6daf6f2625aa3",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "consent"
     },
     {
       "id": "idea-a57ffdbeba565123",
@@ -2551,10 +2623,12 @@
         "not_canon_fact": true,
         "related_concept": "Омнинокль",
         "angle": "failure",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-a57ffdbeba565123",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "failure"
     },
     {
       "id": "idea-647806f9ea9ce583",
@@ -2627,10 +2701,12 @@
         "not_canon_fact": true,
         "related_concept": "Омнинокль",
         "angle": "report",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-647806f9ea9ce583",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "report"
     },
     {
       "id": "idea-4e233359177ae571",
@@ -2664,15 +2740,17 @@
         "not_canon_fact": true,
         "related_concept": "Омнинокль",
         "angle": "review",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-4e233359177ae571",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "review"
     },
     {
       "id": "idea-5a9da0b86b674b0d",
       "title": "Самопишущее перо — privacy",
-      "description": "Какую норму приватности пришлось бы обсудить, если бы Самопишущее перо появился в обычной школе?",
+      "description": "Литературный эксперимент, не канон: ученик проверяет макет интервью и обнаруживает реплики, которых не произносил. Обсудить согласование цитат до печати; не пересказывать слежку Риты.",
       "hex": "DEB | TXT",
       "characters": [],
       "episode": null,
@@ -2727,8 +2805,8 @@
       "canon_claims": false,
       "review_required": true,
       "audit": {
-        "status": "overlap_archive",
-        "decision": "rewrite_before_use",
+        "status": "reworked_known_theme",
+        "decision": "candidate_with_overlap",
         "related_publications": [
           442
         ],
@@ -2739,10 +2817,15 @@
         "not_canon_fact": true,
         "related_concept": "Самопишущее перо",
         "angle": "privacy",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "revision_reason": "Specific conflict rewritten; related archive theme retained explicitly.",
+        "content_type": "new_angle_known_theme",
+        "new_episode": false
       },
       "prospective_topic_id": "idea-5a9da0b86b674b0d",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "original_description": "Какую норму приватности пришлось бы обсудить, если бы Самопишущее перо появился в обычной школе?",
+      "template_family": "privacy"
     },
     {
       "id": "idea-1e97bca9336298da",
@@ -2812,10 +2895,12 @@
         "not_canon_fact": true,
         "related_concept": "Самопишущее перо",
         "angle": "access",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-1e97bca9336298da",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "access"
     },
     {
       "id": "idea-352a0880108e42fe",
@@ -2885,10 +2970,12 @@
         "not_canon_fact": true,
         "related_concept": "Самопишущее перо",
         "angle": "consent",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-352a0880108e42fe",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "consent"
     },
     {
       "id": "idea-0d08e8ab6984f1ce",
@@ -2961,10 +3048,12 @@
         "not_canon_fact": true,
         "related_concept": "Самопишущее перо",
         "angle": "failure",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-0d08e8ab6984f1ce",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "failure"
     },
     {
       "id": "idea-a4a05eb07fa29117",
@@ -3037,10 +3126,12 @@
         "not_canon_fact": true,
         "related_concept": "Самопишущее перо",
         "angle": "report",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-a4a05eb07fa29117",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "report"
     },
     {
       "id": "idea-1701237bbb63fda2",
@@ -3089,10 +3180,12 @@
         "not_canon_fact": true,
         "related_concept": "Самопишущее перо",
         "angle": "review",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-1701237bbb63fda2",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "review"
     },
     {
       "id": "idea-6013be4a1ab79c17",
@@ -3162,10 +3255,12 @@
         "not_canon_fact": true,
         "related_concept": "Непреложный обет",
         "angle": "privacy",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-6013be4a1ab79c17",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "privacy"
     },
     {
       "id": "idea-128acad2d07df476",
@@ -3235,10 +3330,12 @@
         "not_canon_fact": true,
         "related_concept": "Непреложный обет",
         "angle": "access",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-128acad2d07df476",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "access"
     },
     {
       "id": "idea-89482f88139d1bde",
@@ -3308,10 +3405,12 @@
         "not_canon_fact": true,
         "related_concept": "Непреложный обет",
         "angle": "consent",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-89482f88139d1bde",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "consent"
     },
     {
       "id": "idea-9c5d6d46fd88671c",
@@ -3384,10 +3483,12 @@
         "not_canon_fact": true,
         "related_concept": "Непреложный обет",
         "angle": "failure",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-9c5d6d46fd88671c",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "failure"
     },
     {
       "id": "idea-0e06052df030a42d",
@@ -3460,10 +3561,12 @@
         "not_canon_fact": true,
         "related_concept": "Непреложный обет",
         "angle": "report",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-0e06052df030a42d",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "report"
     },
     {
       "id": "idea-e211d45b3760addd",
@@ -3497,10 +3600,12 @@
         "not_canon_fact": true,
         "related_concept": "Непреложный обет",
         "angle": "review",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-e211d45b3760addd",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "review"
     },
     {
       "id": "idea-d61b250eb4c048ec",
@@ -3570,10 +3675,12 @@
         "not_canon_fact": true,
         "related_concept": "Феликс Фелицис",
         "angle": "privacy",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-d61b250eb4c048ec",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "privacy"
     },
     {
       "id": "idea-cc727d2157f4bc09",
@@ -3643,10 +3750,12 @@
         "not_canon_fact": true,
         "related_concept": "Феликс Фелицис",
         "angle": "access",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-cc727d2157f4bc09",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "access"
     },
     {
       "id": "idea-24943894f4304093",
@@ -3716,10 +3825,12 @@
         "not_canon_fact": true,
         "related_concept": "Феликс Фелицис",
         "angle": "consent",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-24943894f4304093",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "consent"
     },
     {
       "id": "idea-6a73ff2e9cd5ce44",
@@ -3792,10 +3903,12 @@
         "not_canon_fact": true,
         "related_concept": "Феликс Фелицис",
         "angle": "failure",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-6a73ff2e9cd5ce44",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "failure"
     },
     {
       "id": "idea-2158ba355c62dd07",
@@ -3868,10 +3981,12 @@
         "not_canon_fact": true,
         "related_concept": "Феликс Фелицис",
         "angle": "report",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-2158ba355c62dd07",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "report"
     },
     {
       "id": "idea-1f85383e9993a334",
@@ -3905,15 +4020,17 @@
         "not_canon_fact": true,
         "related_concept": "Феликс Фелицис",
         "angle": "review",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-1f85383e9993a334",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "review"
     },
     {
       "id": "idea-d11d476b8ee89762",
       "title": "Сыворотка правды — privacy",
-      "description": "Какую норму приватности пришлось бы обсудить, если бы Сыворотка правды появился в обычной школе? Уточнение: Не представлять сыворотку безотказным доказательством: возможны сопротивление и противоядие.",
+      "description": "Фанатская гипотеза: после добровольного учебного опыта с сывороткой ученик отзывает разрешение хранить протокол. Обсудить срок хранения и право на отзыв, а не расследование дела Сириуса. Уточнение: Не представлять сыворотку безотказным доказательством: возможны сопротивление и противоядие.",
       "hex": "DEB | TXT",
       "characters": [],
       "episode": null,
@@ -3968,8 +4085,8 @@
       "canon_claims": false,
       "review_required": true,
       "audit": {
-        "status": "overlap_archive",
-        "decision": "rewrite_before_use",
+        "status": "reworked_known_theme",
+        "decision": "candidate_with_overlap",
         "related_publications": [
           71
         ],
@@ -3980,10 +4097,15 @@
         "not_canon_fact": true,
         "related_concept": "Сыворотка правды",
         "angle": "privacy",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "revision_reason": "Specific conflict rewritten; related archive theme retained explicitly.",
+        "content_type": "new_angle_known_theme",
+        "new_episode": false
       },
       "prospective_topic_id": "idea-d11d476b8ee89762",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "original_description": "Какую норму приватности пришлось бы обсудить, если бы Сыворотка правды появился в обычной школе? Уточнение: Не представлять сыворотку безотказным доказательством: возможны сопротивление и противоядие.",
+      "template_family": "privacy"
     },
     {
       "id": "idea-e97a03877e38dbcb",
@@ -4053,10 +4175,12 @@
         "not_canon_fact": true,
         "related_concept": "Сыворотка правды",
         "angle": "access",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-e97a03877e38dbcb",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "access"
     },
     {
       "id": "idea-ab5dc54de5f62c21",
@@ -4126,10 +4250,12 @@
         "not_canon_fact": true,
         "related_concept": "Сыворотка правды",
         "angle": "consent",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-ab5dc54de5f62c21",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "consent"
     },
     {
       "id": "idea-2139663e7f4e524c",
@@ -4202,10 +4328,12 @@
         "not_canon_fact": true,
         "related_concept": "Сыворотка правды",
         "angle": "failure",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-2139663e7f4e524c",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "failure"
     },
     {
       "id": "idea-49cbd08a4e5e4ded",
@@ -4278,10 +4406,12 @@
         "not_canon_fact": true,
         "related_concept": "Сыворотка правды",
         "angle": "report",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-49cbd08a4e5e4ded",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "report"
     },
     {
       "id": "idea-af6fb2c6f2f6e3e2",
@@ -4315,10 +4445,12 @@
         "not_canon_fact": true,
         "related_concept": "Сыворотка правды",
         "angle": "review",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-af6fb2c6f2f6e3e2",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "review"
     },
     {
       "id": "idea-a0876b2f323b7c9f",
@@ -4392,10 +4524,12 @@
         "not_canon_fact": true,
         "related_concept": "Оборотное зелье",
         "angle": "privacy",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-a0876b2f323b7c9f",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "privacy"
     },
     {
       "id": "idea-6b6e556c31e64fdc",
@@ -4469,10 +4603,12 @@
         "not_canon_fact": true,
         "related_concept": "Оборотное зелье",
         "angle": "access",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-6b6e556c31e64fdc",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "access"
     },
     {
       "id": "idea-78023096afaf53f9",
@@ -4546,10 +4682,12 @@
         "not_canon_fact": true,
         "related_concept": "Оборотное зелье",
         "angle": "consent",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-78023096afaf53f9",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "consent"
     },
     {
       "id": "idea-ca78c3f8619ef05c",
@@ -4626,10 +4764,12 @@
         "not_canon_fact": true,
         "related_concept": "Оборотное зелье",
         "angle": "failure",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-ca78c3f8619ef05c",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "failure"
     },
     {
       "id": "idea-8d934d999578eead",
@@ -4706,10 +4846,12 @@
         "not_canon_fact": true,
         "related_concept": "Оборотное зелье",
         "angle": "report",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-8d934d999578eead",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "report"
     },
     {
       "id": "idea-835403c8a33c918b",
@@ -4783,15 +4925,17 @@
         "not_canon_fact": true,
         "related_concept": "Оборотное зелье",
         "angle": "review",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-835403c8a33c918b",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "review"
     },
     {
       "id": "idea-8460f185792259a6",
       "title": "Любовное зелье — privacy",
-      "description": "Какую норму приватности пришлось бы обсудить, если бы Любовное зелье появился в обычной школе? Уточнение: Не называть действие настоящей любовью; обсессия и согласие — разные вещи.",
+      "description": "Фанатская гипотеза: редактор школьного каталога решает, нужно ли раскрывать состав подарка, который может содержать любовное зелье. Новый ракурс известной темы личных границ, не новый эпизод и не романтизация принуждения. Уточнение: Не называть действие настоящей любовью; обсессия и согласие — разные вещи.",
       "hex": "POT | LOV | DEB | TXT",
       "characters": [],
       "episode": null,
@@ -4852,8 +4996,8 @@
       "canon_claims": false,
       "review_required": true,
       "audit": {
-        "status": "overlap_archive",
-        "decision": "rewrite_before_use",
+        "status": "reworked_known_theme",
+        "decision": "candidate_with_overlap",
         "related_publications": [
           89,
           430,
@@ -4866,10 +5010,15 @@
         "not_canon_fact": true,
         "related_concept": "Любовное зелье",
         "angle": "privacy",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "revision_reason": "Specific conflict rewritten; related archive theme retained explicitly.",
+        "content_type": "new_angle_known_theme",
+        "new_episode": false
       },
       "prospective_topic_id": "idea-8460f185792259a6",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "original_description": "Какую норму приватности пришлось бы обсудить, если бы Любовное зелье появился в обычной школе? Уточнение: Не называть действие настоящей любовью; обсессия и согласие — разные вещи.",
+      "template_family": "privacy"
     },
     {
       "id": "idea-e88a26ff4abcf3c6",
@@ -4945,10 +5094,12 @@
         "not_canon_fact": true,
         "related_concept": "Любовное зелье",
         "angle": "access",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-e88a26ff4abcf3c6",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "access"
     },
     {
       "id": "idea-1f9f52fb2ed6e940",
@@ -5027,10 +5178,12 @@
         "not_canon_fact": true,
         "related_concept": "Любовное зелье",
         "angle": "consent",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-1f9f52fb2ed6e940",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "consent"
     },
     {
       "id": "idea-65a73815bfd52e4f",
@@ -5107,10 +5260,12 @@
         "not_canon_fact": true,
         "related_concept": "Любовное зелье",
         "angle": "failure",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-65a73815bfd52e4f",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "failure"
     },
     {
       "id": "idea-888df5302ab4760d",
@@ -5189,10 +5344,12 @@
         "not_canon_fact": true,
         "related_concept": "Любовное зелье",
         "angle": "report",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-888df5302ab4760d",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "report"
     },
     {
       "id": "idea-ef530745c11f9953",
@@ -5270,10 +5427,12 @@
         "not_canon_fact": true,
         "related_concept": "Любовное зелье",
         "angle": "review",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-ef530745c11f9953",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "review"
     },
     {
       "id": "idea-005131ea014ffd67",
@@ -5346,10 +5505,12 @@
         "not_canon_fact": true,
         "related_concept": "Бузинная палочка",
         "angle": "privacy",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-005131ea014ffd67",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "privacy"
     },
     {
       "id": "idea-726899aecc4198bf",
@@ -5422,10 +5583,12 @@
         "not_canon_fact": true,
         "related_concept": "Бузинная палочка",
         "angle": "access",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-726899aecc4198bf",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "access"
     },
     {
       "id": "idea-1b304a8ed829e0cc",
@@ -5498,10 +5661,12 @@
         "not_canon_fact": true,
         "related_concept": "Бузинная палочка",
         "angle": "consent",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-1b304a8ed829e0cc",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "consent"
     },
     {
       "id": "idea-d900c2e20866b47d",
@@ -5577,10 +5742,12 @@
         "not_canon_fact": true,
         "related_concept": "Бузинная палочка",
         "angle": "failure",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-d900c2e20866b47d",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "failure"
     },
     {
       "id": "idea-dcd42792e2fce756",
@@ -5656,10 +5823,12 @@
         "not_canon_fact": true,
         "related_concept": "Бузинная палочка",
         "angle": "report",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-dcd42792e2fce756",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "report"
     },
     {
       "id": "idea-d5b50f44109c294e",
@@ -5732,10 +5901,12 @@
         "not_canon_fact": true,
         "related_concept": "Бузинная палочка",
         "angle": "review",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-d5b50f44109c294e",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "review"
     },
     {
       "id": "idea-13b0b8c71b0b0904",
@@ -5808,10 +5979,12 @@
         "not_canon_fact": true,
         "related_concept": "Мантия-невидимка",
         "angle": "privacy",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-13b0b8c71b0b0904",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "privacy"
     },
     {
       "id": "idea-7cf45d01cb06e3ae",
@@ -5884,10 +6057,12 @@
         "not_canon_fact": true,
         "related_concept": "Мантия-невидимка",
         "angle": "access",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-7cf45d01cb06e3ae",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "access"
     },
     {
       "id": "idea-c22cdeb22eceddd6",
@@ -5960,10 +6135,12 @@
         "not_canon_fact": true,
         "related_concept": "Мантия-невидимка",
         "angle": "consent",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-c22cdeb22eceddd6",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "consent"
     },
     {
       "id": "idea-efb492a29544015a",
@@ -6039,10 +6216,12 @@
         "not_canon_fact": true,
         "related_concept": "Мантия-невидимка",
         "angle": "failure",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-efb492a29544015a",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "failure"
     },
     {
       "id": "idea-eea37c4d70f40eb1",
@@ -6118,10 +6297,12 @@
         "not_canon_fact": true,
         "related_concept": "Мантия-невидимка",
         "angle": "report",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-eea37c4d70f40eb1",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "report"
     },
     {
       "id": "idea-331a4316e4460640",
@@ -6187,10 +6368,12 @@
         "not_canon_fact": true,
         "related_concept": "Мантия-невидимка",
         "angle": "review",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-331a4316e4460640",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "review"
     },
     {
       "id": "idea-44b5cb95c790a65a",
@@ -6260,10 +6443,12 @@
         "not_canon_fact": true,
         "related_concept": "Воскрешающий камень",
         "angle": "privacy",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-44b5cb95c790a65a",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "privacy"
     },
     {
       "id": "idea-12861e9107f2cf9c",
@@ -6333,10 +6518,12 @@
         "not_canon_fact": true,
         "related_concept": "Воскрешающий камень",
         "angle": "access",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-12861e9107f2cf9c",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "access"
     },
     {
       "id": "idea-7cecea44b9644ab7",
@@ -6406,10 +6593,12 @@
         "not_canon_fact": true,
         "related_concept": "Воскрешающий камень",
         "angle": "consent",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-7cecea44b9644ab7",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "consent"
     },
     {
       "id": "idea-f4ba7d2b7dfb049f",
@@ -6482,10 +6671,12 @@
         "not_canon_fact": true,
         "related_concept": "Воскрешающий камень",
         "angle": "failure",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-f4ba7d2b7dfb049f",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "failure"
     },
     {
       "id": "idea-3ffffde735b0fae9",
@@ -6558,10 +6749,12 @@
         "not_canon_fact": true,
         "related_concept": "Воскрешающий камень",
         "angle": "report",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-3ffffde735b0fae9",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "report"
     },
     {
       "id": "idea-2bbe198fc340015c",
@@ -6595,10 +6788,12 @@
         "not_canon_fact": true,
         "related_concept": "Воскрешающий камень",
         "angle": "review",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-2bbe198fc340015c",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "review"
     },
     {
       "id": "idea-102bc93bc72b4d68",
@@ -6671,10 +6866,12 @@
         "not_canon_fact": true,
         "related_concept": "Волшебные портреты",
         "angle": "privacy",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-102bc93bc72b4d68",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "privacy"
     },
     {
       "id": "idea-4cae135a7fef4ed0",
@@ -6747,10 +6944,12 @@
         "not_canon_fact": true,
         "related_concept": "Волшебные портреты",
         "angle": "access",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-4cae135a7fef4ed0",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "access"
     },
     {
       "id": "idea-037d18421677b928",
@@ -6823,10 +7022,12 @@
         "not_canon_fact": true,
         "related_concept": "Волшебные портреты",
         "angle": "consent",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-037d18421677b928",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "consent"
     },
     {
       "id": "idea-23911ae545727b12",
@@ -6902,10 +7103,12 @@
         "not_canon_fact": true,
         "related_concept": "Волшебные портреты",
         "angle": "failure",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-23911ae545727b12",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "failure"
     },
     {
       "id": "idea-a6efec6bd8dd131a",
@@ -6981,10 +7184,12 @@
         "not_canon_fact": true,
         "related_concept": "Волшебные портреты",
         "angle": "report",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-a6efec6bd8dd131a",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "report"
     },
     {
       "id": "idea-aae706e7e7b8730c",
@@ -7057,10 +7262,12 @@
         "not_canon_fact": true,
         "related_concept": "Волшебные портреты",
         "angle": "review",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-aae706e7e7b8730c",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "review"
     },
     {
       "id": "idea-ecff0ea3556dcf08",
@@ -7130,10 +7337,12 @@
         "not_canon_fact": true,
         "related_concept": "Движущиеся фотографии",
         "angle": "privacy",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-ecff0ea3556dcf08",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "privacy"
     },
     {
       "id": "idea-f9704145826f7e36",
@@ -7203,10 +7412,12 @@
         "not_canon_fact": true,
         "related_concept": "Движущиеся фотографии",
         "angle": "access",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-f9704145826f7e36",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "access"
     },
     {
       "id": "idea-f97b30d974d329d0",
@@ -7276,10 +7487,12 @@
         "not_canon_fact": true,
         "related_concept": "Движущиеся фотографии",
         "angle": "consent",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-f97b30d974d329d0",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "consent"
     },
     {
       "id": "idea-c6fe534c1df694f6",
@@ -7352,10 +7565,12 @@
         "not_canon_fact": true,
         "related_concept": "Движущиеся фотографии",
         "angle": "failure",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-c6fe534c1df694f6",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "failure"
     },
     {
       "id": "idea-647db07877613e10",
@@ -7428,10 +7643,12 @@
         "not_canon_fact": true,
         "related_concept": "Движущиеся фотографии",
         "angle": "report",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-647db07877613e10",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "report"
     },
     {
       "id": "idea-93fee215a70d4432",
@@ -7473,10 +7690,12 @@
         "not_canon_fact": true,
         "related_concept": "Движущиеся фотографии",
         "angle": "review",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-93fee215a70d4432",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "review"
     },
     {
       "id": "idea-5900cbc62658cecf",
@@ -7549,10 +7768,12 @@
         "not_canon_fact": true,
         "related_concept": "Говорящие письма",
         "angle": "privacy",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-5900cbc62658cecf",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "privacy"
     },
     {
       "id": "idea-74d6a15ad376f6f5",
@@ -7625,10 +7846,12 @@
         "not_canon_fact": true,
         "related_concept": "Говорящие письма",
         "angle": "access",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-74d6a15ad376f6f5",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "access"
     },
     {
       "id": "idea-494e75ca45cdba89",
@@ -7701,10 +7924,12 @@
         "not_canon_fact": true,
         "related_concept": "Говорящие письма",
         "angle": "consent",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-494e75ca45cdba89",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "consent"
     },
     {
       "id": "idea-4d1d9168a29d58f5",
@@ -7780,10 +8005,12 @@
         "not_canon_fact": true,
         "related_concept": "Говорящие письма",
         "angle": "failure",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-4d1d9168a29d58f5",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "failure"
     },
     {
       "id": "idea-97ffc77b8c3a81ce",
@@ -7859,10 +8086,12 @@
         "not_canon_fact": true,
         "related_concept": "Говорящие письма",
         "angle": "report",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-97ffc77b8c3a81ce",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "report"
     },
     {
       "id": "idea-3d789c724c0f239c",
@@ -7935,10 +8164,12 @@
         "not_canon_fact": true,
         "related_concept": "Говорящие письма",
         "angle": "review",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-3d789c724c0f239c",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "review"
     },
     {
       "id": "idea-1498c126ccada5c2",
@@ -8008,10 +8239,12 @@
         "not_canon_fact": true,
         "related_concept": "Портключ",
         "angle": "privacy",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-1498c126ccada5c2",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "privacy"
     },
     {
       "id": "idea-63576450d68adda9",
@@ -8081,10 +8314,12 @@
         "not_canon_fact": true,
         "related_concept": "Портключ",
         "angle": "access",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-63576450d68adda9",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "access"
     },
     {
       "id": "idea-a4c8e6a7591fa735",
@@ -8154,10 +8389,12 @@
         "not_canon_fact": true,
         "related_concept": "Портключ",
         "angle": "consent",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-a4c8e6a7591fa735",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "consent"
     },
     {
       "id": "idea-70929cecff846410",
@@ -8230,10 +8467,12 @@
         "not_canon_fact": true,
         "related_concept": "Портключ",
         "angle": "failure",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-70929cecff846410",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "failure"
     },
     {
       "id": "idea-5b98130b3148631d",
@@ -8306,10 +8545,12 @@
         "not_canon_fact": true,
         "related_concept": "Портключ",
         "angle": "report",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-5b98130b3148631d",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "report"
     },
     {
       "id": "idea-bbeed0a279fe02a3",
@@ -8343,10 +8584,12 @@
         "not_canon_fact": true,
         "related_concept": "Портключ",
         "angle": "review",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-bbeed0a279fe02a3",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "review"
     },
     {
       "id": "idea-3131379875ff365a",
@@ -8416,10 +8659,12 @@
         "not_canon_fact": true,
         "related_concept": "Летучий порох",
         "angle": "privacy",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-3131379875ff365a",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "privacy"
     },
     {
       "id": "idea-a20e9fde3d6e58f3",
@@ -8489,10 +8734,12 @@
         "not_canon_fact": true,
         "related_concept": "Летучий порох",
         "angle": "access",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-a20e9fde3d6e58f3",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "access"
     },
     {
       "id": "idea-6b29ca12431c8178",
@@ -8562,10 +8809,12 @@
         "not_canon_fact": true,
         "related_concept": "Летучий порох",
         "angle": "consent",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-6b29ca12431c8178",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "consent"
     },
     {
       "id": "idea-f439e242fe35999c",
@@ -8638,10 +8887,12 @@
         "not_canon_fact": true,
         "related_concept": "Летучий порох",
         "angle": "failure",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-f439e242fe35999c",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "failure"
     },
     {
       "id": "idea-d424f7d3bad47d09",
@@ -8714,10 +8965,12 @@
         "not_canon_fact": true,
         "related_concept": "Летучий порох",
         "angle": "report",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-d424f7d3bad47d09",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "report"
     },
     {
       "id": "idea-b3f537d6aee1d8e2",
@@ -8759,10 +9012,12 @@
         "not_canon_fact": true,
         "related_concept": "Летучий порох",
         "angle": "review",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-b3f537d6aee1d8e2",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "review"
     },
     {
       "id": "idea-8b2bb42468342c0f",
@@ -8832,10 +9087,12 @@
         "not_canon_fact": true,
         "related_concept": "Магический автобус",
         "angle": "privacy",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-8b2bb42468342c0f",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "privacy"
     },
     {
       "id": "idea-976facb9be5b39b6",
@@ -8905,10 +9162,12 @@
         "not_canon_fact": true,
         "related_concept": "Магический автобус",
         "angle": "access",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-976facb9be5b39b6",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "access"
     },
     {
       "id": "idea-b423703d8c1f866e",
@@ -8978,10 +9237,12 @@
         "not_canon_fact": true,
         "related_concept": "Магический автобус",
         "angle": "consent",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-b423703d8c1f866e",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "consent"
     },
     {
       "id": "idea-3fbf488bb47e370d",
@@ -9054,10 +9315,12 @@
         "not_canon_fact": true,
         "related_concept": "Магический автобус",
         "angle": "failure",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-3fbf488bb47e370d",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "failure"
     },
     {
       "id": "idea-507fc304573bfa46",
@@ -9130,10 +9393,12 @@
         "not_canon_fact": true,
         "related_concept": "Магический автобус",
         "angle": "report",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-507fc304573bfa46",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "report"
     },
     {
       "id": "idea-9a4b61ec2e63b6ab",
@@ -9167,10 +9432,12 @@
         "not_canon_fact": true,
         "related_concept": "Магический автобус",
         "angle": "review",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-9a4b61ec2e63b6ab",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "review"
     },
     {
       "id": "idea-d3aecfe8694e5991",
@@ -9240,10 +9507,12 @@
         "not_canon_fact": true,
         "related_concept": "Совиная почта",
         "angle": "privacy",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-d3aecfe8694e5991",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "privacy"
     },
     {
       "id": "idea-91e4dc92a0d152be",
@@ -9313,10 +9582,12 @@
         "not_canon_fact": true,
         "related_concept": "Совиная почта",
         "angle": "access",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-91e4dc92a0d152be",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "access"
     },
     {
       "id": "idea-74026364b35cd743",
@@ -9386,10 +9657,12 @@
         "not_canon_fact": true,
         "related_concept": "Совиная почта",
         "angle": "consent",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-74026364b35cd743",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "consent"
     },
     {
       "id": "idea-cd41e82d5f149479",
@@ -9462,10 +9735,12 @@
         "not_canon_fact": true,
         "related_concept": "Совиная почта",
         "angle": "failure",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-cd41e82d5f149479",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "failure"
     },
     {
       "id": "idea-15ab3842db4524b9",
@@ -9538,10 +9813,12 @@
         "not_canon_fact": true,
         "related_concept": "Совиная почта",
         "angle": "report",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-15ab3842db4524b9",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "report"
     },
     {
       "id": "idea-e11b8c579ac35516",
@@ -9575,10 +9852,12 @@
         "not_canon_fact": true,
         "related_concept": "Совиная почта",
         "angle": "review",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-e11b8c579ac35516",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "review"
     },
     {
       "id": "idea-52335a620092d603",
@@ -9652,10 +9931,12 @@
         "not_canon_fact": true,
         "related_concept": "Квиддичный снитч",
         "angle": "privacy",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-52335a620092d603",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "privacy"
     },
     {
       "id": "idea-751960f2b8340153",
@@ -9729,10 +10010,12 @@
         "not_canon_fact": true,
         "related_concept": "Квиддичный снитч",
         "angle": "access",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-751960f2b8340153",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "access"
     },
     {
       "id": "idea-3e5855f048453775",
@@ -9806,10 +10089,12 @@
         "not_canon_fact": true,
         "related_concept": "Квиддичный снитч",
         "angle": "consent",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-3e5855f048453775",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "consent"
     },
     {
       "id": "idea-bd42a3d8d0e93180",
@@ -9886,10 +10171,12 @@
         "not_canon_fact": true,
         "related_concept": "Квиддичный снитч",
         "angle": "failure",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-bd42a3d8d0e93180",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "failure"
     },
     {
       "id": "idea-c4bce8ce8d54025d",
@@ -9966,10 +10253,12 @@
         "not_canon_fact": true,
         "related_concept": "Квиддичный снитч",
         "angle": "report",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-c4bce8ce8d54025d",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "report"
     },
     {
       "id": "idea-edfc0540f8e73c77",
@@ -10043,10 +10332,12 @@
         "not_canon_fact": true,
         "related_concept": "Квиддичный снитч",
         "angle": "review",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-edfc0540f8e73c77",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "review"
     },
     {
       "id": "idea-4e1571af2b4f7ddc",
@@ -10116,10 +10407,12 @@
         "not_canon_fact": true,
         "related_concept": "Самопомешивающийся котёл",
         "angle": "privacy",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-4e1571af2b4f7ddc",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "privacy"
     },
     {
       "id": "idea-56d2d7d20cc67801",
@@ -10189,10 +10482,12 @@
         "not_canon_fact": true,
         "related_concept": "Самопомешивающийся котёл",
         "angle": "access",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-56d2d7d20cc67801",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "access"
     },
     {
       "id": "idea-20e07cd1c065348c",
@@ -10262,10 +10557,12 @@
         "not_canon_fact": true,
         "related_concept": "Самопомешивающийся котёл",
         "angle": "consent",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-20e07cd1c065348c",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "consent"
     },
     {
       "id": "idea-655d9034419412ef",
@@ -10338,10 +10635,12 @@
         "not_canon_fact": true,
         "related_concept": "Самопомешивающийся котёл",
         "angle": "failure",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-655d9034419412ef",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "failure"
     },
     {
       "id": "idea-53ac01965a48c8af",
@@ -10414,10 +10713,12 @@
         "not_canon_fact": true,
         "related_concept": "Самопомешивающийся котёл",
         "angle": "report",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-53ac01965a48c8af",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "report"
     },
     {
       "id": "idea-b87b508718150940",
@@ -10459,10 +10760,12 @@
         "not_canon_fact": true,
         "related_concept": "Самопомешивающийся котёл",
         "angle": "review",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-b87b508718150940",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "review"
     },
     {
       "id": "idea-67eefe2d397bb6bc",
@@ -10532,10 +10835,12 @@
         "not_canon_fact": true,
         "related_concept": "Сумка с расширенным пространством",
         "angle": "privacy",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-67eefe2d397bb6bc",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "privacy"
     },
     {
       "id": "idea-9844d6d4458413b7",
@@ -10605,10 +10910,12 @@
         "not_canon_fact": true,
         "related_concept": "Сумка с расширенным пространством",
         "angle": "access",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-9844d6d4458413b7",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "access"
     },
     {
       "id": "idea-5b337efb8847ee93",
@@ -10678,10 +10985,12 @@
         "not_canon_fact": true,
         "related_concept": "Сумка с расширенным пространством",
         "angle": "consent",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-5b337efb8847ee93",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "consent"
     },
     {
       "id": "idea-e1c77d0779b06060",
@@ -10754,10 +11063,12 @@
         "not_canon_fact": true,
         "related_concept": "Сумка с расширенным пространством",
         "angle": "failure",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-e1c77d0779b06060",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "failure"
     },
     {
       "id": "idea-b4c43e000f8f8d90",
@@ -10830,10 +11141,12 @@
         "not_canon_fact": true,
         "related_concept": "Сумка с расширенным пространством",
         "angle": "report",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-b4c43e000f8f8d90",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "report"
     },
     {
       "id": "idea-6cdc943394363c95",
@@ -10867,15 +11180,17 @@
         "not_canon_fact": true,
         "related_concept": "Сумка с расширенным пространством",
         "angle": "review",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-6cdc943394363c95",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "review"
     },
     {
       "id": "idea-fead4de652673dba",
       "title": "Боггарт — privacy",
-      "description": "Какую норму приватности пришлось бы обсудить, если бы Боггарт появился в обычной школе?",
+      "description": "Фанатская гипотеза: школьный архив хранит список страхов после занятия с боггартом. Кто вправе потребовать его удаления? Не обсуждать камеру или поведение без наблюдателя.",
       "hex": "BOG | DEB | TXT",
       "characters": [],
       "episode": null,
@@ -10933,8 +11248,8 @@
       "canon_claims": false,
       "review_required": true,
       "audit": {
-        "status": "overlap_archive",
-        "decision": "rewrite_before_use",
+        "status": "reworked_known_theme",
+        "decision": "candidate_with_overlap",
         "related_publications": [
           435
         ],
@@ -10945,10 +11260,15 @@
         "not_canon_fact": true,
         "related_concept": "Боггарт",
         "angle": "privacy",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "revision_reason": "Specific conflict rewritten; related archive theme retained explicitly.",
+        "content_type": "new_angle_known_theme",
+        "new_episode": false
       },
       "prospective_topic_id": "idea-fead4de652673dba",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "original_description": "Какую норму приватности пришлось бы обсудить, если бы Боггарт появился в обычной школе?",
+      "template_family": "privacy"
     },
     {
       "id": "idea-6912ee49c40dafe2",
@@ -11021,10 +11341,12 @@
         "not_canon_fact": true,
         "related_concept": "Боггарт",
         "angle": "access",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-6912ee49c40dafe2",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "access"
     },
     {
       "id": "idea-661777da80787263",
@@ -11097,10 +11419,12 @@
         "not_canon_fact": true,
         "related_concept": "Боггарт",
         "angle": "consent",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-661777da80787263",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "consent"
     },
     {
       "id": "idea-69c9affaa6e93c83",
@@ -11176,10 +11500,12 @@
         "not_canon_fact": true,
         "related_concept": "Боггарт",
         "angle": "failure",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-69c9affaa6e93c83",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "failure"
     },
     {
       "id": "idea-5d8d4fa81846c5cd",
@@ -11255,10 +11581,12 @@
         "not_canon_fact": true,
         "related_concept": "Боггарт",
         "angle": "report",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-5d8d4fa81846c5cd",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "report"
     },
     {
       "id": "idea-69fedb2c0180cca9",
@@ -11331,10 +11659,12 @@
         "not_canon_fact": true,
         "related_concept": "Боггарт",
         "angle": "review",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-69fedb2c0180cca9",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "review"
     },
     {
       "id": "idea-b159ccd839336c24",
@@ -11407,10 +11737,12 @@
         "not_canon_fact": true,
         "related_concept": "Патронус",
         "angle": "privacy",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-b159ccd839336c24",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "privacy"
     },
     {
       "id": "idea-1e31d77e81e081e3",
@@ -11483,10 +11815,12 @@
         "not_canon_fact": true,
         "related_concept": "Патронус",
         "angle": "access",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-1e31d77e81e081e3",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "access"
     },
     {
       "id": "idea-167c6e1d89cd477a",
@@ -11559,10 +11893,12 @@
         "not_canon_fact": true,
         "related_concept": "Патронус",
         "angle": "consent",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-167c6e1d89cd477a",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "consent"
     },
     {
       "id": "idea-7e2eaf746dbb9086",
@@ -11638,10 +11974,12 @@
         "not_canon_fact": true,
         "related_concept": "Патронус",
         "angle": "failure",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-7e2eaf746dbb9086",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "failure"
     },
     {
       "id": "idea-8770085382c3b074",
@@ -11717,10 +12055,12 @@
         "not_canon_fact": true,
         "related_concept": "Патронус",
         "angle": "report",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-8770085382c3b074",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "report"
     },
     {
       "id": "idea-9beebe9e6b15b2ba",
@@ -11772,10 +12112,12 @@
         "not_canon_fact": true,
         "related_concept": "Патронус",
         "angle": "review",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-9beebe9e6b15b2ba",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "review"
     },
     {
       "id": "idea-0ad214706993c596",
@@ -11845,10 +12187,12 @@
         "not_canon_fact": true,
         "related_concept": "Фестрал",
         "angle": "privacy",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-0ad214706993c596",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "privacy"
     },
     {
       "id": "idea-1ca1a0b1a16407b1",
@@ -11918,10 +12262,12 @@
         "not_canon_fact": true,
         "related_concept": "Фестрал",
         "angle": "access",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-1ca1a0b1a16407b1",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "access"
     },
     {
       "id": "idea-2ad51107b998752c",
@@ -11991,10 +12337,12 @@
         "not_canon_fact": true,
         "related_concept": "Фестрал",
         "angle": "consent",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-2ad51107b998752c",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "consent"
     },
     {
       "id": "idea-d2c487003c93b8ac",
@@ -12067,10 +12415,12 @@
         "not_canon_fact": true,
         "related_concept": "Фестрал",
         "angle": "failure",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-d2c487003c93b8ac",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "failure"
     },
     {
       "id": "idea-2cadca21358587e1",
@@ -12143,10 +12493,12 @@
         "not_canon_fact": true,
         "related_concept": "Фестрал",
         "angle": "report",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-2cadca21358587e1",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "report"
     },
     {
       "id": "idea-f818c1b52a90fd95",
@@ -12180,10 +12532,12 @@
         "not_canon_fact": true,
         "related_concept": "Фестрал",
         "angle": "review",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-f818c1b52a90fd95",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "review"
     },
     {
       "id": "idea-7efe1397f5183799",
@@ -12253,10 +12607,12 @@
         "not_canon_fact": true,
         "related_concept": "Гиппогриф",
         "angle": "privacy",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-7efe1397f5183799",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "privacy"
     },
     {
       "id": "idea-4a3cd32b86f7582e",
@@ -12326,10 +12682,12 @@
         "not_canon_fact": true,
         "related_concept": "Гиппогриф",
         "angle": "access",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-4a3cd32b86f7582e",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "access"
     },
     {
       "id": "idea-570f3890b24eef95",
@@ -12399,10 +12757,12 @@
         "not_canon_fact": true,
         "related_concept": "Гиппогриф",
         "angle": "consent",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-570f3890b24eef95",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "consent"
     },
     {
       "id": "idea-6c63598805286462",
@@ -12475,10 +12835,12 @@
         "not_canon_fact": true,
         "related_concept": "Гиппогриф",
         "angle": "failure",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-6c63598805286462",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "failure"
     },
     {
       "id": "idea-bc6e659ee54e455c",
@@ -12551,10 +12913,12 @@
         "not_canon_fact": true,
         "related_concept": "Гиппогриф",
         "angle": "report",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-bc6e659ee54e455c",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "report"
     },
     {
       "id": "idea-803aec5a9f95fabe",
@@ -12588,10 +12952,12 @@
         "not_canon_fact": true,
         "related_concept": "Гиппогриф",
         "angle": "review",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-803aec5a9f95fabe",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "review"
     },
     {
       "id": "idea-aa00e9324c956bf5",
@@ -12661,10 +13027,12 @@
         "not_canon_fact": true,
         "related_concept": "Нюхлер",
         "angle": "privacy",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-aa00e9324c956bf5",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "privacy"
     },
     {
       "id": "idea-6113bb4e36778b7d",
@@ -12734,10 +13102,12 @@
         "not_canon_fact": true,
         "related_concept": "Нюхлер",
         "angle": "access",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-6113bb4e36778b7d",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "access"
     },
     {
       "id": "idea-80602c8c2fa1d2ed",
@@ -12807,10 +13177,12 @@
         "not_canon_fact": true,
         "related_concept": "Нюхлер",
         "angle": "consent",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-80602c8c2fa1d2ed",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "consent"
     },
     {
       "id": "idea-004c27da913bb3dd",
@@ -12883,10 +13255,12 @@
         "not_canon_fact": true,
         "related_concept": "Нюхлер",
         "angle": "failure",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-004c27da913bb3dd",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "failure"
     },
     {
       "id": "idea-9c7f031b9da7e2f9",
@@ -12959,10 +13333,12 @@
         "not_canon_fact": true,
         "related_concept": "Нюхлер",
         "angle": "report",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-9c7f031b9da7e2f9",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "report"
     },
     {
       "id": "idea-6e168ed2ef1141eb",
@@ -12996,10 +13372,12 @@
         "not_canon_fact": true,
         "related_concept": "Нюхлер",
         "angle": "review",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-6e168ed2ef1141eb",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "review"
     },
     {
       "id": "idea-669b06e308831f42",
@@ -13072,10 +13450,12 @@
         "not_canon_fact": true,
         "related_concept": "Феникс",
         "angle": "privacy",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-669b06e308831f42",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "privacy"
     },
     {
       "id": "idea-26a9287586d19512",
@@ -13148,10 +13528,12 @@
         "not_canon_fact": true,
         "related_concept": "Феникс",
         "angle": "access",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-26a9287586d19512",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "access"
     },
     {
       "id": "idea-06b4d5ef5e203817",
@@ -13224,10 +13606,12 @@
         "not_canon_fact": true,
         "related_concept": "Феникс",
         "angle": "consent",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-06b4d5ef5e203817",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "consent"
     },
     {
       "id": "idea-b0fcf9dfde9d4038",
@@ -13303,10 +13687,12 @@
         "not_canon_fact": true,
         "related_concept": "Феникс",
         "angle": "failure",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-b0fcf9dfde9d4038",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "failure"
     },
     {
       "id": "idea-8a9488be57a8d1a7",
@@ -13382,10 +13768,12 @@
         "not_canon_fact": true,
         "related_concept": "Феникс",
         "angle": "report",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-8a9488be57a8d1a7",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "report"
     },
     {
       "id": "idea-6ce67d1a0d01f82b",
@@ -13458,10 +13846,12 @@
         "not_canon_fact": true,
         "related_concept": "Феникс",
         "angle": "review",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-6ce67d1a0d01f82b",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "review"
     },
     {
       "id": "idea-9b578a3259bc8be3",
@@ -13531,10 +13921,12 @@
         "not_canon_fact": true,
         "related_concept": "Дементор",
         "angle": "privacy",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-9b578a3259bc8be3",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "privacy"
     },
     {
       "id": "idea-64aa6f658185ce35",
@@ -13604,15 +13996,17 @@
         "not_canon_fact": true,
         "related_concept": "Дементор",
         "angle": "access",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-64aa6f658185ce35",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "access"
     },
     {
       "id": "idea-63ee42a4e52329e5",
       "title": "Дементор — consent",
-      "description": "Как выглядело бы информированное согласие на эксперимент, в котором участвует Дементор?",
+      "description": "Литературная дискуссия: на вымышленном городском слушании требуют независимого надзора за любым контактом с дементорами. Сравнить добровольность и институциональное принуждение; не пересказывать устройство Азкабана.",
       "hex": "THR | TXT",
       "characters": [],
       "episode": null,
@@ -13667,8 +14061,8 @@
       "canon_claims": false,
       "review_required": true,
       "audit": {
-        "status": "overlap_archive",
-        "decision": "rewrite_before_use",
+        "status": "reworked_known_theme",
+        "decision": "candidate_with_overlap",
         "related_publications": [
           63
         ],
@@ -13679,10 +14073,15 @@
         "not_canon_fact": true,
         "related_concept": "Дементор",
         "angle": "consent",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "revision_reason": "Specific conflict rewritten; related archive theme retained explicitly.",
+        "content_type": "new_angle_known_theme",
+        "new_episode": false
       },
       "prospective_topic_id": "idea-63ee42a4e52329e5",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "original_description": "Как выглядело бы информированное согласие на эксперимент, в котором участвует Дементор?",
+      "template_family": "consent"
     },
     {
       "id": "idea-d8136d5374bac7e9",
@@ -13755,10 +14154,12 @@
         "not_canon_fact": true,
         "related_concept": "Дементор",
         "angle": "failure",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-d8136d5374bac7e9",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "failure"
     },
     {
       "id": "idea-ca9828ed5094b139",
@@ -13831,10 +14232,12 @@
         "not_canon_fact": true,
         "related_concept": "Дементор",
         "angle": "report",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-ca9828ed5094b139",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "report"
     },
     {
       "id": "idea-273f6170dc441590",
@@ -13868,10 +14271,12 @@
         "not_canon_fact": true,
         "related_concept": "Дементор",
         "angle": "review",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-273f6170dc441590",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "review"
     },
     {
       "id": "idea-589ca83a1cf7a432",
@@ -13944,15 +14349,17 @@
         "not_canon_fact": true,
         "related_concept": "Домовой эльф",
         "angle": "privacy",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-589ca83a1cf7a432",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "privacy"
     },
     {
       "id": "idea-9a719af6782a235d",
       "title": "Домовой эльф — access",
-      "description": "Как организовать равный доступ, если Домовой эльф доступен лишь одному человеку в городе?",
+      "description": "Литературная дискуссия: вымышленный совет составляет договор с добровольно нанятым эльфом. Сам работник определяет условия и право уйти; не описывать живое существо как услугу или доступный ресурс.",
       "hex": "ELF | DEB | TXT",
       "characters": [],
       "episode": null,
@@ -14010,8 +14417,8 @@
       "canon_claims": false,
       "review_required": true,
       "audit": {
-        "status": "overlap_archive",
-        "decision": "rewrite_before_use",
+        "status": "reworked_known_theme",
+        "decision": "candidate_with_overlap",
         "related_publications": [
           74,
           108
@@ -14023,10 +14430,15 @@
         "not_canon_fact": true,
         "related_concept": "Домовой эльф",
         "angle": "access",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "revision_reason": "Specific conflict rewritten; related archive theme retained explicitly.",
+        "content_type": "new_angle_known_theme",
+        "new_episode": false
       },
       "prospective_topic_id": "idea-9a719af6782a235d",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "original_description": "Как организовать равный доступ, если Домовой эльф доступен лишь одному человеку в городе?",
+      "template_family": "access"
     },
     {
       "id": "idea-20dde4745ae8cfb1",
@@ -14099,10 +14511,12 @@
         "not_canon_fact": true,
         "related_concept": "Домовой эльф",
         "angle": "consent",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-20dde4745ae8cfb1",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "consent"
     },
     {
       "id": "idea-aef3ecd384422f4e",
@@ -14178,10 +14592,12 @@
         "not_canon_fact": true,
         "related_concept": "Домовой эльф",
         "angle": "failure",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-aef3ecd384422f4e",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "failure"
     },
     {
       "id": "idea-21fbe9b59ae02591",
@@ -14257,10 +14673,12 @@
         "not_canon_fact": true,
         "related_concept": "Домовой эльф",
         "angle": "report",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-21fbe9b59ae02591",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "report"
     },
     {
       "id": "idea-361c797f4bf2b63e",
@@ -14333,10 +14751,12 @@
         "not_canon_fact": true,
         "related_concept": "Домовой эльф",
         "angle": "review",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-361c797f4bf2b63e",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "review"
     },
     {
       "id": "idea-d149e329a5758de1",
@@ -14406,10 +14826,12 @@
         "not_canon_fact": true,
         "related_concept": "Мандрагора",
         "angle": "privacy",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-d149e329a5758de1",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "privacy"
     },
     {
       "id": "idea-786e5fad487a4535",
@@ -14479,10 +14901,12 @@
         "not_canon_fact": true,
         "related_concept": "Мандрагора",
         "angle": "access",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-786e5fad487a4535",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "access"
     },
     {
       "id": "idea-dc9dbeb782e33875",
@@ -14552,10 +14976,12 @@
         "not_canon_fact": true,
         "related_concept": "Мандрагора",
         "angle": "consent",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-dc9dbeb782e33875",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "consent"
     },
     {
       "id": "idea-85baed7f93edd105",
@@ -14628,10 +15054,12 @@
         "not_canon_fact": true,
         "related_concept": "Мандрагора",
         "angle": "failure",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-85baed7f93edd105",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "failure"
     },
     {
       "id": "idea-ea8fb4ea6f411ee8",
@@ -14704,10 +15132,12 @@
         "not_canon_fact": true,
         "related_concept": "Мандрагора",
         "angle": "report",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-ea8fb4ea6f411ee8",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "report"
     },
     {
       "id": "idea-e1186d5b79fc60c0",
@@ -14741,10 +15171,12 @@
         "not_canon_fact": true,
         "related_concept": "Мандрагора",
         "angle": "review",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-e1186d5b79fc60c0",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "review"
     },
     {
       "id": "idea-b0df4c11ba148bd7",
@@ -14814,10 +15246,12 @@
         "not_canon_fact": true,
         "related_concept": "Растение Дьявольские силки",
         "angle": "privacy",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-b0df4c11ba148bd7",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "privacy"
     },
     {
       "id": "idea-71d351c236e7f2de",
@@ -14887,10 +15321,12 @@
         "not_canon_fact": true,
         "related_concept": "Растение Дьявольские силки",
         "angle": "access",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-71d351c236e7f2de",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "access"
     },
     {
       "id": "idea-8eec38a54eb49c77",
@@ -14960,10 +15396,12 @@
         "not_canon_fact": true,
         "related_concept": "Растение Дьявольские силки",
         "angle": "consent",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-8eec38a54eb49c77",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "consent"
     },
     {
       "id": "idea-5c44fdf7ab950115",
@@ -15036,10 +15474,12 @@
         "not_canon_fact": true,
         "related_concept": "Растение Дьявольские силки",
         "angle": "failure",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-5c44fdf7ab950115",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "failure"
     },
     {
       "id": "idea-a12b90c8a076cf6b",
@@ -15112,10 +15552,12 @@
         "not_canon_fact": true,
         "related_concept": "Растение Дьявольские силки",
         "angle": "report",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-a12b90c8a076cf6b",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "report"
     },
     {
       "id": "idea-d4b8567ae5c052c5",
@@ -15157,10 +15599,12 @@
         "not_canon_fact": true,
         "related_concept": "Растение Дьявольские силки",
         "angle": "review",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-d4b8567ae5c052c5",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "review"
     },
     {
       "id": "idea-1e0b918ece0d2a40",
@@ -15230,10 +15674,12 @@
         "not_canon_fact": true,
         "related_concept": "Трансфигурация",
         "angle": "privacy",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-1e0b918ece0d2a40",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "privacy"
     },
     {
       "id": "idea-c61199dc313e4310",
@@ -15303,10 +15749,12 @@
         "not_canon_fact": true,
         "related_concept": "Трансфигурация",
         "angle": "access",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-c61199dc313e4310",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "access"
     },
     {
       "id": "idea-73933c33c8b7c03b",
@@ -15376,10 +15824,12 @@
         "not_canon_fact": true,
         "related_concept": "Трансфигурация",
         "angle": "consent",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-73933c33c8b7c03b",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "consent"
     },
     {
       "id": "idea-781e10555e85eade",
@@ -15452,10 +15902,12 @@
         "not_canon_fact": true,
         "related_concept": "Трансфигурация",
         "angle": "failure",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-781e10555e85eade",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "failure"
     },
     {
       "id": "idea-aa72b48544ffd7f6",
@@ -15528,10 +15980,12 @@
         "not_canon_fact": true,
         "related_concept": "Трансфигурация",
         "angle": "report",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-aa72b48544ffd7f6",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "report"
     },
     {
       "id": "idea-833f30fcb764006f",
@@ -15565,10 +16019,12 @@
         "not_canon_fact": true,
         "related_concept": "Трансфигурация",
         "angle": "review",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-833f30fcb764006f",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "review"
     },
     {
       "id": "idea-0423cdccd05fda0e",
@@ -15641,10 +16097,12 @@
         "not_canon_fact": true,
         "related_concept": "Заклятие памяти",
         "angle": "privacy",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-0423cdccd05fda0e",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "privacy"
     },
     {
       "id": "idea-ab59503d744cee7a",
@@ -15717,10 +16175,12 @@
         "not_canon_fact": true,
         "related_concept": "Заклятие памяти",
         "angle": "access",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-ab59503d744cee7a",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "access"
     },
     {
       "id": "idea-c8af178d5d8f140c",
@@ -15793,10 +16253,12 @@
         "not_canon_fact": true,
         "related_concept": "Заклятие памяти",
         "angle": "consent",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-c8af178d5d8f140c",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "consent"
     },
     {
       "id": "idea-dfc16f5edbebe184",
@@ -15870,10 +16332,12 @@
         "not_canon_fact": true,
         "related_concept": "Заклятие памяти",
         "angle": "failure",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-dfc16f5edbebe184",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "failure"
     },
     {
       "id": "idea-d8487a5cdc3df1be",
@@ -15949,10 +16413,12 @@
         "not_canon_fact": true,
         "related_concept": "Заклятие памяти",
         "angle": "report",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-d8487a5cdc3df1be",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "report"
     },
     {
       "id": "idea-7226a8fbdc132a0e",
@@ -16025,10 +16491,12 @@
         "not_canon_fact": true,
         "related_concept": "Заклятие памяти",
         "angle": "review",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-7226a8fbdc132a0e",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "review"
     },
     {
       "id": "idea-5c4f7f6bc2070079",
@@ -16098,10 +16566,12 @@
         "not_canon_fact": true,
         "related_concept": "Щитовые чары",
         "angle": "privacy",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-5c4f7f6bc2070079",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "privacy"
     },
     {
       "id": "idea-d6ce2fda98611f1b",
@@ -16171,10 +16641,12 @@
         "not_canon_fact": true,
         "related_concept": "Щитовые чары",
         "angle": "access",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-d6ce2fda98611f1b",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "access"
     },
     {
       "id": "idea-29d2073620e8a5c6",
@@ -16244,10 +16716,12 @@
         "not_canon_fact": true,
         "related_concept": "Щитовые чары",
         "angle": "consent",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-29d2073620e8a5c6",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "consent"
     },
     {
       "id": "idea-8860c22165038edb",
@@ -16320,10 +16794,12 @@
         "not_canon_fact": true,
         "related_concept": "Щитовые чары",
         "angle": "failure",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-8860c22165038edb",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "failure"
     },
     {
       "id": "idea-37f0055568d716a3",
@@ -16396,10 +16872,12 @@
         "not_canon_fact": true,
         "related_concept": "Щитовые чары",
         "angle": "report",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-37f0055568d716a3",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "report"
     },
     {
       "id": "idea-65263507516837e4",
@@ -16469,10 +16947,12 @@
         "not_canon_fact": true,
         "related_concept": "Щитовые чары",
         "angle": "review",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-65263507516837e4",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "review"
     },
     {
       "id": "idea-72fc8e656f658b6d",
@@ -16542,10 +17022,12 @@
         "not_canon_fact": true,
         "related_concept": "Трансгрессия",
         "angle": "privacy",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-72fc8e656f658b6d",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "privacy"
     },
     {
       "id": "idea-032aa483bda9e480",
@@ -16615,10 +17097,12 @@
         "not_canon_fact": true,
         "related_concept": "Трансгрессия",
         "angle": "access",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-032aa483bda9e480",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "access"
     },
     {
       "id": "idea-4480cd9744742ee2",
@@ -16688,10 +17172,12 @@
         "not_canon_fact": true,
         "related_concept": "Трансгрессия",
         "angle": "consent",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-4480cd9744742ee2",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "consent"
     },
     {
       "id": "idea-5d9db6b7041ef49d",
@@ -16764,10 +17250,12 @@
         "not_canon_fact": true,
         "related_concept": "Трансгрессия",
         "angle": "failure",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-5d9db6b7041ef49d",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "failure"
     },
     {
       "id": "idea-7b6246049958e0b4",
@@ -16840,10 +17328,12 @@
         "not_canon_fact": true,
         "related_concept": "Трансгрессия",
         "angle": "report",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-7b6246049958e0b4",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "report"
     },
     {
       "id": "idea-d419281f7b4b8515",
@@ -16877,10 +17367,12 @@
         "not_canon_fact": true,
         "related_concept": "Трансгрессия",
         "angle": "review",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-d419281f7b4b8515",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "review"
     },
     {
       "id": "idea-27786ee6ed6b74f3",
@@ -16950,10 +17442,12 @@
         "not_canon_fact": true,
         "related_concept": "Книжный рассказчик",
         "angle": "privacy",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-27786ee6ed6b74f3",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "privacy"
     },
     {
       "id": "idea-ff26922e868913ae",
@@ -17023,10 +17517,12 @@
         "not_canon_fact": true,
         "related_concept": "Книжный рассказчик",
         "angle": "access",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-ff26922e868913ae",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "access"
     },
     {
       "id": "idea-5e3985c5e5820b1b",
@@ -17096,10 +17592,12 @@
         "not_canon_fact": true,
         "related_concept": "Книжный рассказчик",
         "angle": "consent",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "fan_hypothesis"
       },
       "prospective_topic_id": "idea-5e3985c5e5820b1b",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "consent"
     },
     {
       "id": "idea-e7ddfac492f2d568",
@@ -17172,10 +17670,12 @@
         "not_canon_fact": true,
         "related_concept": "Книжный рассказчик",
         "angle": "failure",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-e7ddfac492f2d568",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "failure"
     },
     {
       "id": "idea-e2054da9689e8e3d",
@@ -17248,10 +17748,12 @@
         "not_canon_fact": true,
         "related_concept": "Книжный рассказчик",
         "angle": "report",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-e2054da9689e8e3d",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "report"
     },
     {
       "id": "idea-f532c2b7b5b99f40",
@@ -17314,23 +17816,35 @@
         "not_canon_fact": true,
         "related_concept": "Книжный рассказчик",
         "angle": "review",
-        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim"
+        "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+        "content_type": "humor_literary"
       },
       "prospective_topic_id": "idea-f532c2b7b5b99f40",
-      "ready_for_publication": false
+      "ready_for_publication": false,
+      "template_family": "review"
     }
   ],
   "audit_summary": {
     "reviewed": 240,
     "counts": {
       "new_angle_candidate": 229,
-      "overlap_archive": 8,
+      "reworked_known_theme": 8,
       "duplicate_archive": 3
     },
     "fact_caution_records": 36,
     "canon_assertions_in_prompts": 0,
     "unconditionally_approved_new_topics": 0,
-    "active_candidates": 229,
+    "active_candidates": 237,
+    "reworked_known_themes": 8,
+    "exact_internal_duplicates": [],
+    "template_families": {
+      "privacy": 40,
+      "access": 40,
+      "consent": 40,
+      "failure": 40,
+      "report": 40,
+      "review": 40
+    },
     "method": "Explicit premise-level decisions and source references; full global history remains incomplete."
   },
   "internal_overlap_groups": [

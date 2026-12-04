@@ -71,7 +71,7 @@ def export_state(db):
         write_rows(drafts,values)
 
 
-def reconcile(db, document, persist=False):
+def reconcile(db, document, persist=False, rebuild_semantic=True):
     if document.get('source')!='threads_live':raise ValueError('Expected new live acquisition')
     if document.get('capture_kind')=='scheduled_ui':
         from scheduled import normalize
@@ -184,7 +184,7 @@ def reconcile(db, document, persist=False):
         try:
             import semantic
             data=semantic.HERE/'data/semantic.npz'
-            if data.exists():
+            if rebuild_semantic and data.exists():
                 current=semantic.load_index(str(data),data.stat().st_mtime_ns)
                 if current['signature'].item()!=semantic.signature(semantic.index_rows(db)):semantic.build(db)
         except ImportError:pass

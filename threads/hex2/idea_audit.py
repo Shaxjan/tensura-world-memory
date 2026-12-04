@@ -29,6 +29,18 @@ FACTS={
  'Омут памяти':('Не объявлять наблюдаемое воспоминание автоматически полным и объективным доказательством без проверки контекста.',None),
 }
 
+# These remain angles of a known theme, never newly discovered canon events.
+REWRITES={
+ ('Боггарт','privacy'):'Фанатская гипотеза: школьный архив хранит список страхов после занятия с боггартом. Кто вправе потребовать его удаления? Не обсуждать камеру или поведение без наблюдателя.',
+ ('Сыворотка правды','privacy'):'Фанатская гипотеза: после добровольного учебного опыта с сывороткой ученик отзывает разрешение хранить протокол. Обсудить срок хранения и право на отзыв, а не расследование дела Сириуса.',
+ ('Дементор','consent'):'Литературная дискуссия: на вымышленном городском слушании требуют независимого надзора за любым контактом с дементорами. Сравнить добровольность и институциональное принуждение; не пересказывать устройство Азкабана.',
+ ('Маховик времени','failure'):'Литературный эксперимент, не канон: бухгалтерия получила два отчёта об одном отработанном часе и требует единственную квитанцию. Комедия о правилах отчётности; не инструкция по изменению прошлого.',
+ ('Омут памяти','privacy'):'Фанатская гипотеза: владелец воспоминания разрешил один просмотр, а зритель хочет пересказать его третьему лицу. Обсудить границу согласия на пересказ, не разыгрывать тайный просмотр Гарри.',
+ ('Домовой эльф','access'):'Литературная дискуссия: вымышленный совет составляет договор с добровольно нанятым эльфом. Сам работник определяет условия и право уйти; не описывать живое существо как услугу или доступный ресурс.',
+ ('Любовное зелье','privacy'):'Фанатская гипотеза: редактор школьного каталога решает, нужно ли раскрывать состав подарка, который может содержать любовное зелье. Новый ракурс известной темы личных границ, не новый эпизод и не романтизация принуждения.',
+ ('Самопишущее перо','privacy'):'Литературный эксперимент, не канон: ученик проверяет макет интервью и обнаруживает реплики, которых не произносил. Обсудить согласование цитат до печати; не пересказывать слежку Риты.',
+}
+
 def audit_bank(rows):
     counts=Counter()
     for r in rows:
@@ -36,7 +48,7 @@ def audit_bank(rows):
         if key in DUPLICATES:
             numbers,reason=DUPLICATES[key];status='duplicate_archive';decision='exclude'
         elif key in OVERLAPS:
-            numbers,reason=OVERLAPS[key];status='overlap_archive';decision='rewrite_before_use'
+            numbers,reason=OVERLAPS[key];status='reworked_known_theme';decision='candidate_with_overlap'
         else:
             numbers=[];status='new_angle_candidate';decision='candidate'
             reason='Этот конкретный гипотетический вопрос/комическая ситуация не найден как основной сюжет в рассмотренном корпусе. Не гарантия глобальной новизны.'
@@ -46,14 +58,32 @@ def audit_bank(rows):
           'canon_status':'hypothetical_no_factual_claims','fact_caution':fact[0] if fact else None,
           'fact_source':fact[1] if fact else None,'not_canon_fact':True,
           'related_concept':concept,'angle':mode,'scope':'40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim'}
+        if key in REWRITES:
+            r.setdefault('original_description',r['description'])
+            r['description']=REWRITES[key]
+            r['audit'].update(revision_reason='Specific conflict rewritten; related archive theme retained explicitly.',
+                              content_type='new_angle_known_theme',new_episode=False)
+        else:
+            r['audit']['content_type']='humor_literary' if mode in ('failure','report','review') else 'fan_hypothesis'
+        r['template_family']=mode
         # A prompt has no specific characters or canonical plot yet: do not fake them.
         r['characters']=[];r['episode']=None
         r['prospective_topic_id']=r['id'];r['ready_for_publication']=False
-        if mode in ('failure','report','review'):
+        if key not in REWRITES and mode in ('failure','report','review') and not r['description'].startswith('Литературный эксперимент, не канон.'):
             r['description']='Литературный эксперимент, не канон. '+r['description']
-        if fact:r['description']+=' Уточнение: '+fact[0]
-        r['risk']='DUP' if status=='duplicate_archive' else 'SIM' if status=='overlap_archive' else 'UNK'
+        if fact and fact[0] not in r['description']:r['description']+=' Уточнение: '+fact[0]
+        r['risk']='DUP' if status=='duplicate_archive' else 'SIM' if key in OVERLAPS else 'UNK'
+    # Exact premise repetition is excluded; template/concept similarity is visible
+    # but does not collapse different situations into one canonical event.
+    normalized={};internal=[]
+    for r in rows:
+        key=' '.join(r['description'].lower().split())
+        if key in normalized:
+            internal.append([normalized[key],r['id']]);r['audit'].update(decision='exclude',status='duplicate_bank',duplicate_of=normalized[key])
+        else:normalized[key]=r['id']
     return {'reviewed':len(rows),'counts':dict(counts),'fact_caution_records':sum(bool(r['audit']['fact_caution']) for r in rows),
        'canon_assertions_in_prompts':0,'unconditionally_approved_new_topics':0,
-       'active_candidates':sum(r['audit']['decision']=='candidate' for r in rows),
+       'active_candidates':sum(r['audit']['decision'] in ('candidate','candidate_with_overlap') for r in rows),
+       'reworked_known_themes':sum(r['audit']['status']=='reworked_known_theme' for r in rows),
+       'exact_internal_duplicates':internal,'template_families':dict(Counter(r['template_family'] for r in rows)),
        'method':'Explicit premise-level decisions and source references; full global history remains incomplete.'}

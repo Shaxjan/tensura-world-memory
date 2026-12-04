@@ -1,12 +1,12 @@
 {
   "acceptance": "PASS for imported corpus and covered episode rules; editorial review still required",
-  "imported_published": 599,
-  "scheduled": 20,
+  "imported_published": 602,
+  "scheduled": 17,
   "searched_records": 619,
   "searched_replies": 1560,
   "reply_search_without_publication_number": "PASS",
   "unreviewed_topics": 0,
-  "missing_metrics_records": 71,
+  "missing_metrics_records": 68,
   "semantic_examples": [
     {
       "query": "Молли видит боггарта и боится за детей",
@@ -90,16 +90,16 @@
         475,
         448
       ],
-      "payload_bytes": 8754,
-      "approx_tokens_chars_div_3": 2456
+      "payload_bytes": 8742,
+      "approx_tokens_chars_div_3": 2452
     }
   ],
-  "median_search_ms": 146.89,
-  "max_search_ms": 2103.85,
-  "full_published_text_bytes": 334559,
-  "full_text_approx_tokens_chars_div_3": 61474,
+  "median_search_ms": 177.02,
+  "max_search_ms": 3726.52,
+  "full_published_text_bytes": 336443,
+  "full_text_approx_tokens_chars_div_3": 61821,
   "typical_card_approx_tokens": 2536,
-  "approx_token_reduction_percent": 95.87,
+  "approx_token_reduction_percent": 95.9,
   "token_estimate_method": "Unicode characters / 3; approximate, not a model tokenizer",
   "history_complete": false,
   "publication_numbers_sha256": "4d6c25eb72b143a91467e73fff3dd85e86dd61b94f2c6d16bde105eec213d6fb",
@@ -110,9 +110,9 @@
       "event_reviewed": 136,
       "boundary_reviewed": 430,
       "visual_boundary_reviewed": 21,
-      "insufficient_content": 5,
+      "UNKNOWN": 12,
       "media_reviewed": 7,
-      "video_sampled": 20
+      "media_boundary_reviewed": 13
     },
     "groups": 549,
     "multi_record_groups": 55,
@@ -128,8 +128,8 @@
       "similarity": 0.764
     },
     {
-      "number": 105,
-      "similarity": 0.594
+      "number": 500,
+      "similarity": 0.506
     }
   ]
 }
