@@ -191,6 +191,8 @@ def card(db, row, full=False):
         out['date_precision']=a.get('date_precision','second' if row['at'] else None)
         out['scheduled_ui']=a.get('scheduled_ui')
         out['media_completeness']=a.get('media_completeness')
+        out['poll']=a.get('poll');out['poll_observed_at']=a.get('poll_observed_at')
+        out['live_context']=a.get('live_context');out['thread_evidence']=a.get('thread_evidence')
         out['metrics']=values
         out['metric_observed_at']=metric_times
         out['repeat']=dict(repeat) if repeat else {'original':row['number'],'attempt':0,'hex_r':'R0'}
@@ -203,6 +205,8 @@ def search(db, idea, limit=10):
     from catalog import classify
     inferred = classify(idea.get('text',''), 'TXT')
     idea = dict(inferred, **idea)
+    from curation import resolve_idea
+    idea=resolve_idea(idea)
     limit = min(10, max(1, int(limit)))
     text = idea.get('text', '')
     q = tokens(text)
@@ -213,7 +217,7 @@ def search(db, idea, limit=10):
         a = json.loads(r['annotations'])
         same_episode = bool(set(idea.get('episodes', []) + ([idea['episode']] if idea.get('episode') else [])) &
                             set(a.get('episodes', []) + ([a['episode']] if a.get('episode') else [])))
-        if a.get('episode_review',{}).get('status') in ('caption_only','insufficient_content','stale_content'):
+        if a.get('episode_review',{}).get('status') in ('caption_only','insufficient_content','stale_content','video_sampled'):
             same_episode=False
         rt = tokens((r['text'] or '') + ' ' + (a.get('summary') or ''))
         overlap = len(q & rt) / max(1, len(q | rt))
@@ -251,6 +255,8 @@ def search(db, idea, limit=10):
 def check(db, idea, at=None, policy=None):
     from catalog import classify
     idea = dict(classify(idea.get('text',''),'TXT'), **idea)
+    from curation import resolve_idea
+    idea=resolve_idea(idea)
     at = datetime.fromisoformat((at or now()).replace('Z', '+00:00'))
     policy = policy or POLICY
     found = search(db, idea)
@@ -260,7 +266,8 @@ def check(db, idea, at=None, policy=None):
         age = abs((at - datetime.fromisoformat(r['at'].replace('Z', '+00:00'))).total_seconds()) / 86400 if r['at'] else None
         same_episode = bool(set(idea.get('episodes',[])+([idea['episode']] if idea.get('episode') else [])) &
                             set(a.get('episodes',[])+([a['episode']] if a.get('episode') else [])))
-        if a.get('episode_review',{}).get('status') in ('caption_only','insufficient_content','stale_content'):
+        uncertain_caption=a.get('episode_review',{}).get('status') in ('caption_only','insufficient_content','stale_content','video_sampled')
+        if uncertain_caption:
             same_episode=False
         query_videos=set(idea.get('video_ids',[])+([idea['video_id']] if idea.get('video_id') else []))
         record_videos=set(a.get('video_ids',[])+([a['video_id']] if a.get('video_id') else []))
@@ -273,7 +280,7 @@ def check(db, idea, at=None, policy=None):
             risks.append(('REC', r['number'], 'structure'))
         if video and age is not None and age < policy['video']:
             risks.append(('REC', r['number'], 'identical video'))
-        if same_episode or fold(idea.get('text')) and fold(idea['text']) == fold(r['text']):
+        if same_episode or not uncertain_caption and fold(idea.get('text')) and fold(idea['text']) == fold(r['text']):
             risks.append(('REC' if age is not None and age < policy['episode'] else 'DUP', r['number'], 'episode or identical text'))
     retest = idea.get('retest_of')
     if retest:
@@ -393,7 +400,7 @@ def serve(db_path, port, source_zip=None):
                 if not archive.is_file():self.send_error(503,'Official source ZIP unavailable');return
                 with zipfile.ZipFile(archive) as z:
                     member=entry['path_in_export'];size=z.getinfo(member).file_size
-                    self.send_response(200);self.send_header('Content-Type',mimetypes.guess_type(member)[0] or 'application/octet-stream')
+                    self.send_response(200);self.send_header('Content-Type','video/mp4' if entry.get('type')=='video' else mimetypes.guess_type(member)[0] or 'application/octet-stream')
                     self.send_header('Content-Length',str(size));self.end_headers()
                     with z.open(member) as f:
                         while chunk:=f.read(65536):self.wfile.write(chunk)

@@ -13,7 +13,7 @@
       "left": 315,
       "right": 316,
       "cosine": 1.0,
-      "decision": "caption_related_only",
+      "decision": "same_media_collection",
       "left_group": "draco-wallpaper",
       "right_group": "draco-wallpaper"
     },
@@ -37,7 +37,7 @@
       "left": 93,
       "right": 94,
       "cosine": 1.0,
-      "decision": "caption_related_only",
+      "decision": "same_media_collection",
       "left_group": "lockhart-course-caption",
       "right_group": "lockhart-course-caption"
     },
@@ -45,7 +45,7 @@
       "left": 92,
       "right": 94,
       "cosine": 1.0,
-      "decision": "caption_related_only",
+      "decision": "same_media_collection",
       "left_group": "lockhart-course-caption",
       "right_group": "lockhart-course-caption"
     },
@@ -53,7 +53,7 @@
       "left": 92,
       "right": 93,
       "cosine": 1.0,
-      "decision": "caption_related_only",
+      "decision": "same_media_collection",
       "left_group": "lockhart-course-caption",
       "right_group": "lockhart-course-caption"
     },

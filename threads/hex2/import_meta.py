@@ -25,6 +25,11 @@ def iso(timestamp):
     return datetime.fromtimestamp(timestamp,timezone.utc).isoformat() if timestamp else None
 
 
+def media_kind(path,header):
+    # Meta occasionally omits a video's extension. Trust the container signature.
+    return 'video' if path.lower().endswith('.mp4') or header[4:8]==b'ftyp' else 'image'
+
+
 def write_rows(path,rows):
     path.parent.mkdir(parents=True,exist_ok=True)
     tmp=path.with_suffix(path.suffix+'.tmp')
@@ -64,9 +69,11 @@ def run(zip_path,output,db_path):
                 if not uri:continue
                 if uri not in z.namelist():missing.append(uri);continue
                 if uri not in media:
+                    with z.open(uri) as f:
+                        header=f.read(32)
                     with z.open(uri) as f:digest=hashlib.file_digest(f,'sha256').hexdigest()
                     media[uri]={'path_in_export':uri,'sha256':digest,'bytes':z.getinfo(uri).file_size,
-                                'type':'video' if uri.endswith('.mp4') else 'image'}
+                                'type':media_kind(uri,header)}
                 related.append(media[uri])
             fmt='VID' if any(m['type']=='video' for m in related) else 'CAR' if len(related)>1 else 'IMG' if related else 'TXT'
             text='\n\n'.join(texts)
@@ -134,6 +141,17 @@ def run(zip_path,output,db_path):
                          'Reply-parent relationships unavailable; do not infer continuation from proximity'],
          'records':sorted(posts+[r for r in drafts if r['status']=='scheduled'],key=lambda r:(r['at'] or '',r['source_key']))}
     memory.ingest(db,doc)
+    # Container-type repair is independently verified against unchanged source
+    # bytes; it must not be blocked by a newer metrics-only live observation.
+    for existing in db.execute('SELECT * FROM posts').fetchall():
+        attachments=json.loads(existing['media']);changed=False
+        for item in attachments:
+            verified=media.get(item.get('path_in_export'))
+            if verified and verified['sha256']==item.get('sha256') and item.get('type')!=verified['type']:
+                item['type']=verified['type'];changed=True
+        if changed:
+            with db:db.execute('UPDATE posts SET media=?,format=? WHERE number=?',
+                (json.dumps(attachments),'VID' if any(m.get('type')=='video' for m in attachments) else existing['format'],existing['number']))
     with db:db.execute("INSERT OR REPLACE INTO state VALUES('official_archive_sha',?)",(archive_sha,))
     active_dict=dictionary()
     with db:
@@ -152,12 +170,13 @@ def run(zip_path,output,db_path):
         note=visual.get(r['source_key'])
         a=classify((r['text'] or '')+' '+(note['description'] if note else ''),r['format'])
         previous=json.loads(r['annotations'])
-        for field in ('insights_url','threads_shortcode','weak_result','manual_override','scheduled_ui','date_precision','media_completeness'):
+        for field in ('insights_url','threads_shortcode','weak_result','manual_override','scheduled_ui','date_precision','media_completeness','live_context','poll','poll_observed_at','thread_evidence'):
             if field in previous:a[field]=previous[field]
         if r['url'] and '/@mirpottera/post/' in r['url']:
             a['threads_shortcode']=r['url'].split('/post/')[-1].split('?')[0]
         a['content_fingerprint']=memory.content_fingerprint(r)
         if note:a['visual_annotation']=note
+        if a.get('live_context'):a['summary']=a['live_context']['description'][:230]
         videos=[m['sha256'] for m in json.loads(r['media']) if m.get('type')=='video']
         a['video_ids']=videos
         a['video_id']=videos[0] if videos else None

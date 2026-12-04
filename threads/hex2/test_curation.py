@@ -6,6 +6,23 @@ from catalog import classify
 from idea_audit import audit_bank
 
 class CurationTests(unittest.TestCase):
+    def test_group_redirect_preserves_old_reference(self):
+        self.assertEqual(curation.canonical_episode('topic-00334'),'twins-shop-prize')
+
+    def test_extensionless_mp4_is_not_an_image(self):
+        from import_meta import media_kind
+        self.assertEqual(media_kind('media/123',bytes.fromhex('000000206674797069736f6d')),'video')
+        self.assertEqual(media_kind('media/123.jpg',b'\xff\xd8\xff'+b'\0'*12),'image')
+
+    def test_identical_unverified_caption_is_not_plot_evidence(self):
+        db=memory.open_db(':memory:')
+        memory.ingest(db,{'source':'threads_live','acquired_at':'2026-12-04T00:00:00Z','records':[
+            {'source_key':'caption','text':'Посмотрите на это лицо','format':'VID','status':'published','media':[]}]})
+        memory.annotate(db,1,{'episode_review':{'status':'caption_only'},'summary':'caption'})
+        result=memory.check(db,{'text':'Посмотрите на это лицо'})
+        self.assertFalse(result['plot_repeat'])
+        db.close()
+
     def test_explicit_different_event_controls(self):
         data,groups,assignments=curation.review()
         by_number={a['number']:a for a in assignments.values()}

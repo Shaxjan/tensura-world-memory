@@ -44,7 +44,7 @@ def model():
 
 def text_for(row):
     a=json.loads(row['annotations'])
-    return (row['text'] or '')+' '+a.get('visual_annotation',{}).get('description','')
+    return (row['text'] or '')+' '+a.get('visual_annotation',{}).get('description','')+' '+a.get('live_context',{}).get('description','')
 
 
 def build(db, destination=None):

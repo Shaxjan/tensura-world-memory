@@ -13,11 +13,23 @@ def _read(path,mtime):
 def review():
     return _read(str(PATH),PATH.stat().st_mtime_ns) if PATH.exists() else ({},{},{})
 
+def canonical_episode(eid):
+    redirects=review()[0].get('redirects',{});seen=set()
+    while eid in redirects and eid not in seen:
+        seen.add(eid);eid=redirects[eid]
+    return eid
+
+def resolve_idea(idea):
+    out=dict(idea)
+    if out.get('episode'):out['episode']=canonical_episode(out['episode'])
+    out['episodes']=[canonical_episode(e) for e in out.get('episodes',[])]
+    return out
+
 def query_episodes(text):
     # A hypothetical new scene sharing props/characters is not the canonical scene.
     if re.search(r'литературн\w* эксперимент|альтернативн\w* сцен|воображаем\w*|не канон|что,? если',text,re.I):return []
     normalized=text.lower().replace('ё','е').replace('снейп','снегг').replace('полумн','лун')
-    return [g['id'] for g in review()[1].values() if g['patterns'] and g['review_status']=='event_reviewed'
+    return [g['id'] for g in review()[1].values() if g['patterns'] and g['review_status'] in ('event_reviewed','media_reviewed')
             and all(re.search(p.replace('ё','е'),normalized) for p in g['patterns'])]
 
 def apply(row,annotation):
@@ -25,15 +37,16 @@ def apply(row,annotation):
     _,groups,assignments=review();decision=assignments.get(row['source_key'])
     if not decision:return annotation
     unchanged_content=(decision.get('text_sha256')==hashlib.sha256((row['text'] or '').encode()).hexdigest() and
-                       decision.get('media_sha256')==hashlib.sha256(row['media'].encode()).hexdigest())
+                       (decision.get('media_sha256')==hashlib.sha256(row['media'].encode()).hexdigest() or
+                        decision.get('media_content_sha256')==hashlib.sha256(json.dumps([m.get('sha256') for m in json.loads(row['media'])]).encode()).hexdigest()))
     if decision['content_fingerprint']!=memory.content_fingerprint(row) and not unchanged_content:
         annotation['episode_review']={'status':'stale_content','previous_group':decision['primary']}
         annotation['classification_review_required']=True
         return annotation
     group=groups[decision['primary']]
     annotation.update(episode=group['id'],episodes=list(dict.fromkeys([group['id']]+decision['secondary'])),
-        narrow_themes=[] if group['review_status'] in ('caption_only','insufficient_content') else [group['id']],classification_method='editorial-boundaries-v1',
-        classification_review_required=group['review_status'] in ('insufficient_content','caption_only'),
+        narrow_themes=[] if group['review_status'] in ('caption_only','insufficient_content','video_sampled') else [group['id']],classification_method='editorial-boundaries-v1',
+        classification_review_required=group['review_status'] in ('insufficient_content','caption_only','video_sampled'),
         episode_review={'status':group['review_status'],'kind':group['kind'],'label':group['label'],
                         'fingerprint':decision['content_fingerprint'],'scope':decision['scope']})
     return annotation

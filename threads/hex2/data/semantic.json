@@ -3,10 +3,10 @@
   "records": 2179,
   "publication_records": 619,
   "reply_records": 1560,
-  "chunks": 2179,
+  "chunks": 2180,
   "dimensions": 384,
-  "bytes": 2956311,
-  "source_signature": "8d5e3aa8af3891e1b1b4f587d69f0e6abd26de819fdb0a0d3602827b5ebf2ac7",
+  "bytes": 2960477,
+  "source_signature": "c69750e77bc0a981559a634795c9e585a646ec621c628d5cec2f970364673225",
   "local_only": true,
   "license": "Apache-2.0",
   "model_documentation": "https://qdrant.github.io/fastembed/examples/Supported_Models/"

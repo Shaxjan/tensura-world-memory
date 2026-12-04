@@ -24,7 +24,7 @@ def refresh_annotations(db, keys):
         old=json.loads(r['annotations']);fingerprint=memory.content_fingerprint(r)
         if old.get('content_fingerprint')==fingerprint:continue
         a=classify(r['text'] or '',r['format'] or 'TXT')
-        for k in ('insights_url','threads_shortcode','weak_result','manual_override','scheduled_ui','date_precision','media_completeness'):
+        for k in ('insights_url','threads_shortcode','weak_result','manual_override','scheduled_ui','date_precision','media_completeness','live_context','poll','poll_observed_at','thread_evidence'):
             if k in old:a[k]=old[k]
         a['content_fingerprint']=fingerprint
         a['episode']=a.get('episode') or 'unreviewed-'+hashlib.sha256(key.encode()).hexdigest()[:16]
@@ -155,6 +155,18 @@ def reconcile(db, document, persist=False):
     if mapped:
         memory.ingest(db,dict(document,records=mapped))
         refresh_annotations(db,[r['source_key'] for r in mapped])
+        for incoming in mapped:
+            if not any(k in incoming for k in ('context_description','poll','thread_evidence')):continue
+            row=db.execute('SELECT * FROM posts WHERE source_key=?',(incoming['source_key'],)).fetchone()
+            annotation=json.loads(row['annotations'])
+            if incoming.get('context_description'):
+                annotation['live_context']={'description':incoming['context_description'],'url':incoming.get('url'),
+                                            'observed_at':document['acquired_at']}
+                annotation['summary']=incoming['context_description'][:230]
+            if incoming.get('poll'):
+                annotation['poll']=incoming['poll'];annotation['poll_observed_at']=incoming.get('metrics_at',document['acquired_at'])
+            if incoming.get('thread_evidence'):annotation['thread_evidence']=incoming['thread_evidence']
+            memory.annotate(db,row['number'],annotation)
         if document.get('capture_kind')=='scheduled_ui':
             for incoming in mapped:
                 row=db.execute('SELECT * FROM posts WHERE source_key=?',(incoming['source_key'],)).fetchone()
