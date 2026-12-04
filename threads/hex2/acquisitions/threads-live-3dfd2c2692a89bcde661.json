@@ -1,0 +1,35 @@
+{
+  "source": "threads_live",
+  "acquired_at": "2026-12-03T16:27:14.113Z",
+  "complete": false,
+  "records": [
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DfT-posDZ3h",
+      "url": "https://www.threads.com/@mirpottera/post/DfT-posDZ3h",
+      "at": "2026-11-04T08:00:56.000Z",
+      "text": "У Робинзона уже был дом, хозяйство, козы, свои маленькие привычки. За долгие годы он успел превратить необитаемый остров",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:27:14.113Z",
+      "metrics": {
+        "views": 245,
+        "profile_visits": 0,
+        "follows": 0
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DfTjLKjEXs3",
+      "url": "https://www.threads.com/@mirpottera/post/DfTjLKjEXs3",
+      "at": "2026-11-04T04:00:51.000Z",
+      "text": "Гермиона могла часами спорить с Роном, поправлять преподавателей и сохранять серьёзное лицо в самых нелепых ситуациях. Н",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:27:14.113Z",
+      "metrics": {
+        "views": 488,
+        "profile_visits": 0,
+        "follows": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "source": "threads_live",
+  "account": "mirpottera",
+  "acquired_at": "2026-12-03T16:45:34.552Z",
+  "complete": false,
+  "records": [],
+  "coverage_evidence": {
+    "surface": "authenticated profile @mirpottera",
+    "observed_earliest": "2026-06-28T05:53:46.000Z",
+    "matches_official_export_start": true,
+    "termination": "Five additional downward page scrolls produced no new observed URLs",
+    "final_segment_distinct_cards": 403,
+    "limitations": [
+      "Deleted or hidden historical content cannot be ruled out",
+      "Two archived entries remain unresolved"
+    ]
+  }
+}

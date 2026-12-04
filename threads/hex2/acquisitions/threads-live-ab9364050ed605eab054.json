@@ -1,0 +1,268 @@
+{
+  "source": "threads_live",
+  "account": "mirpottera",
+  "acquired_at": "2026-12-03T17:49:21.231Z",
+  "records": [
+    {
+      "source_key": "live:DbfCa7Pkf6p",
+      "status": "published",
+      "url": "https://www.threads.com/@mirpottera/post/DbfCa7Pkf6p",
+      "text": null,
+      "at": null,
+      "metrics": {
+        "follows": 2,
+        "profile_visits": 9,
+        "views": 11179
+      },
+      "metrics_at": "2026-12-03T17:48:22.540Z"
+    },
+    {
+      "source_key": "live:DbfCboukX6n",
+      "status": "published",
+      "url": "https://www.threads.com/@mirpottera/post/DbfCboukX6n",
+      "text": null,
+      "at": null,
+      "metrics": {
+        "follows": 0,
+        "profile_visits": 80,
+        "views": 2649
+      },
+      "metrics_at": "2026-12-03T17:48:25.317Z"
+    },
+    {
+      "source_key": "live:DaOuSX6COCi",
+      "status": "published",
+      "url": "https://www.threads.com/@mirpottera/post/DaOuSX6COCi",
+      "text": null,
+      "at": null,
+      "metrics": {
+        "follows": 0,
+        "profile_visits": 0,
+        "views": 120
+      },
+      "metrics_at": "2026-12-03T17:48:26.952Z"
+    },
+    {
+      "source_key": "live:DbDyV23ie1D",
+      "status": "published",
+      "url": "https://www.threads.com/@mirpottera/post/DbDyV23ie1D",
+      "text": null,
+      "at": null,
+      "metrics": {
+        "follows": 0,
+        "profile_visits": 27,
+        "views": 92
+      },
+      "metrics_at": "2026-12-03T17:48:28.885Z"
+    },
+    {
+      "source_key": "live:DboLbw6CEzd",
+      "status": "published",
+      "url": "https://www.threads.com/@mirpottera/post/DboLbw6CEzd",
+      "text": null,
+      "at": null,
+      "metrics": {
+        "follows": 1,
+        "profile_visits": 19,
+        "views": 1131
+      },
+      "metrics_at": "2026-12-03T17:48:34.773Z"
+    },
+    {
+      "source_key": "live:Db5G-Q2itrM",
+      "status": "published",
+      "url": "https://www.threads.com/@mirpottera/post/Db5G-Q2itrM",
+      "text": null,
+      "at": null,
+      "metrics": {
+        "follows": 1,
+        "profile_visits": 115,
+        "views": 2410
+      },
+      "metrics_at": "2026-12-03T17:48:36.321Z"
+    },
+    {
+      "source_key": "live:Db_bwtwCFaR",
+      "status": "published",
+      "url": "https://www.threads.com/@mirpottera/post/Db_bwtwCFaR",
+      "text": null,
+      "at": null,
+      "metrics": {
+        "follows": 3,
+        "profile_visits": 484,
+        "views": 12115
+      },
+      "metrics_at": "2026-12-03T17:48:37.748Z"
+    },
+    {
+      "source_key": "live:DcU5CFBiLhp",
+      "status": "published",
+      "url": "https://www.threads.com/@mirpottera/post/DcU5CFBiLhp",
+      "text": null,
+      "at": null,
+      "metrics": {
+        "follows": 0,
+        "profile_visits": 5,
+        "views": 1201
+      },
+      "metrics_at": "2026-12-03T17:48:39.357Z"
+    },
+    {
+      "source_key": "live:DcW0-0FCIsP",
+      "status": "published",
+      "url": "https://www.threads.com/@mirpottera/post/DcW0-0FCIsP",
+      "text": null,
+      "at": null,
+      "metrics": {
+        "follows": 2,
+        "profile_visits": 128,
+        "views": 6340
+      },
+      "metrics_at": "2026-12-03T17:48:41.292Z"
+    },
+    {
+      "source_key": "live:DcalTdlEaRI",
+      "status": "published",
+      "url": "https://www.threads.com/@mirpottera/post/DcalTdlEaRI",
+      "text": null,
+      "at": null,
+      "metrics": {
+        "follows": 0,
+        "profile_visits": 24,
+        "views": 271
+      },
+      "metrics_at": "2026-12-03T17:48:43.274Z"
+    },
+    {
+      "source_key": "live:Dcr9qyKjMs9",
+      "status": "published",
+      "url": "https://www.threads.com/@mirpottera/post/Dcr9qyKjMs9",
+      "text": null,
+      "at": null,
+      "metrics": {
+        "follows": 15,
+        "profile_visits": 234,
+        "views": 12473
+      },
+      "metrics_at": "2026-12-03T17:48:44.998Z"
+    },
+    {
+      "source_key": "live:DczsDigky8U",
+      "status": "published",
+      "url": "https://www.threads.com/@mirpottera/post/DczsDigky8U",
+      "text": null,
+      "at": null,
+      "metrics": {
+        "follows": 1,
+        "profile_visits": 6,
+        "views": 2620
+      },
+      "metrics_at": "2026-12-03T17:48:47.236Z"
+    },
+    {
+      "source_key": "live:Dc0VQOpEe7U",
+      "status": "published",
+      "url": "https://www.threads.com/@mirpottera/post/Dc0VQOpEe7U",
+      "text": null,
+      "at": null,
+      "metrics": {
+        "follows": 1,
+        "profile_visits": 310,
+        "views": 28089
+      },
+      "metrics_at": "2026-12-03T17:48:48.866Z"
+    },
+    {
+      "source_key": "live:DdDyBh3DzR4",
+      "status": "published",
+      "url": "https://www.threads.com/@mirpottera/post/DdDyBh3DzR4",
+      "text": null,
+      "at": null,
+      "metrics": {
+        "follows": 5,
+        "profile_visits": 350,
+        "views": 26702
+      },
+      "metrics_at": "2026-12-03T17:48:50.822Z"
+    },
+    {
+      "source_key": "live:DdGW0TdEnrU",
+      "status": "published",
+      "url": "https://www.threads.com/@mirpottera/post/DdGW0TdEnrU",
+      "text": null,
+      "at": null,
+      "metrics": {
+        "follows": 22,
+        "profile_visits": 1739,
+        "views": 87777
+      },
+      "metrics_at": "2026-12-03T17:48:52.746Z"
+    },
+    {
+      "source_key": "live:DbhuFMUjml_",
+      "status": "published",
+      "url": "https://www.threads.com/@mirpottera/post/DbhuFMUjml_",
+      "text": null,
+      "at": null,
+      "metrics": {
+        "follows": 12,
+        "profile_visits": 1045,
+        "views": 27678
+      },
+      "metrics_at": "2026-12-03T17:48:54.984Z"
+    },
+    {
+      "source_key": "live:DblQ5xKCJQ2",
+      "status": "published",
+      "url": "https://www.threads.com/@mirpottera/post/DblQ5xKCJQ2",
+      "text": null,
+      "at": null,
+      "metrics": {
+        "follows": 0,
+        "profile_visits": 36,
+        "views": 745
+      },
+      "metrics_at": "2026-12-03T17:48:56.501Z"
+    },
+    {
+      "source_key": "live:Db13EwXCLTh",
+      "status": "published",
+      "url": "https://www.threads.com/@mirpottera/post/Db13EwXCLTh",
+      "text": null,
+      "at": null,
+      "metrics": {
+        "follows": 1,
+        "profile_visits": 50,
+        "views": 4368
+      },
+      "metrics_at": "2026-12-03T17:48:58.031Z"
+    },
+    {
+      "source_key": "live:DcF-8aKDPwl",
+      "status": "published",
+      "url": "https://www.threads.com/@mirpottera/post/DcF-8aKDPwl",
+      "text": null,
+      "at": null,
+      "metrics": {
+        "follows": 7,
+        "profile_visits": 295,
+        "views": 24387
+      },
+      "metrics_at": "2026-12-03T17:49:00.154Z"
+    },
+    {
+      "source_key": "live:DdirkATDQBo",
+      "status": "published",
+      "url": "https://www.threads.com/@mirpottera/post/DdirkATDQBo",
+      "text": null,
+      "at": null,
+      "metrics": {
+        "follows": 4,
+        "profile_visits": 170,
+        "views": 29232
+      },
+      "metrics_at": "2026-12-03T17:49:03.804Z"
+    }
+  ],
+  "acquisition_method": "authorized IAB original pages; visible summary labels only"
+}

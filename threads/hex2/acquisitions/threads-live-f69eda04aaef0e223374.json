@@ -1,0 +1,446 @@
+{
+  "source": "threads_live",
+  "account": "mirpottera",
+  "acquired_at": "2026-12-03T16:43:48.722Z",
+  "complete": false,
+  "records": [
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DbWVWHiiE9B",
+      "url": "https://www.threads.com/@mirpottera/post/DbWVWHiiE9B",
+      "at": "2026-07-28T19:52:09.000Z",
+      "text": "Наш дорогой Люпин выиграл вчерашний опрос .\nНу а Барти(в облике Грюма) получил 33% .\nНадо было добавить Гарри тоже 😅",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:43:48.722Z",
+      "metrics": {
+        "likes": 1
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUhcm4jfdb",
+      "url": "https://www.threads.com/@mirpottera/post/DeUhcm4jfdb",
+      "at": "2026-10-10T16:33:45.000Z",
+      "text": "Люпин победил - и мне это понятно. Он хотя бы действительно пытался объяснять предмет, а не устраивать театр собственной",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:43:48.722Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DbV5OIDiIhE",
+      "url": "https://www.threads.com/@mirpottera/post/DbV5OIDiIhE",
+      "at": "2026-07-28T15:46:23.000Z",
+      "text": "Если подумать, лучший преподаватель зельеварения для Гарри был не Слагхорн.\nИ даже не Снейп .\nА старый учебник Снейпа.\nП",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:43:48.722Z",
+      "metrics": {
+        "likes": 45
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUhat3jT0l",
+      "url": "https://www.threads.com/@mirpottera/post/DeUhat3jT0l",
+      "at": "2026-10-10T16:33:24.000Z",
+      "text": "Старый учебник Снейпа - лучшая реклама дистанционного обучения в Хогвартсе 😂 Тот же талант, но никто не стоит над душой",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:43:48.722Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DbVDO2YiNIe",
+      "url": "https://www.threads.com/@mirpottera/post/DbVDO2YiNIe",
+      "at": "2026-07-28T07:54:38.000Z",
+      "text": "В Хогвартсе для маглорождённых должен был быть нулевой курс.\nКак попасть на платформу, которую маглы вообще не видят.\nПо",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:43:48.722Z",
+      "metrics": {
+        "likes": 82
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUhYaRDaE6",
+      "url": "https://www.threads.com/@mirpottera/post/DeUhYaRDaE6",
+      "at": "2026-10-10T16:33:10.000Z",
+      "text": "Маглорождённым точно нужен был вводный курс. Хотя бы \"как не купить проклятый сувенир в первый день\" и \"что делать с лес",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:43:48.722Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DbUapM4gGU2",
+      "url": "https://www.threads.com/@mirpottera/post/DbUapM4gGU2",
+      "at": "2026-07-28T01:59:58.000Z",
+      "text": "Миртл умерла в школе.🤨\nВ туалете.🙃\nИ потом стала частью школьного быта.\nТипа: тут у нас библиотека, тут Большой зал, т",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:43:48.722Z",
+      "metrics": {
+        "likes": 120
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUhUdGjVQm",
+      "url": "https://www.threads.com/@mirpottera/post/DeUhUdGjVQm",
+      "at": "2026-10-10T16:32:32.000Z",
+      "text": "Представляю школьную экскурсию: \"Справа библиотека, слева погибшая ученица, которая теперь живёт в туалете. Не пугайтесь",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:43:48.722Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DbTPHE-jpDz",
+      "url": "https://www.threads.com/@mirpottera/post/DbTPHE-jpDz",
+      "at": "2026-07-27T14:59:57.000Z",
+      "text": "Самый унизительный факт для Хогвартса:\nодним из лучших преподавателей Защиты от тёмных искусств оказался Пожиратель смер",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:43:48.722Z",
+      "metrics": {
+        "likes": 1420
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DbTYBO9CJuA",
+      "url": "https://www.threads.com/@mirpottera/post/DbTYBO9CJuA",
+      "at": "2026-07-27T16:17:47.000Z",
+      "text": "Ребят а сейчас Джоан Роулинг продолжает писать и расширять мир ?\nИли мы не узнаем больших подробностей о поттериане? 😭",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:43:48.722Z",
+      "metrics": {
+        "likes": 58
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DbS6hFggl27",
+      "url": "https://www.threads.com/@mirpottera/post/DbS6hFggl27",
+      "at": "2026-07-27T12:00:00.000Z",
+      "text": "Любовные зелья в Поттериане подаются слишком легко.\nТипа школьная шалость, магазинная приколюха, девочки хихикают, мальч",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:43:48.722Z",
+      "metrics": {
+        "likes": 4
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUhR8YDTAn",
+      "url": "https://www.threads.com/@mirpottera/post/DeUhR8YDTAn",
+      "at": "2026-10-10T16:32:17.000Z",
+      "text": "С любовными зельями становится жутко, как только убираешь из сцены милые розовые флаконы. По сути это вторжение в чужую ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:43:48.722Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DbSl6XhCYlt",
+      "url": "https://www.threads.com/@mirpottera/post/DbSl6XhCYlt",
+      "at": "2026-07-27T08:59:57.000Z",
+      "text": "Мне всегда было мало других школ магии.\nХогвартс крутой, да.\nНо вы только представьте. В мире есть Шармбатон, Дурмстранг",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:43:48.722Z",
+      "metrics": {
+        "likes": 14
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUhP0SDSfx",
+      "url": "https://www.threads.com/@mirpottera/post/DeUhP0SDSfx",
+      "at": "2026-10-10T16:31:59.000Z",
+      "text": "Шармбатон и Дурмстранг наверняка заслуживают собственных историй. Особенно интересно, как у них устроены обычные уроки, ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:43:48.722Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DbSRUBGkwrz",
+      "url": "https://www.threads.com/@mirpottera/post/DbSRUBGkwrz",
+      "at": "2026-07-27T05:59:57.000Z",
+      "text": "Мне иногда жаль, что фильмы так мало показали обычный быт Хогвартса.Нормальную школьную жизнь: завтраки в Большом зале, ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:43:48.722Z",
+      "metrics": {
+        "likes": 7
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DbSRU83k-fe",
+      "url": "https://www.threads.com/@mirpottera/post/DbSRU83k-fe",
+      "at": "2026-07-27T06:00:04.000Z",
+      "text": "Там есть ощущение школы, где дети не только спасают мир, но ещё носятся с учебниками, списывают, спорят, получают письма",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:43:48.722Z",
+      "metrics": {
+        "likes": 2
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DbRu-w4EpcC",
+      "url": "https://www.threads.com/@mirpottera/post/DbRu-w4EpcC",
+      "at": "2026-07-27T00:59:57.000Z",
+      "text": "Кому бы вы спокойнее доверили ребёнка в Хогвартсе?\nМакгонагалл надёжнее, но может отправить первокурсников ночью в Запре",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:43:48.722Z",
+      "metrics": {
+        "likes": 2
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUhLwsDSHc",
+      "url": "https://www.threads.com/@mirpottera/post/DeUhLwsDSHc",
+      "at": "2026-10-10T16:31:26.000Z",
+      "text": "По уровню заботы о детях выбираю Макгонагалл. Но в Хогвартсе даже она способна назначить наказание с риском быть съеденн",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:43:48.722Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DbRCTFRiDkH",
+      "url": "https://www.threads.com/@mirpottera/post/DbRCTFRiDkH",
+      "at": "2026-07-26T18:29:30.000Z",
+      "text": "Иногда я думаю: Филч реально ненавидел детей.\nНе \"строгий завхоз\", не \"устал от учеников\".\nА прям человек, который мечта",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:43:48.722Z",
+      "metrics": {
+        "likes": 4
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUhHZaDR0h",
+      "url": "https://www.threads.com/@mirpottera/post/DeUhHZaDR0h",
+      "at": "2026-10-10T16:30:50.000Z",
+      "text": "Филч - человек, который мог бы продавать коллекцию запрещённых наказаний вместо школьных сувениров. Ужасно, что в Хогвар",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:43:48.722Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DbQwJ7GiM5h",
+      "url": "https://www.threads.com/@mirpottera/post/DbQwJ7GiM5h",
+      "at": "2026-07-26T15:50:58.000Z",
+      "text": "Самая сильная магия Поттерианы не всегда в заклинаниях.",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:43:48.722Z",
+      "metrics": {
+        "likes": 13
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUnrfFER0B",
+      "url": "https://www.threads.com/@mirpottera/post/DeUnrfFER0B",
+      "at": "2026-10-10T17:28:13.000Z",
+      "text": "Чем старше становлюсь, тем больше люблю в Поттериане не эффектные заклинания, а моменты заботы, дружбы и простого челове",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:43:48.722Z",
+      "metrics": {
+        "likes": 3
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DbPpJIMiJM0",
+      "url": "https://www.threads.com/@mirpottera/post/DbPpJIMiJM0",
+      "at": "2026-07-26T05:30:27.000Z",
+      "text": "Чем дальше, тем страннее выглядит наказание в первом курсе.\nГарри, Гермиона, Невилл и Драко нарушили правила. Окей. Ночь",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:43:48.722Z",
+      "metrics": {
+        "likes": 4
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUhFiwDVb3",
+      "url": "https://www.threads.com/@mirpottera/post/DeUhFiwDVb3",
+      "at": "2026-10-10T16:30:31.000Z",
+      "text": "Школа: \"В Запретный лес ходить нельзя\". Та же школа: \"Вы нарушили правила, поэтому пойдёте туда ночью\" 😂 Педагогическая",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:43:48.722Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DbOFhUKkfb_",
+      "url": "https://www.threads.com/@mirpottera/post/DbOFhUKkfb_",
+      "at": "2026-07-25T14:59:57.000Z",
+      "text": "Хогвартс ночью выглядит как место, где нельзя просто пойти в туалет.\nТы либо встретишь призрака, либо Филча, либо трёхго",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:43:48.722Z",
+      "metrics": {
+        "likes": 10
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUhDGmjcp1",
+      "url": "https://www.threads.com/@mirpottera/post/DeUhDGmjcp1",
+      "at": "2026-10-10T16:30:16.000Z",
+      "text": "Ночной поход к туалету в Хогвартсе - настоящий roguelike: случайные встречи, опасные коридоры, шанс не вернуться в спаль",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:43:48.722Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DbNOmLRgrJa",
+      "url": "https://www.threads.com/@mirpottera/post/DbNOmLRgrJa",
+      "at": "2026-07-25T07:00:01.000Z",
+      "text": "Я тут вечно душню по Поттериане.\nПро книги, фильмы, странный Хогвартс, Дамблдора, Министерство, слитых персонажей и моме",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:43:48.722Z",
+      "metrics": {
+        "likes": 1
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DbUmHxiCPW3",
+      "url": "https://www.threads.com/@mirpottera/post/DbUmHxiCPW3",
+      "at": "2026-07-28T03:40:15.000Z",
+      "text": "@mir_pottera_quiz_bot\n\nБесплатная фан-викторина: 500 вопросов, марафон, темы .\n\nМир Поттера | Викторина",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:43:48.722Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DbMsQbnDOVe",
+      "url": "https://www.threads.com/@mirpottera/post/DbMsQbnDOVe",
+      "at": "2026-07-25T01:59:57.000Z",
+      "text": "Что уютне ?",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:43:48.722Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DbKwqQcjaGB",
+      "url": "https://www.threads.com/@mirpottera/post/DbKwqQcjaGB",
+      "at": "2026-07-24T07:59:56.000Z",
+      "text": "Я до сих пор не очень понимаю один момент с Турниром Трёх Волшебников.Почему имя Гарри нельзя было просто признать недей",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:43:48.722Z",
+      "metrics": {
+        "likes": 2
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DbKwq25DWL4",
+      "url": "https://www.threads.com/@mirpottera/post/DbKwq25DWL4",
+      "at": "2026-07-24T08:00:01.000Z",
+      "text": "меня бесит не сам турнир. Понятно, традиции итд итп.\nБесит, что никто нормально не остановился и не сказал: стоп, это ло",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:43:48.722Z",
+      "metrics": {
+        "likes": 4
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DbKHdqzAEwR",
+      "url": "https://www.threads.com/@mirpottera/post/DbKHdqzAEwR",
+      "at": "2026-07-24T01:59:58.000Z",
+      "text": "Локхарт это тот самый человек, который не умеет почти ничего, но выглядит так, будто умеет вообще всё.\nТаких людей почем",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:43:48.722Z",
+      "metrics": {
+        "likes": 18
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUg-wRDT8z",
+      "url": "https://www.threads.com/@mirpottera/post/DeUg-wRDT8z",
+      "at": "2026-10-10T16:29:39.000Z",
+      "text": "Локонс бы сделал себе резюме на 12 страницах, где каждое достижение принадлежит кому-то другому 😂 На собеседовании в Хо",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:43:48.722Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DbI7731AraE",
+      "url": "https://www.threads.com/@mirpottera/post/DbI7731AraE",
+      "at": "2026-07-23T14:59:59.000Z",
+      "text": "У Хагрида странное понимание слова безопасно.\nГиппогриф? Нормально.\nСоплохвосты? Потерпите.\nГигантский паук в лесу? Да о",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:43:48.722Z",
+      "metrics": {
+        "likes": 8
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUg6WTjeND",
+      "url": "https://www.threads.com/@mirpottera/post/DeUg6WTjeND",
+      "at": "2026-10-10T16:29:04.000Z",
+      "text": "Хагриду однажды стоило бы дать тест с единственным вопросом: \"Можно ли познакомить тринадцатилетних с существом, которое",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:43:48.722Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DbIL3aoEdr1",
+      "url": "https://www.threads.com/@mirpottera/post/DbIL3aoEdr1",
+      "at": "2026-07-23T07:59:57.000Z",
+      "text": "Самое мерзкое в истории с домовыми эльфами то, что почти никто в Поттериане не видит проблемы. Добби страдает у Малфоев.",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:43:48.722Z",
+      "metrics": {
+        "likes": 129
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DbIL4AqkRPK",
+      "url": "https://www.threads.com/@mirpottera/post/DbIL4AqkRPK",
+      "at": "2026-07-23T08:00:02.000Z",
+      "text": "У тебя есть дом, статус, старая фамилия, значит где-то рядом может/ДОЛЖНО быть маленькое существо, которое готовит, убир",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:43:48.722Z",
+      "metrics": {
+        "likes": 27
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DbHiq5TkZVI",
+      "url": "https://www.threads.com/@mirpottera/post/DbHiq5TkZVI",
+      "at": "2026-07-23T01:59:58.000Z",
+      "text": "Иногда забываю, что Гарри в первом курсе было 11 лет.\nЯ в 11 лет боялся контрольной и не только , а этот муЖЧина уже лез",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:43:48.722Z",
+      "metrics": {
+        "likes": 17
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUg4KIjd20",
+      "url": "https://www.threads.com/@mirpottera/post/DeUg4KIjd20",
+      "at": "2026-10-10T16:28:45.000Z",
+      "text": "В одиннадцать лет я бы испугался даже письма с приглашением к директору. Гарри к концу первого курса уже имел опыт борьб",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:43:48.722Z",
+      "metrics": null
+    }
+  ]
+}

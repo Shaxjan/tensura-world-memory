@@ -1,0 +1,2282 @@
+{
+  "connector": "mir-pottera-chrome",
+  "new_connection": false,
+  "tunnel_created": false,
+  "observations": [
+    {
+      "name": "recent",
+      "url": "http://127.0.0.1:8765/recent",
+      "observed_at": "2026-12-04T11:39:03.834Z",
+      "response": {
+        "published": [
+          {
+            "number": 603,
+            "hex": "HAR-HER-RON | HUM-DEB-BTS | VID — 00603",
+            "episode": "topic-00603",
+            "date": "2026-12-04T08:00:10.000Z",
+            "status": "published",
+            "url": "https://www.threads.com/@mirpottera/post/DghOaRUj39W",
+            "url_kind": "original",
+            "summary": "Любопытно пересматривать старые интервью актёров «Гарри Поттера», записанные ещё до финала киносаги. Вот они обсуждают отношения Рона и Гермионы, а мы уже знаем, чем всё закончилос",
+            "metrics": {
+              "follows": 2,
+              "views": 3807
+            },
+            "metrics_at": "2026-12-04T11:32:47.609Z",
+            "views_observed_at": "2026-12-04T11:32:47.609Z",
+            "episode_review_status": "UNKNOWN"
+          },
+          {
+            "number": 602,
+            "hex": "HAR-MOL-ALB | FAM | DIF-NOS | BOOK | TXT — 00602",
+            "episode": "topic-00602",
+            "date": "2026-12-04T04:00:36.000Z",
+            "status": "published",
+            "url": "https://www.threads.com/@mirpottera/post/Dggy_pME8C8",
+            "url_kind": "original",
+            "summary": "Момент из «Кубка огня», который в детстве легко пропустить: когда Гарри выходит из лабиринта с телом Седрика, Дамблдор останавливает его, а потом Гарри уводят. В книге позже к нему",
+            "metrics": {
+              "follows": 2,
+              "views": 1413
+            },
+            "metrics_at": "2026-12-04T11:33:50.494Z",
+            "views_observed_at": "2026-12-04T11:33:50.494Z",
+            "episode_review_status": "boundary_reviewed"
+          },
+          {
+            "number": 601,
+            "hex": "FRE | CLK-HLL | HOG | FAM-DEA | HUM | TXT — 00601",
+            "episode": "percy-return-battle",
+            "date": "2026-12-03T20:00:09.000Z",
+            "status": "published",
+            "url": "https://www.threads.com/@mirpottera/post/Dgf8AsYgMKu",
+            "url_kind": "original",
+            "summary": "В «Дарах Смерти» Перси Уизли возвращается к семье прямо перед битвой за Хогвартс. Признаёт, что был неправ, и просит прощения. А потом Фред погибает рядом с ним. За несколько мгнов",
+            "metrics": {
+              "follows": 2,
+              "views": 1840
+            },
+            "metrics_at": "2026-12-04T11:34:20.307Z",
+            "views_observed_at": "2026-12-04T11:34:20.307Z",
+            "episode_review_status": "event_reviewed"
+          },
+          {
+            "number": 600,
+            "hex": "HAR-FRE-GEO | FRI | DIF-DEB-FCT | BOOK | TXT — 00600",
+            "episode": "twins-shop-prize",
+            "date": "2026-12-03T16:00:46.000Z",
+            "status": "published",
+            "url": "https://www.threads.com/@mirpottera/post/Dgfgnd3D7RG",
+            "url_kind": "original",
+            "summary": "В фильмах Фред и Джордж Уизли просто открывают магазин волшебных приколов. А в книгах есть очень важная деталь: Гарри отдал им тысячу галлеонов, выигранных на Турнире Трёх Волшебни",
+            "metrics": {
+              "likes": 54,
+              "views": 600,
+              "follows": 0
+            },
+            "metrics_at": "2026-12-03T16:34:29.879Z",
+            "views_observed_at": "2026-12-03T16:31:59.966Z",
+            "episode_review_status": "event_reviewed"
+          },
+          {
+            "number": 1,
+            "hex": "HAR-HER-WAT | HUM-BTS | VID — 00001",
+            "episode": "emma-mouths-lines",
+            "date": "2026-12-03T08:00:50.000Z",
+            "status": "published",
+            "url": "https://www.threads.com/@mirpottera/post/DgepsPcjkMe",
+            "url_kind": "original",
+            "summary": "На съёмках первого «Гарри Поттера» Эмма Уотсон настолько хорошо знала сценарий, что иногда беззвучно повторяла реплики других актёров. Присмотритесь к Гермионе в этих кадрах 😁 Роль",
+            "metrics": {
+              "likes": 9,
+              "views": 263,
+              "follows": 0
+            },
+            "metrics_at": "2026-12-03T16:34:29.879Z",
+            "views_observed_at": "2026-12-03T16:31:59.966Z",
+            "episode_review_status": "event_reviewed"
+          }
+        ],
+        "scheduled": [
+          {
+            "number": 604,
+            "hex": "FRE | TXT — 00604",
+            "episode": "topic-00604",
+            "date": "2026-12-04T16:00:24+00:00",
+            "status": "scheduled",
+            "url": null,
+            "url_kind": null,
+            "summary": "В «Графе Монте-Кристо» аббат Фариа годами рыл подземный ход, чтобы выбраться из тюрьмы. Ошибся в расчётах и оказался в камере Эдмона Дантеса. Вместо свободы обрёл ученика. Научил е",
+            "metrics": null,
+            "metrics_at": null,
+            "views_observed_at": null,
+            "episode_review_status": "boundary_reviewed"
+          },
+          {
+            "number": 605,
+            "hex": "MOL-FLE-BIL | FEA | DIF-DEB | BOOK | TXT — 00605",
+            "episode": "fleur-bill-scars",
+            "date": "2026-12-04T20:00:51+00:00",
+            "status": "scheduled",
+            "url": null,
+            "url_kind": null,
+            "summary": "После нападения Сивого Билл Уизли лежал в больничном крыле с изуродованным лицом. Молли боялась, что теперь свадьбы не будет. А Флёр возмутилась: разве она собиралась выйти замуж з",
+            "metrics": null,
+            "metrics_at": null,
+            "views_observed_at": null,
+            "episode_review_status": "event_reviewed"
+          },
+          {
+            "number": 606,
+            "hex": "HAR-MIN-UMR | HOG | CHO | THR | TXT — 00606",
+            "episode": "mcgonagall-auror",
+            "date": "2026-12-05T04:00:16+00:00",
+            "status": "scheduled",
+            "url": null,
+            "url_kind": null,
+            "summary": "На пятом курсе Гарри сказал Макгонагалл, что хочет стать мракоборцем. Амбридж, присутствовавшая на консультации, принялась объяснять, почему у него ничего не получится. В итоге Мак",
+            "metrics": null,
+            "metrics_at": null,
+            "views_observed_at": null,
+            "episode_review_status": "event_reviewed"
+          },
+          {
+            "number": 607,
+            "hex": "HAR-FEL | HOG | HUM-DEB-BTS | VID — 00607",
+            "episode": "topic-00607",
+            "date": "2026-12-05T08:00:51+00:00",
+            "status": "scheduled",
+            "url": null,
+            "url_kind": null,
+            "summary": "Люблю смотреть старые встречи актёров «Гарри Поттера» с поклонниками. Особенно Тома Фелтона: столько лет играл Малфоя, а за пределами Хогвартса вызывает совсем другие эмоции 😁 Инте",
+            "metrics": null,
+            "metrics_at": null,
+            "views_observed_at": null,
+            "episode_review_status": "UNKNOWN"
+          },
+          {
+            "number": 608,
+            "hex": "HAR-HER-RON-LUN-NEV-GIN | POR | HOG | FRI-DEA-LON | DIF-FCT | TXT — 00608",
+            "episode": "luna-friends-ceiling",
+            "date": "2026-12-05T16:00:15+00:00",
+            "status": "scheduled",
+            "url": null,
+            "url_kind": null,
+            "summary": "В доме Полумны Гарри увидел на потолке её комнаты пять портретов: свой, Рона, Гермионы, Джинни и Невилла. Их соединяли тонкие золотые цепочки. Приглядевшись, Гарри понял, что они с",
+            "metrics": null,
+            "metrics_at": null,
+            "views_observed_at": null,
+            "episode_review_status": "event_reviewed"
+          }
+        ]
+      }
+    },
+    {
+      "name": "search",
+      "url": "http://127.0.0.1:8765/search?q=%D0%9F%D1%80%D0%B5%D0%BF%D0%BE%D0%B4%D0%B0%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%20%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D0%B8%20%D1%83%D0%BC%D0%B5%D1%80%2C%20%D0%B0%20%D1%83%D1%82%D1%80%D0%BE%D0%BC%20%D1%81%D0%BD%D0%BE%D0%B2%D0%B0%20%D0%BF%D0%BE%D1%88%D1%91%D0%BB%20%D0%B2%D0%B5%D1%81%D1%82%D0%B8%20%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D1%8F%20%D0%BA%D0%B0%D0%BA%20%D0%BF%D1%80%D0%B8%D0%B7%D1%80%D0%B0%D0%BA",
+      "observed_at": "2026-12-04T11:39:12.098Z",
+      "response": {
+        "coverage_known": false,
+        "searched": 619,
+        "searched_replies": 1560,
+        "matches": [
+          {
+            "number": 234,
+            "hex": "BIN | HOG | DEA-WRK-EDU | HUM | TXT — 00234",
+            "episode": "binns-death-teaching",
+            "date": "2026-08-31T01:59:56.000Z",
+            "status": "published",
+            "url": "https://www.threads.com/@mirpottera/post/Dcr9qyKjMs9",
+            "url_kind": "original",
+            "summary": "Профессор Биннс однажды умер — и это почти никак не повлияло на его расписание. Он уснул у камина в учительской, умер во сне, а на следующее утро просто встал и пошёл вести урок, о",
+            "metrics": {
+              "follows": 15,
+              "views": 12473,
+              "likes": 1200
+            },
+            "metrics_at": "2026-12-03T17:48:44.998Z",
+            "views_observed_at": "2026-12-03T17:48:44.998Z",
+            "episode_review_status": "event_reviewed",
+            "kind": "publication",
+            "score": 1179.79,
+            "same_episode": true,
+            "exact": false,
+            "lexical_similarity": 0.158,
+            "semantic_similarity": 0.827
+          },
+          {
+            "number": 548,
+            "hex": "BIN | HOG | DEA-WRK-EDU | HUM | CAR — 00548",
+            "episode": "binns-death-teaching",
+            "date": "2026-11-06T08:00:54.000Z",
+            "status": "published",
+            "url": "https://www.threads.com/@mirpottera/post/DfZIPISCv7s",
+            "url_kind": "original",
+            "summary": "Профессор Биннс умер во сне у камина. А на следующее утро встал, оставил тело позади и отправился вести урок истории магии. С тех пор он преподавал в Хогвартсе уже как призрак. Вот",
+            "metrics": {
+              "likes": 13,
+              "views": 303,
+              "follows": 0
+            },
+            "metrics_at": "2026-12-03T16:34:51.971Z",
+            "views_observed_at": "2026-12-03T16:31:59.966Z",
+            "episode_review_status": "event_reviewed",
+            "kind": "publication",
+            "score": 1174.94,
+            "same_episode": true,
+            "exact": false,
+            "lexical_similarity": 0.167,
+            "semantic_similarity": 0.788
+          },
+          {
+            "number": 500,
+            "hex": "BIN | DEA-WRK-EDU | DEB | TXT — 00500",
+            "episode": "binns-death-teaching",
+            "date": "2026-10-25T04:00:21.000Z",
+            "status": "published",
+            "url": "https://www.threads.com/@mirpottera/post/De5zKxDApiI",
+            "url_kind": "original",
+            "summary": "Представим, что у профессора Бинса решили взять интервью. - Профессор Бинс, почему вы решили продолжить работу после смерти? - А кто сказал, что я решил? - Вы ведь умерли и наутро ",
+            "metrics": {
+              "likes": 52,
+              "views": 904
+            },
+            "metrics_at": "2026-12-03T16:34:51.971Z",
+            "views_observed_at": "2026-12-03T16:31:59.966Z",
+            "episode_review_status": "event_reviewed",
+            "kind": "publication",
+            "score": 1116.84,
+            "same_episode": true,
+            "exact": false,
+            "lexical_similarity": 0.04,
+            "semantic_similarity": 0.486
+          },
+          {
+            "number": 105,
+            "hex": "ALB-HAG-VOL | HRX | HOG-CHM | DEA-EDU | TXT — 00105",
+            "episode": "topic-00105",
+            "date": "2026-07-31T01:58:05.000Z",
+            "status": "published",
+            "url": "https://www.threads.com/@mirpottera/post/DbcIz_mCIak",
+            "url_kind": "original",
+            "summary": "Меня всегда цепляло, что Том Реддл ещё в Хогвартсе подавал признаки темного мага, но взрослые всё равно видели в нём почти образцового ученика. Открыл Тайную комнату. Из-за него по",
+            "metrics": {
+              "likes": 105
+            },
+            "metrics_at": "2026-12-03T16:43:32.594Z",
+            "views_observed_at": null,
+            "episode_review_status": "boundary_reviewed",
+            "kind": "publication",
+            "score": 126.49,
+            "same_episode": false,
+            "exact": false,
+            "lexical_similarity": 0,
+            "semantic_similarity": 0.577
+          },
+          {
+            "number": 160,
+            "hex": "SNP-VOL | HOG | DEA-EDU | TXT — 00160",
+            "episode": "topic-00160",
+            "date": "2026-08-12T20:59:57.000Z",
+            "status": "published",
+            "url": "https://www.threads.com/@mirpottera/post/Db9FBzTjhYo",
+            "url_kind": "original",
+            "summary": "Чарити Бербидж убили буквально за то, что она считала маглов людьми. Она преподавала магловедение в Хогвартсе и публично выступала против отношения к маглам как к существам второго",
+            "metrics": {
+              "likes": 10
+            },
+            "metrics_at": "2026-12-03T16:43:06.937Z",
+            "views_observed_at": null,
+            "episode_review_status": "boundary_reviewed",
+            "kind": "publication",
+            "score": 125.41,
+            "same_episode": false,
+            "exact": false,
+            "lexical_similarity": 0,
+            "semantic_similarity": 0.569
+          },
+          {
+            "number": 90,
+            "hex": "LOC-HAR-VOL-UMR | POT-WLF | HOG | DEA-EDU | TXT — 00090",
+            "episode": "crouch-teaches",
+            "date": "2026-07-27T14:59:57.000Z",
+            "status": "published",
+            "url": "https://www.threads.com/@mirpottera/post/DbTPHE-jpDz",
+            "url_kind": "original",
+            "summary": "Самый унизительный факт для Хогвартса: одним из лучших преподавателей Защиты от тёмных искусств оказался Пожиратель смерти под оборотным зельем. Не Локхарт. Не Амбридж. А человек, ",
+            "metrics": {
+              "likes": 1420
+            },
+            "metrics_at": "2026-12-03T16:43:48.722Z",
+            "views_observed_at": null,
+            "episode_review_status": "event_reviewed",
+            "kind": "publication",
+            "score": 120.83,
+            "same_episode": false,
+            "exact": false,
+            "lexical_similarity": 0,
+            "semantic_similarity": 0.539
+          },
+          {
+            "number": 514,
+            "hex": "ALB-HAG-MIN | HOG | DEA-JUS-EDU | DEB | TXT — 00514",
+            "episode": "topic-00514",
+            "date": "2026-10-28T20:00:42.000Z",
+            "status": "published",
+            "url": "https://www.threads.com/@mirpottera/post/DfDPdSOADA-",
+            "url_kind": "original",
+            "summary": "После смерти Дамблдора преподаватели обсуждали, не закрыть ли Хогвартс. А Хагрид сидел и плакал в огромный платок. 💔 Когда Макгонагалл спросила его мнение, он сказал, что останется",
+            "metrics": {
+              "likes": 75,
+              "views": 2366
+            },
+            "metrics_at": "2026-12-03T16:34:51.971Z",
+            "views_observed_at": "2026-12-03T16:31:59.966Z",
+            "episode_review_status": "boundary_reviewed",
+            "kind": "publication",
+            "score": 117.04,
+            "same_episode": false,
+            "exact": false,
+            "lexical_similarity": 0.018,
+            "semantic_similarity": 0.502
+          },
+          {
+            "number": 436,
+            "hex": "VOL-UMR | HOG-CHM | DEA-EDU | TXT — 00436",
+            "episode": "topic-00436",
+            "date": "2026-10-09T13:59:56.000Z",
+            "status": "published",
+            "url": "https://www.threads.com/@mirpottera/post/DeRrETakSGQ",
+            "url_kind": "original",
+            "summary": "Иногда кажется, что самое загадочное место в Хогвартсе — не Тайная комната, а отдел кадров. За несколько лет преподавателем ЗОТИ успели побывать человек с Волан-де-Мортом на затылк",
+            "metrics": {
+              "likes": 6,
+              "views": 231
+            },
+            "metrics_at": "2026-12-03T16:36:01.649Z",
+            "views_observed_at": "2026-12-03T16:31:59.966Z",
+            "episode_review_status": "boundary_reviewed",
+            "kind": "publication",
+            "score": 116.91,
+            "same_episode": false,
+            "exact": false,
+            "lexical_similarity": 0,
+            "semantic_similarity": 0.513
+          },
+          {
+            "number": 331,
+            "hex": "HER-NEV | CRU | FAM-DEA-EDU | FCT | TXT — 00331",
+            "episode": "neville-cruciatus-lesson",
+            "date": "2026-09-17T19:59:58.000Z",
+            "status": "published",
+            "url": "https://www.threads.com/@mirpottera/post/DdZqx-wiZ67",
+            "url_kind": "original",
+            "summary": "Одна из самых жестоких деталей «Кубка огня» раскрывается только задним числом. На уроке защиты от тёмных искусств «Грюм» показывает ученикам Круциатус. Невилл смотрит, как под прок",
+            "metrics": {
+              "likes": 139,
+              "views": 20471
+            },
+            "metrics_at": "2026-12-03T16:37:37.090Z",
+            "views_observed_at": "2026-12-03T16:31:59.966Z",
+            "episode_review_status": "event_reviewed",
+            "kind": "publication",
+            "score": 111.11,
+            "same_episode": false,
+            "exact": false,
+            "lexical_similarity": 0,
+            "semantic_similarity": 0.474
+          },
+          {
+            "number": 465,
+            "hex": "ALB-VOL | HRX | DEA-WRK | DEB | IMG — 00465",
+            "episode": "topic-00465",
+            "date": "2026-10-16T04:00:19.000Z",
+            "status": "published",
+            "url": "https://www.threads.com/@mirpottera/post/DeioApwDw9R",
+            "url_kind": "original",
+            "summary": "Волан-де-Морт посвятил жизнь поискам бессмертия. Убивал людей, создавал крестражи, раскалывал собственную душу и в итоге умер в 71 год. Альбус Персиваль Вульфрик Брайан Дамблдор ра",
+            "metrics": {
+              "likes": 50,
+              "views": 2421
+            },
+            "metrics_at": "2026-12-03T16:35:28.200Z",
+            "views_observed_at": "2026-12-03T16:31:59.966Z",
+            "episode_review_status": "boundary_reviewed",
+            "kind": "publication",
+            "score": 105.93,
+            "same_episode": false,
+            "exact": false,
+            "lexical_similarity": 0.015,
+            "semantic_similarity": 0.563
+          }
+        ],
+        "semantic_status": "ready",
+        "warning": "Candidate similarity is not proof of duplicate content; unknown coverage prevents a uniqueness guarantee."
+      }
+    },
+    {
+      "name": "check",
+      "url": "http://127.0.0.1:8765/check?q=%D0%93%D0%B5%D1%80%D0%BC%D0%B8%D0%BE%D0%BD%D0%B0%20%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BB%D0%B0%20%D0%BC%D0%BE%D0%BD%D0%B5%D1%82%D1%8B%20%D0%B4%D0%BB%D1%8F%20%D0%9E%D1%82%D1%80%D1%8F%D0%B4%D0%B0%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%B8%D0%BD%D1%86%D0%B8%D0%BF%D1%83%20%D0%A7%D1%91%D1%80%D0%BD%D0%BE%D0%B9%20%D0%BC%D0%B5%D1%82%D0%BA%D0%B8",
+      "observed_at": "2026-12-04T11:39:18.827Z",
+      "response": {
+        "coverage_known": false,
+        "searched": 619,
+        "searched_replies": 1560,
+        "matches": [
+          {
+            "number": 494,
+            "hex": "HER-DRA-ALB-VOL | FRI-DEA | TXT — 00494",
+            "episode": "da-coins",
+            "date": "2026-10-23T14:00:10.000Z",
+            "status": "published",
+            "url": "https://www.threads.com/@mirpottera/post/De1uOOfikHf",
+            "url_kind": "original",
+            "summary": "Гермиона придумала зачарованные галлеоны для Отряда Дамблдора не с нуля. Идею тайной связи она подсмотрела у Волан-де-Морта: тот созывал Пожирателей смерти через Чёрные метки. Чере",
+            "metrics": {
+              "likes": 50,
+              "views": 1552
+            },
+            "metrics_at": "2026-12-03T16:35:28.200Z",
+            "views_observed_at": "2026-12-03T16:31:59.966Z",
+            "episode_review_status": "event_reviewed",
+            "kind": "publication",
+            "score": 1131.24,
+            "same_episode": true,
+            "exact": false,
+            "lexical_similarity": 0.104,
+            "semantic_similarity": 0.672
+          },
+          {
+            "number": 349,
+            "hex": "HER-ALB-VOL | DEA | FCT | TXT — 00349",
+            "episode": "da-coins",
+            "date": "2026-09-21T07:59:57.000Z",
+            "status": "published",
+            "url": "https://www.threads.com/@mirpottera/post/DdirkATDQBo",
+            "url_kind": "original",
+            "summary": "Гермиона придумала систему связи Отряда Дамблдора, подсмотрев идею у Пожирателей смерти. И это одна из тех деталей, которые очень хорошо показывают, насколько она опасно умная. У П",
+            "metrics": {
+              "follows": 4,
+              "views": 29232,
+              "likes": 556
+            },
+            "metrics_at": "2026-12-03T17:49:03.804Z",
+            "views_observed_at": "2026-12-03T17:49:03.804Z",
+            "episode_review_status": "event_reviewed",
+            "kind": "publication",
+            "score": 1118.67,
+            "same_episode": true,
+            "exact": false,
+            "lexical_similarity": 0.094,
+            "semantic_similarity": 0.595
+          },
+          {
+            "number": 265,
+            "hex": "HER-SIR-ALB-VOL | BOOK | TXT — 00265",
+            "episode": "topic-00265",
+            "date": "2026-09-07T19:59:59.000Z",
+            "status": "published",
+            "url": "https://www.threads.com/@mirpottera/post/Dc_61ZggYRa",
+            "url_kind": "original",
+            "summary": "После битвы в Отделе тайн Гермиона каждый день принимала десять разных микстур. ДЕСЯТЬ. И меня почему-то эта маленькая строчка из книги цепляет сильнее многих подробных описаний бо",
+            "metrics": {
+              "likes": 385,
+              "views": 26651
+            },
+            "metrics_at": "2026-12-03T16:39:52.898Z",
+            "views_observed_at": "2026-12-03T16:31:59.966Z",
+            "episode_review_status": "boundary_reviewed",
+            "kind": "publication",
+            "score": 81.11,
+            "same_episode": false,
+            "exact": false,
+            "lexical_similarity": 0.018,
+            "semantic_similarity": 0.396
+          },
+          {
+            "number": 616,
+            "hex": "HER-SNP | SPL | FAM-LOG | DIF-DEB | BOOK | TXT — 00616",
+            "episode": "snape-bottles",
+            "date": "2026-12-07T16:00:43+00:00",
+            "status": "scheduled",
+            "url": null,
+            "url_kind": null,
+            "summary": "В первой книге одним из последних препятствий на пути к философскому камню была загадка Снегга с семью бутылочками. Гермиона решила её с помощью обычной логики. Никаких заклинаний.",
+            "metrics": null,
+            "metrics_at": null,
+            "views_observed_at": null,
+            "episode_review_status": "event_reviewed",
+            "kind": "publication",
+            "score": 80.42,
+            "same_episode": false,
+            "exact": false,
+            "lexical_similarity": 0.023,
+            "semantic_similarity": 0.388
+          },
+          {
+            "number": 331,
+            "hex": "HER-NEV | CRU | FAM-DEA-EDU | FCT | TXT — 00331",
+            "episode": "neville-cruciatus-lesson",
+            "date": "2026-09-17T19:59:58.000Z",
+            "status": "published",
+            "url": "https://www.threads.com/@mirpottera/post/DdZqx-wiZ67",
+            "url_kind": "original",
+            "summary": "Одна из самых жестоких деталей «Кубка огня» раскрывается только задним числом. На уроке защиты от тёмных искусств «Грюм» показывает ученикам Круциатус. Невилл смотрит, как под прок",
+            "metrics": {
+              "likes": 139,
+              "views": 20471
+            },
+            "metrics_at": "2026-12-03T16:37:37.090Z",
+            "views_observed_at": "2026-12-03T16:31:59.966Z",
+            "episode_review_status": "event_reviewed",
+            "kind": "publication",
+            "score": 79.22,
+            "same_episode": false,
+            "exact": false,
+            "lexical_similarity": 0.017,
+            "semantic_similarity": 0.384
+          },
+          {
+            "number": 87,
+            "hex": "HER-DRA | ART-DRG | CAR — 00087",
+            "episode": "topic-00087",
+            "date": "2026-07-27T08:36:15+00:00",
+            "status": "published",
+            "url": null,
+            "url_kind": null,
+            "summary": "Коллажи Гермионы со змеями и драконами. Фанатские иллюстрации; не каноническая сцена.",
+            "metrics": null,
+            "metrics_at": null,
+            "views_observed_at": null,
+            "episode_review_status": "boundary_reviewed",
+            "kind": "publication",
+            "score": 79.04,
+            "same_episode": false,
+            "exact": false,
+            "lexical_similarity": 0.071,
+            "semantic_similarity": 0.346
+          },
+          {
+            "number": 168,
+            "hex": "HER-RON-FRE-GEO | SPL | HOG | WRK | HUM | TXT — 00168",
+            "episode": "topic-00168",
+            "date": "2026-08-15T01:59:56.000Z",
+            "status": "published",
+            "url": "https://www.threads.com/@mirpottera/post/DcCw8u9jRuU",
+            "url_kind": "original",
+            "summary": "В Хогвартсе существовал магический автокоррект. И работал он примерно так же хуёво, как наш 😂 Рон пользовался самопроверяющим орфографию пером Фреда и Джорджа. Пока чары работали н",
+            "metrics": {
+              "likes": 28
+            },
+            "metrics_at": "2026-12-03T16:42:52.018Z",
+            "views_observed_at": null,
+            "episode_review_status": "boundary_reviewed",
+            "kind": "publication",
+            "score": 79.03,
+            "same_episode": false,
+            "exact": false,
+            "lexical_similarity": 0.017,
+            "semantic_similarity": 0.382
+          },
+          {
+            "number": 346,
+            "hex": "HER | HLL | DEA | THR | TXT — 00346",
+            "episode": "topic-00346",
+            "date": "2026-09-20T13:59:58.000Z",
+            "status": "published",
+            "url": "https://www.threads.com/@mirpottera/post/Ddgv94BDZO0",
+            "url_kind": "original",
+            "summary": "Иногда думаю, что самый сильный движок сэдета Поттерианы это не дары смерти. А возможность Гермионы сказать: \"я читала об этом\" и сюжет сразу двигается дальше.",
+            "metrics": {
+              "likes": 27,
+              "views": 891
+            },
+            "metrics_at": "2026-12-03T16:37:01.353Z",
+            "views_observed_at": "2026-12-03T16:31:59.966Z",
+            "episode_review_status": "boundary_reviewed",
+            "kind": "publication",
+            "score": 78.13,
+            "same_episode": false,
+            "exact": false,
+            "lexical_similarity": 0.042,
+            "semantic_similarity": 0.36
+          },
+          {
+            "number": 31,
+            "hex": "HER-DRA | HUM-DEB-FIC | IMG — 00031",
+            "episode": "dramione-appeal",
+            "date": "2026-07-05T00:02:58.000Z",
+            "status": "published",
+            "url": "https://www.threads.com/@mirpottera/post/DaY--JWCM4q",
+            "url_kind": "original",
+            "summary": "Объясните мне феномен Драмионы 😅 В каноне между Драко и Гермионой почти нет ничего, кроме неприязни. Но фанаты построили на этом один из самых популярных пейрингов Поттерианы. Что ",
+            "metrics": {
+              "likes": 120
+            },
+            "metrics_at": "2026-12-03T16:44:28.920Z",
+            "views_observed_at": null,
+            "episode_review_status": "event_reviewed",
+            "kind": "publication",
+            "score": 77.53,
+            "same_episode": false,
+            "exact": false,
+            "lexical_similarity": 0,
+            "semantic_similarity": 0.384
+          },
+          {
+            "number": 260,
+            "hex": "HER-SIR-REM-JAM | ANI | FAM | DEB | TXT — 00260",
+            "episode": "marauders-animagi",
+            "date": "2026-09-06T12:59:58.000Z",
+            "status": "published",
+            "url": "https://www.threads.com/@mirpottera/post/Dc8l-KPkjAq",
+            "url_kind": "original",
+            "summary": "Я как-то слишком привык к тому, что Джеймс, Сириус и Питер были анимагами, и перестал воспринимать это как что-то невероятное. А ведь Гермиона говорит, что за весь XX век было изве",
+            "metrics": {
+              "likes": 2759,
+              "views": 67428
+            },
+            "metrics_at": "2026-12-03T16:39:52.898Z",
+            "views_observed_at": "2026-12-03T16:31:59.966Z",
+            "episode_review_status": "event_reviewed",
+            "kind": "publication",
+            "score": 77.41,
+            "same_episode": false,
+            "exact": false,
+            "lexical_similarity": 0.018,
+            "semantic_similarity": 0.371
+          }
+        ],
+        "semantic_status": "ready",
+        "warning": "Candidate similarity is not proof of duplicate content; unknown coverage prevents a uniqueness guarantee.",
+        "result": "REC",
+        "reasons": [
+          [
+            "REC",
+            349,
+            "episode or identical text"
+          ],
+          [
+            "REC",
+            494,
+            "episode or identical text"
+          ],
+          [
+            "REC",
+            615,
+            "primary_character"
+          ],
+          [
+            "REC",
+            616,
+            "primary_character"
+          ],
+          [
+            "REC",
+            619,
+            "primary_character"
+          ]
+        ],
+        "plot_repeat": true,
+        "cadence_only": false,
+        "explanation": "Check includes all available planned and published rows; missing coverage or semantic review prevents a uniqueness guarantee."
+      }
+    },
+    {
+      "name": "ideas",
+      "url": "http://127.0.0.1:8765/ideas",
+      "observed_at": "2026-12-04T11:39:24.548Z",
+      "response": [
+        {
+          "id": "idea-0e4748369f7da637",
+          "title": "Распределяющая шляпа — privacy",
+          "description": "Какую норму приватности пришлось бы обсудить, если бы Распределяющая шляпа появился в обычной школе?",
+          "hex": "HAT | DEB | TXT",
+          "characters": [],
+          "episode": null,
+          "format": "TXT",
+          "classification": {
+            "objects": [
+              "HAT"
+            ],
+            "delivery": [
+              "DEB"
+            ],
+            "format": [
+              "TXT"
+            ]
+          },
+          "risk": "UNK",
+          "archive_matches": [
+            {
+              "number": 563,
+              "kind": "publication",
+              "reply_key": null,
+              "url": "https://www.threads.com/@mirpottera/post/DfnLu8sku_O",
+              "score": 101.57
+            },
+            {
+              "number": 185,
+              "kind": "publication",
+              "reply_key": null,
+              "url": "https://www.threads.com/@mirpottera/post/DcOPqSzDCzh",
+              "score": 85.85
+            },
+            {
+              "number": 3,
+              "kind": "publication",
+              "reply_key": null,
+              "url": "https://www.threads.com/@mirpottera/post/DaHmhjIiAl3",
+              "score": 82.75
+            },
+            {
+              "number": 473,
+              "kind": "publication",
+              "reply_key": null,
+              "url": "https://www.threads.com/@mirpottera/post/Denxn38geph",
+              "score": 79.24
+            },
+            {
+              "number": 196,
+              "kind": "publication",
+              "reply_key": null,
+              "url": "https://www.threads.com/@mirpottera/post/DcVdDq1CCB1",
+              "score": 77.51
+            }
+          ],
+          "knowledge_status": "hypothesis",
+          "canon_claims": false,
+          "review_required": true,
+          "audit": {
+            "status": "new_angle_candidate",
+            "decision": "candidate",
+            "related_publications": [],
+            "reason": "Этот конкретный гипотетический вопрос/комическая ситуация не найден как основной сюжет в рассмотренном корпусе. Не гарантия глобальной новизны.",
+            "canon_status": "hypothetical_no_factual_claims",
+            "fact_caution": null,
+            "fact_source": null,
+            "not_canon_fact": true,
+            "related_concept": "Распределяющая шляпа",
+            "angle": "privacy",
+            "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+            "content_type": "fan_hypothesis"
+          },
+          "prospective_topic_id": "idea-0e4748369f7da637",
+          "ready_for_publication": false,
+          "template_family": "privacy"
+        },
+        {
+          "id": "idea-97c2789ab6832ced",
+          "title": "Распределяющая шляпа — access",
+          "description": "Как организовать равный доступ, если Распределяющая шляпа доступен лишь одному человеку в городе?",
+          "hex": "HAT | DEB | TXT",
+          "characters": [],
+          "episode": null,
+          "format": "TXT",
+          "classification": {
+            "objects": [
+              "HAT"
+            ],
+            "delivery": [
+              "DEB"
+            ],
+            "format": [
+              "TXT"
+            ]
+          },
+          "risk": "UNK",
+          "archive_matches": [
+            {
+              "number": 563,
+              "kind": "publication",
+              "reply_key": null,
+              "url": "https://www.threads.com/@mirpottera/post/DfnLu8sku_O",
+              "score": 93.85
+            },
+            {
+              "number": 489,
+              "kind": "publication",
+              "reply_key": null,
+              "url": "https://www.threads.com/@mirpottera/post/DeyEy24DfT5",
+              "score": 67.47
+            },
+            {
+              "number": 116,
+              "kind": "publication",
+              "reply_key": null,
+              "url": "https://www.threads.com/@mirpottera/post/DbhC1HuiBbb",
+              "score": 65.51
+            },
+            {
+              "number": 185,
+              "kind": "publication",
+              "reply_key": null,
+              "url": "https://www.threads.com/@mirpottera/post/DcOPqSzDCzh",
+              "score": 62.71
+            },
+            {
+              "number": 473,
+              "kind": "publication",
+              "reply_key": null,
+              "url": "https://www.threads.com/@mirpottera/post/Denxn38geph",
+              "score": 60.37
+            }
+          ],
+          "knowledge_status": "hypothesis",
+          "canon_claims": false,
+          "review_required": true,
+          "audit": {
+            "status": "new_angle_candidate",
+            "decision": "candidate",
+            "related_publications": [],
+            "reason": "Этот конкретный гипотетический вопрос/комическая ситуация не найден как основной сюжет в рассмотренном корпусе. Не гарантия глобальной новизны.",
+            "canon_status": "hypothetical_no_factual_claims",
+            "fact_caution": null,
+            "fact_source": null,
+            "not_canon_fact": true,
+            "related_concept": "Распределяющая шляпа",
+            "angle": "access",
+            "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+            "content_type": "fan_hypothesis"
+          },
+          "prospective_topic_id": "idea-97c2789ab6832ced",
+          "ready_for_publication": false,
+          "template_family": "access"
+        },
+        {
+          "id": "idea-2592614ef20e3f7c",
+          "title": "Распределяющая шляпа — consent",
+          "description": "Как выглядело бы информированное согласие на эксперимент, в котором участвует Распределяющая шляпа?",
+          "hex": "HAT | THR | TXT",
+          "characters": [],
+          "episode": null,
+          "format": "TXT",
+          "classification": {
+            "objects": [
+              "HAT"
+            ],
+            "delivery": [
+              "THR"
+            ],
+            "format": [
+              "TXT"
+            ]
+          },
+          "risk": "UNK",
+          "archive_matches": [
+            {
+              "number": 563,
+              "kind": "publication",
+              "reply_key": null,
+              "url": "https://www.threads.com/@mirpottera/post/DfnLu8sku_O",
+              "score": 117.48
+            },
+            {
+              "number": 185,
+              "kind": "publication",
+              "reply_key": null,
+              "url": "https://www.threads.com/@mirpottera/post/DcOPqSzDCzh",
+              "score": 73.53
+            },
+            {
+              "number": 67,
+              "kind": "publication",
+              "reply_key": null,
+              "url": null,
+              "score": 72.17
+            },
+            {
+              "number": 68,
+              "kind": "publication",
+              "reply_key": null,
+              "url": "https://www.threads.com/@mirpottera/post/DbCmsT8iDG7",
+              "score": 72.17
+            },
+            {
+              "number": 500,
+              "kind": "publication",
+              "reply_key": null,
+              "url": "https://www.threads.com/@mirpottera/post/De5zKxDApiI",
+              "score": 70.61
+            }
+          ],
+          "knowledge_status": "hypothesis",
+          "canon_claims": false,
+          "review_required": true,
+          "audit": {
+            "status": "new_angle_candidate",
+            "decision": "candidate",
+            "related_publications": [],
+            "reason": "Этот конкретный гипотетический вопрос/комическая ситуация не найден как основной сюжет в рассмотренном корпусе. Не гарантия глобальной новизны.",
+            "canon_status": "hypothetical_no_factual_claims",
+            "fact_caution": null,
+            "fact_source": null,
+            "not_canon_fact": true,
+            "related_concept": "Распределяющая шляпа",
+            "angle": "consent",
+            "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+            "content_type": "fan_hypothesis"
+          },
+          "prospective_topic_id": "idea-2592614ef20e3f7c",
+          "ready_for_publication": false,
+          "template_family": "consent"
+        },
+        {
+          "id": "idea-e7fcef874e32603a",
+          "title": "Распределяющая шляпа — failure",
+          "description": "Литературный эксперимент, не канон. Написать короткую комическую сцену: Распределяющая шляпа работает по инструкции, но пользователь понял задачу буквально.",
+          "hex": "HAT | WRK | TXT | HUM",
+          "characters": [],
+          "episode": null,
+          "format": "TXT",
+          "classification": {
+            "objects": [
+              "HAT"
+            ],
+            "themes": [
+              "WRK"
+            ],
+            "format": [
+              "TXT"
+            ],
+            "delivery": [
+              "HUM"
+            ]
+          },
+          "risk": "UNK",
+          "archive_matches": [
+            {
+              "number": 563,
+              "kind": "publication",
+              "reply_key": null,
+              "url": "https://www.threads.com/@mirpottera/post/DfnLu8sku_O",
+              "score": 117.68
+            },
+            {
+              "number": 168,
+              "kind": "publication",
+              "reply_key": null,
+              "url": "https://www.threads.com/@mirpottera/post/DcCw8u9jRuU",
+              "score": 86.65
+            },
+            {
+              "number": 356,
+              "kind": "publication",
+              "reply_key": null,
+              "url": "https://www.threads.com/@mirpottera/post/Ddk05SZk_rI",
+              "score": 81.1
+            },
+            {
+              "number": 473,
+              "kind": "publication",
+              "reply_key": null,
+              "url": "https://www.threads.com/@mirpottera/post/Denxn38geph",
+              "score": 81
+            },
+            {
+              "number": 500,
+              "kind": "publication",
+              "reply_key": null,
+              "url": "https://www.threads.com/@mirpottera/post/De5zKxDApiI",
+              "score": 74.51
+            }
+          ],
+          "knowledge_status": "literary_experiment",
+          "canon_claims": false,
+          "review_required": true,
+          "audit": {
+            "status": "new_angle_candidate",
+            "decision": "candidate",
+            "related_publications": [],
+            "reason": "Этот конкретный гипотетический вопрос/комическая ситуация не найден как основной сюжет в рассмотренном корпусе. Не гарантия глобальной новизны.",
+            "canon_status": "hypothetical_no_factual_claims",
+            "fact_caution": null,
+            "fact_source": null,
+            "not_canon_fact": true,
+            "related_concept": "Распределяющая шляпа",
+            "angle": "failure",
+            "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+            "content_type": "humor_literary"
+          },
+          "prospective_topic_id": "idea-e7fcef874e32603a",
+          "ready_for_publication": false,
+          "template_family": "failure"
+        },
+        {
+          "id": "idea-929c637d85f2a0e6",
+          "title": "Распределяющая шляпа — report",
+          "description": "Литературный эксперимент, не канон. Воображаемый кот-репортёр берёт интервью о том, как Распределяющая шляпа изменил бы повседневную профессию. Не приписывать артефакту новых канонических свойств.",
+          "hex": "HAT | CAT | CAR | HUM",
+          "characters": [],
+          "episode": null,
+          "format": "CAR",
+          "classification": {
+            "objects": [
+              "HAT"
+            ],
+            "direction": [
+              "CAT"
+            ],
+            "format": [
+              "CAR"
+            ],
+            "delivery": [
+              "HUM"
+            ]
+          },
+          "risk": "UNK",
+          "archive_matches": [
+            {
+              "number": 563,
+              "kind": "publication",
+              "reply_key": null,
+              "url": "https://www.threads.com/@mirpottera/post/DfnLu8sku_O",
+              "score": 103.17
+            },
+            {
+              "number": 211,
+              "kind": "publication",
+              "reply_key": null,
+              "url": null,
+              "score": 88.63
+            },
+            {
+              "number": 275,
+              "kind": "publication",
+              "reply_key": null,
+              "url": null,
+              "score": 86.53
+            },
+            {
+              "number": 206,
+              "kind": "publication",
+              "reply_key": null,
+              "url": null,
+              "score": 84.32
+            },
+            {
+              "number": 356,
+              "kind": "publication",
+              "reply_key": null,
+              "url": "https://www.threads.com/@mirpottera/post/Ddk05SZk_rI",
+              "score": 78.08
+            }
+          ],
+          "knowledge_status": "literary_experiment",
+          "canon_claims": false,
+          "review_required": true,
+          "audit": {
+            "status": "new_angle_candidate",
+            "decision": "candidate",
+            "related_publications": [],
+            "reason": "Этот конкретный гипотетический вопрос/комическая ситуация не найден как основной сюжет в рассмотренном корпусе. Не гарантия глобальной новизны.",
+            "canon_status": "hypothetical_no_factual_claims",
+            "fact_caution": null,
+            "fact_source": null,
+            "not_canon_fact": true,
+            "related_concept": "Распределяющая шляпа",
+            "angle": "report",
+            "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+            "content_type": "humor_literary"
+          },
+          "prospective_topic_id": "idea-929c637d85f2a0e6",
+          "ready_for_publication": false,
+          "template_family": "report"
+        },
+        {
+          "id": "idea-8d75a87c3e9d1c1a",
+          "title": "Распределяющая шляпа — review",
+          "description": "Литературный эксперимент, не канон. Создать пародийный отзыв о том, как Распределяющая шляпа мог бы выглядеть в немагическом каталоге услуг. Все выдумки обозначить.",
+          "hex": "HAT | IMG | HUM",
+          "characters": [],
+          "episode": null,
+          "format": "IMG",
+          "classification": {
+            "objects": [
+              "HAT"
+            ],
+            "format": [
+              "IMG"
+            ],
+            "delivery": [
+              "HUM"
+            ]
+          },
+          "risk": "UNK",
+          "archive_matches": [
+            {
+              "number": 563,
+              "kind": "publication",
+              "reply_key": null,
+              "url": "https://www.threads.com/@mirpottera/post/DfnLu8sku_O",
+              "score": 115.24
+            },
+            {
+              "number": 473,
+              "kind": "publication",
+              "reply_key": null,
+              "url": "https://www.threads.com/@mirpottera/post/Denxn38geph",
+              "score": 97.97
+            },
+            {
+              "number": 356,
+              "kind": "publication",
+              "reply_key": null,
+              "url": "https://www.threads.com/@mirpottera/post/Ddk05SZk_rI",
+              "score": 79.15
+            },
+            {
+              "number": 185,
+              "kind": "publication",
+              "reply_key": null,
+              "url": "https://www.threads.com/@mirpottera/post/DcOPqSzDCzh",
+              "score": 77.08
+            },
+            {
+              "number": null,
+              "kind": "reply_evidence",
+              "reply_key": "meta:reply:1792296041",
+              "url": "https://www.threads.com/@mirpottera/post/DenxpGhgSw9",
+              "score": 75.24
+            }
+          ],
+          "knowledge_status": "literary_experiment",
+          "canon_claims": false,
+          "review_required": true,
+          "audit": {
+            "status": "new_angle_candidate",
+            "decision": "candidate",
+            "related_publications": [],
+            "reason": "Этот конкретный гипотетический вопрос/комическая ситуация не найден как основной сюжет в рассмотренном корпусе. Не гарантия глобальной новизны.",
+            "canon_status": "hypothetical_no_factual_claims",
+            "fact_caution": null,
+            "fact_source": null,
+            "not_canon_fact": true,
+            "related_concept": "Распределяющая шляпа",
+            "angle": "review",
+            "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+            "content_type": "humor_literary"
+          },
+          "prospective_topic_id": "idea-8d75a87c3e9d1c1a",
+          "ready_for_publication": false,
+          "template_family": "review"
+        },
+        {
+          "id": "idea-84c92c0a704c186d",
+          "title": "Омут памяти — privacy",
+          "description": "Фанатская гипотеза: владелец воспоминания разрешил один просмотр, а зритель хочет пересказать его третьему лицу. Обсудить границу согласия на пересказ, не разыгрывать тайный просмотр Гарри. Уточнение: Не объявлять наблюдаемое воспоминание автоматически полным и объективным доказательством без проверки контекста.",
+          "hex": "MEM | DEB | TXT",
+          "characters": [],
+          "episode": null,
+          "format": "TXT",
+          "classification": {
+            "themes": [
+              "MEM"
+            ],
+            "delivery": [
+              "DEB"
+            ],
+            "format": [
+              "TXT"
+            ]
+          },
+          "risk": "SIM",
+          "archive_matches": [
+            {
+              "number": 120,
+              "kind": "publication",
+              "reply_key": null,
+              "url": "https://www.threads.com/@mirpottera/post/Dbj2nxkiGlr",
+              "score": 115.08
+            },
+            {
+              "number": 71,
+              "kind": "publication",
+              "reply_key": null,
+              "url": "https://www.threads.com/@mirpottera/post/DbFnEn6CUGt",
+              "score": 99.74
+            },
+            {
+              "number": 186,
+              "kind": "publication",
+              "reply_key": null,
+              "url": "https://www.threads.com/@mirpottera/post/DcPNdtuiMEh",
+              "score": 97.13
+            },
+            {
+              "number": 79,
+              "kind": "publication",
+              "reply_key": null,
+              "url": "https://www.threads.com/@mirpottera/post/DbNOmLRgrJa",
+              "score": 94.7
+            },
+            {
+              "number": 72,
+              "kind": "publication",
+              "reply_key": null,
+              "url": "https://www.threads.com/@mirpottera/post/DbGfO6BiL1n",
+              "score": 94.58
+            }
+          ],
+          "knowledge_status": "hypothesis",
+          "canon_claims": false,
+          "review_required": true,
+          "audit": {
+            "status": "reworked_known_theme",
+            "decision": "candidate_with_overlap",
+            "related_publications": [
+              411
+            ],
+            "reason": "Любопытство к чужим воспоминаниям уже обыгрывалось.",
+            "canon_status": "hypothetical_no_factual_claims",
+            "fact_caution": "Не объявлять наблюдаемое воспоминание автоматически полным и объективным доказательством без проверки контекста.",
+            "fact_source": null,
+            "not_canon_fact": true,
+            "related_concept": "Омут памяти",
+            "angle": "privacy",
+            "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+            "revision_reason": "Specific conflict rewritten; related archive theme retained explicitly.",
+            "content_type": "new_angle_known_theme",
+            "new_episode": false
+          },
+          "prospective_topic_id": "idea-84c92c0a704c186d",
+          "ready_for_publication": false,
+          "original_description": "Какую норму приватности пришлось бы обсудить, если бы Омут памяти появился в обычной школе? Уточнение: Не объявлять наблюдаемое воспоминание автоматически полным и объективным доказательством без проверки контекста.",
+          "template_family": "privacy"
+        },
+        {
+          "id": "idea-ce6b6db0342983de",
+          "title": "Омут памяти — access",
+          "description": "Как организовать равный доступ, если Омут памяти доступен лишь одному человеку в городе? Уточнение: Не объявлять наблюдаемое воспоминание автоматически полным и объективным доказательством без проверки контекста.",
+          "hex": "MEM | DEB | TXT",
+          "characters": [],
+          "episode": null,
+          "format": "TXT",
+          "classification": {
+            "themes": [
+              "MEM"
+            ],
+            "delivery": [
+              "DEB"
+            ],
+            "format": [
+              "TXT"
+            ]
+          },
+          "risk": "UNK",
+          "archive_matches": [
+            {
+              "number": 411,
+              "kind": "publication",
+              "reply_key": null,
+              "url": "https://www.threads.com/@mirpottera/post/DeBdefmiBml",
+              "score": 87.48
+            },
+            {
+              "number": 120,
+              "kind": "publication",
+              "reply_key": null,
+              "url": "https://www.threads.com/@mirpottera/post/Dbj2nxkiGlr",
+              "score": 85.35
+            },
+            {
+              "number": 71,
+              "kind": "publication",
+              "reply_key": null,
+              "url": "https://www.threads.com/@mirpottera/post/DbFnEn6CUGt",
+              "score": 77.9
+            },
+            {
+              "number": 186,
+              "kind": "publication",
+              "reply_key": null,
+              "url": "https://www.threads.com/@mirpottera/post/DcPNdtuiMEh",
+              "score": 73.05
+            },
+            {
+              "number": 79,
+              "kind": "publication",
+              "reply_key": null,
+              "url": "https://www.threads.com/@mirpottera/post/DbNOmLRgrJa",
+              "score": 66.71
+            }
+          ],
+          "knowledge_status": "hypothesis",
+          "canon_claims": false,
+          "review_required": true,
+          "audit": {
+            "status": "new_angle_candidate",
+            "decision": "candidate",
+            "related_publications": [],
+            "reason": "Этот конкретный гипотетический вопрос/комическая ситуация не найден как основной сюжет в рассмотренном корпусе. Не гарантия глобальной новизны.",
+            "canon_status": "hypothetical_no_factual_claims",
+            "fact_caution": "Не объявлять наблюдаемое воспоминание автоматически полным и объективным доказательством без проверки контекста.",
+            "fact_source": null,
+            "not_canon_fact": true,
+            "related_concept": "Омут памяти",
+            "angle": "access",
+            "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+            "content_type": "fan_hypothesis"
+          },
+          "prospective_topic_id": "idea-ce6b6db0342983de",
+          "ready_for_publication": false,
+          "template_family": "access"
+        },
+        {
+          "id": "idea-de7c73f1aba31af7",
+          "title": "Омут памяти — consent",
+          "description": "Как выглядело бы информированное согласие на эксперимент, в котором участвует Омут памяти? Уточнение: Не объявлять наблюдаемое воспоминание автоматически полным и объективным доказательством без проверки контекста.",
+          "hex": "MEM | THR | TXT",
+          "characters": [],
+          "episode": null,
+          "format": "TXT",
+          "classification": {
+            "themes": [
+              "MEM"
+            ],
+            "delivery": [
+              "THR"
+            ],
+            "format": [
+              "TXT"
+            ]
+          },
+          "risk": "UNK",
+          "archive_matches": [
+            {
+              "number": 71,
+              "kind": "publication",
+              "reply_key": null,
+              "url": "https://www.threads.com/@mirpottera/post/DbFnEn6CUGt",
+              "score": 104.02
+            },
+            {
+              "number": 411,
+              "kind": "publication",
+              "reply_key": null,
+              "url": "https://www.threads.com/@mirpottera/post/DeBdefmiBml",
+              "score": 100.06
+            },
+            {
+              "number": 40,
+              "kind": "publication",
+              "reply_key": null,
+              "url": "https://www.threads.com/@mirpottera/post/Dajq-5rjR-x",
+              "score": 84.41
+            },
+            {
+              "number": 616,
+              "kind": "publication",
+              "reply_key": null,
+              "url": null,
+              "score": 84.01
+            },
+            {
+              "number": 120,
+              "kind": "publication",
+              "reply_key": null,
+              "url": "https://www.threads.com/@mirpottera/post/Dbj2nxkiGlr",
+              "score": 83.31
+            }
+          ],
+          "knowledge_status": "hypothesis",
+          "canon_claims": false,
+          "review_required": true,
+          "audit": {
+            "status": "new_angle_candidate",
+            "decision": "candidate",
+            "related_publications": [],
+            "reason": "Этот конкретный гипотетический вопрос/комическая ситуация не найден как основной сюжет в рассмотренном корпусе. Не гарантия глобальной новизны.",
+            "canon_status": "hypothetical_no_factual_claims",
+            "fact_caution": "Не объявлять наблюдаемое воспоминание автоматически полным и объективным доказательством без проверки контекста.",
+            "fact_source": null,
+            "not_canon_fact": true,
+            "related_concept": "Омут памяти",
+            "angle": "consent",
+            "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+            "content_type": "fan_hypothesis"
+          },
+          "prospective_topic_id": "idea-de7c73f1aba31af7",
+          "ready_for_publication": false,
+          "template_family": "consent"
+        },
+        {
+          "id": "idea-6fbc29dd5329875e",
+          "title": "Омут памяти — failure",
+          "description": "Литературный эксперимент, не канон. Написать короткую комическую сцену: Омут памяти работает по инструкции, но пользователь понял задачу буквально. Уточнение: Не объявлять наблюдаемое воспоминание автоматически полным и объективным доказательством без проверки контекста.",
+          "hex": "MEM-WRK | TXT | HUM",
+          "characters": [],
+          "episode": null,
+          "format": "TXT",
+          "classification": {
+            "themes": [
+              "MEM",
+              "WRK"
+            ],
+            "format": [
+              "TXT"
+            ],
+            "delivery": [
+              "HUM"
+            ]
+          },
+          "risk": "UNK",
+          "archive_matches": [
+            {
+              "number": 168,
+              "kind": "publication",
+              "reply_key": null,
+              "url": "https://www.threads.com/@mirpottera/post/DcCw8u9jRuU",
+              "score": 89.03
+            },
+            {
+              "number": 411,
+              "kind": "publication",
+              "reply_key": null,
+              "url": "https://www.threads.com/@mirpottera/post/DeBdefmiBml",
+              "score": 88.53
+            },
+            {
+              "number": 350,
+              "kind": "publication",
+              "reply_key": null,
+              "url": null,
+              "score": 84.18
+            },
+            {
+              "number": 270,
+              "kind": "publication",
+              "reply_key": null,
+              "url": "https://www.threads.com/@mirpottera/post/DdBNOnJkeO9",
+              "score": 76.83
+            },
+            {
+              "number": 227,
+              "kind": "publication",
+              "reply_key": null,
+              "url": "https://www.threads.com/@mirpottera/post/Dcnb5qyiJpq",
+              "score": 74.53
+            }
+          ],
+          "knowledge_status": "literary_experiment",
+          "canon_claims": false,
+          "review_required": true,
+          "audit": {
+            "status": "new_angle_candidate",
+            "decision": "candidate",
+            "related_publications": [],
+            "reason": "Этот конкретный гипотетический вопрос/комическая ситуация не найден как основной сюжет в рассмотренном корпусе. Не гарантия глобальной новизны.",
+            "canon_status": "hypothetical_no_factual_claims",
+            "fact_caution": "Не объявлять наблюдаемое воспоминание автоматически полным и объективным доказательством без проверки контекста.",
+            "fact_source": null,
+            "not_canon_fact": true,
+            "related_concept": "Омут памяти",
+            "angle": "failure",
+            "scope": "40 concept boundaries + 6 explicitly distinct premises; no automatic novelty claim",
+            "content_type": "humor_literary"
+          },
+          "prospective_topic_id": "idea-6fbc29dd5329875e",
+          "ready_for_publication": false,
+          "template_family": "failure"
+        }
+      ]
+    },
+    {
+      "name": "retests",
+      "url": "http://127.0.0.1:8765/retests",
+      "observed_at": "2026-12-04T11:39:30.880Z",
+      "response": [
+        {
+          "number": 25,
+          "hex": "HAR-REM | FAM | IMG — 00025",
+          "episode": "lupin-leaves-tonks",
+          "date": "2026-07-01T00:24:46.000Z",
+          "status": "published",
+          "url": "https://www.threads.com/@mirpottera/post/DaOuSX6COCi",
+          "url_kind": "original",
+          "summary": "Люпин был одним из самых добрых взрослых в истории. Но когда Тонкс ждала ребёнка, он попытался уйти с Гарри, убеждая себя, что так будет лучше для семьи. Именно Гарри пришлось сказ",
+          "metrics": {
+            "follows": 0,
+            "views": 120,
+            "likes": 5
+          },
+          "metrics_at": "2026-12-03T17:48:26.952Z",
+          "views_observed_at": "2026-12-03T17:48:26.952Z",
+          "episode_review_status": "event_reviewed",
+          "wait_days": 30,
+          "age_days": 156,
+          "comparable_median": null,
+          "cohort_size": 2,
+          "follows": 0,
+          "review_required": true,
+          "reason": "Provisional thresholds; review engagement and follows before selecting."
+        },
+        {
+          "number": 70,
+          "hex": "HAR-REM | FEA | IMG — 00070",
+          "episode": "lupin-leaves-tonks",
+          "date": "2026-07-21T14:59:57.000Z",
+          "status": "published",
+          "url": "https://www.threads.com/@mirpottera/post/DbDyV23ie1D",
+          "url_kind": "original",
+          "summary": "Люпина жалко. Но давайте без нимба. Он хороший человек, да. Но момент, где он хотел свалить от беременной Тонкс, ну это прям хреново. Не \"сложный трагичный оборотень\". Не \"он боялс",
+          "metrics": {
+            "follows": 0,
+            "views": 92,
+            "likes": 7
+          },
+          "metrics_at": "2026-12-03T17:48:28.885Z",
+          "views_observed_at": "2026-12-03T17:48:28.885Z",
+          "episode_review_status": "event_reviewed",
+          "wait_days": 30,
+          "age_days": 135,
+          "comparable_median": null,
+          "cohort_size": 2,
+          "follows": 0,
+          "review_required": true,
+          "reason": "Provisional thresholds; review engagement and follows before selecting."
+        },
+        {
+          "number": 78,
+          "hex": "DEB | TXT — 00078",
+          "episode": "topic-00078",
+          "date": "2026-07-25T01:59:57.000Z",
+          "status": "published",
+          "url": "https://www.threads.com/@mirpottera/post/DbMsQbnDOVe",
+          "url_kind": "original",
+          "summary": "Опрос «Что уютнее?»: Нора или Хогвартс.",
+          "metrics": {
+            "follows": 0,
+            "views": 172
+          },
+          "metrics_at": "2026-12-03T18:19:29.393Z",
+          "views_observed_at": "2026-12-03T18:19:29.393Z",
+          "episode_review_status": "event_reviewed",
+          "wait_days": 30,
+          "age_days": 132,
+          "comparable_median": 4368,
+          "cohort_size": 15,
+          "follows": 0,
+          "review_required": true,
+          "reason": "Provisional thresholds; review engagement and follows before selecting."
+        },
+        {
+          "number": 112,
+          "hex": "HAR-MOL-VOL | BOG | FEA | FCT | CAR — 00112",
+          "episode": "molly-boggart",
+          "date": "2026-08-01T05:00:03.000Z",
+          "status": "published",
+          "url": "https://www.threads.com/@mirpottera/post/DbfCboukX6n",
+          "url_kind": "original",
+          "summary": "Но каждый раз перед ней оказывается новый человек, которого она любит, и Молли просто ломается. А ведь двоих братьев она уже потеряла в прошлую войну. Теперь Волан-де-Морт вернулся",
+          "metrics": {
+            "follows": 0,
+            "views": 2649,
+            "likes": 108
+          },
+          "metrics_at": "2026-12-03T17:48:25.317Z",
+          "views_observed_at": "2026-12-03T17:48:25.317Z",
+          "episode_review_status": "event_reviewed",
+          "wait_days": 90,
+          "age_days": 125,
+          "comparable_median": null,
+          "cohort_size": 1,
+          "follows": 0,
+          "review_required": true,
+          "reason": "Provisional thresholds; review engagement and follows before selecting."
+        },
+        {
+          "number": 123,
+          "hex": "REG-KRE-SIR-ALB-VOL | LCK | CAV | FAM-FEA-DEA | EMO | TXT — 00123",
+          "episode": "regulus-horcrux",
+          "date": "2026-08-03T15:01:56.000Z",
+          "status": "published",
+          "url": "https://www.threads.com/@mirpottera/post/DblQ5xKCJQ2",
+          "url_kind": "original",
+          "summary": "Самое горькое в истории Регулуса — он умер, а почти все запомнили его совсем другим человеком. Для Сириуса он остался младшим братом, который поверил семье, вступил в Пожиратели см",
+          "metrics": {
+            "follows": 0,
+            "views": 745,
+            "likes": 20
+          },
+          "metrics_at": "2026-12-03T17:48:56.501Z",
+          "views_observed_at": "2026-12-03T17:48:56.501Z",
+          "episode_review_status": "event_reviewed",
+          "wait_days": 60,
+          "age_days": 122,
+          "comparable_median": 4368,
+          "cohort_size": 15,
+          "follows": 0,
+          "review_required": true,
+          "reason": "Provisional thresholds; review engagement and follows before selecting."
+        },
+        {
+          "number": 128,
+          "hex": "HAR-HER-RON-LUN-NEV-GIN | HOG | FRI | HUM | TXT — 00128",
+          "episode": "luna-friends-ceiling",
+          "date": "2026-08-04T18:11:52.000Z",
+          "status": "published",
+          "url": "https://www.threads.com/@mirpottera/post/DboLbw6CEzd",
+          "url_kind": "original",
+          "summary": "О потолке в комнате Полумны. Там были нарисованы Гарри, Рон, Гермиона, Джинни и Невилл. Их изображения соединяла золотая цепочка из одного слова: \"Друзья\". Для остальных это могла ",
+          "metrics": {
+            "follows": 1,
+            "views": 1131,
+            "likes": 68
+          },
+          "metrics_at": "2026-12-03T17:48:34.773Z",
+          "views_observed_at": "2026-12-03T17:48:34.773Z",
+          "episode_review_status": "event_reviewed",
+          "wait_days": 60,
+          "age_days": 121,
+          "comparable_median": 4368,
+          "cohort_size": 15,
+          "follows": 1,
+          "review_required": true,
+          "reason": "Provisional thresholds; review engagement and follows before selecting."
+        },
+        {
+          "number": 154,
+          "hex": "RON-FRE | TXT — 00154",
+          "episode": "ron-toy-spider",
+          "date": "2026-08-11T07:59:59.000Z",
+          "status": "published",
+          "url": "https://www.threads.com/@mirpottera/post/Db5G-Q2itrM",
+          "url_kind": "original",
+          "summary": "Фред Уизли буквально подарил Рону арахнофобию. Рону было три года. Он случайно сломал игрушечную метлу Фреда. Фред в ответ превратил плюшевого медведя младшего брата в огромного па",
+          "metrics": {
+            "follows": 1,
+            "views": 2410,
+            "likes": 61
+          },
+          "metrics_at": "2026-12-03T17:48:36.321Z",
+          "views_observed_at": "2026-12-03T17:48:36.321Z",
+          "episode_review_status": "event_reviewed",
+          "wait_days": 90,
+          "age_days": 115,
+          "comparable_median": 4368,
+          "cohort_size": 15,
+          "follows": 1,
+          "review_required": true,
+          "reason": "Provisional thresholds; review engagement and follows before selecting."
+        },
+        {
+          "number": 195,
+          "hex": "HAR-DOB | SPL-ELF-LET | MIN | DEB | TXT — 00195",
+          "episode": "dobby-ministry-warning",
+          "date": "2026-08-22T02:56:54.000Z",
+          "status": "published",
+          "url": "https://www.threads.com/@mirpottera/post/DcU5CFBiLhp",
+          "url_kind": "original",
+          "summary": "Меня всегда смешило, насколько криво Министерство контролировало магию несовершеннолетних. Добби приходит к Гарри домой и использует заклинание. Колдует буквально домовой эльф. А п",
+          "metrics": {
+            "follows": 0,
+            "views": 1201,
+            "likes": 19
+          },
+          "metrics_at": "2026-12-03T17:48:39.357Z",
+          "views_observed_at": "2026-12-03T17:48:39.357Z",
+          "episode_review_status": "event_reviewed",
+          "wait_days": 60,
+          "age_days": 104,
+          "comparable_median": 4368,
+          "cohort_size": 15,
+          "follows": 0,
+          "review_required": true,
+          "reason": "Provisional thresholds; review engagement and follows before selecting."
+        },
+        {
+          "number": 204,
+          "hex": "SNP-SIR-REM-JAM | HOG | HUM | TXT — 00204",
+          "episode": "map-insults-snape",
+          "date": "2026-08-24T07:59:57.000Z",
+          "status": "published",
+          "url": "https://www.threads.com/@mirpottera/post/DcalTdlEaRI",
+          "url_kind": "original",
+          "summary": "Карта Мародёров умеет не только показывать всех людей в Хогвартсе. Она ещё и прекрасно понимает, когда перед ней Снейп. Когда он пытается заставить карту раскрыть секрет, вместо сх",
+          "metrics": {
+            "follows": 0,
+            "views": 271,
+            "likes": 11
+          },
+          "metrics_at": "2026-12-03T17:48:43.274Z",
+          "views_observed_at": "2026-12-03T17:48:43.274Z",
+          "episode_review_status": "event_reviewed",
+          "wait_days": 30,
+          "age_days": 102,
+          "comparable_median": 4368,
+          "cohort_size": 15,
+          "follows": 0,
+          "review_required": true,
+          "reason": "Provisional thresholds; review engagement and follows before selecting."
+        },
+        {
+          "number": 246,
+          "hex": "HAR-JAM-LIL-HAG | FAM-FRI | BOOK | TXT — 00246",
+          "episode": "hagrid-photo-album",
+          "date": "2026-09-03T01:59:57.000Z",
+          "status": "published",
+          "url": "https://www.threads.com/@mirpottera/post/DczsDigky8U",
+          "url_kind": "original",
+          "summary": "Хагрид сделал Гарри один из самых важных подарков во всей серии. В конце первого курса он собрал у старых школьных друзей Лили и Джеймса их фотографии и подарил Гарри целую книгу с",
+          "metrics": {
+            "follows": 1,
+            "views": 2620,
+            "likes": 227
+          },
+          "metrics_at": "2026-12-03T17:48:47.236Z",
+          "views_observed_at": "2026-12-03T17:48:47.236Z",
+          "episode_review_status": "event_reviewed",
+          "wait_days": 90,
+          "age_days": 92,
+          "comparable_median": 4368,
+          "cohort_size": 15,
+          "follows": 1,
+          "review_required": true,
+          "reason": "Provisional thresholds; review engagement and follows before selecting."
+        }
+      ]
+    },
+    {
+      "name": "post",
+      "url": "http://127.0.0.1:8765/posts/234",
+      "observed_at": "2026-12-04T11:39:36.801Z",
+      "response": {
+        "number": 234,
+        "hex": "BIN | HOG | DEA-WRK-EDU | HUM | TXT — 00234",
+        "episode": "binns-death-teaching",
+        "date": "2026-08-31T01:59:56.000Z",
+        "status": "published",
+        "url": "https://www.threads.com/@mirpottera/post/Dcr9qyKjMs9",
+        "url_kind": "original",
+        "summary": "Профессор Биннс однажды умер — и это почти никак не повлияло на его расписание. Он уснул у камина в учительской, умер во сне, а на следующее утро просто встал и пошёл вести урок, о",
+        "metrics": {
+          "follows": 15,
+          "profile_visits": 234,
+          "views": 12473,
+          "likes": 1200
+        },
+        "metrics_at": "2026-12-03T17:48:44.998Z",
+        "views_observed_at": "2026-12-03T17:48:44.998Z",
+        "episode_review_status": "event_reviewed",
+        "episode_review": {
+          "status": "event_reviewed",
+          "kind": "episode",
+          "label": "Биннс умер, но продолжил преподавать",
+          "fingerprint": "c0e8a17ac76e7f155b3f4e249beacdc2cc0439afb37eb004824c5c5d9e2d7de1",
+          "scope": "explicit event comparison for merged groups; conservative singleton boundary; no canon verification",
+          "resolution": null,
+          "reason": null
+        },
+        "insights_url": null,
+        "threads_shortcode": "Dcr9qyKjMs9",
+        "date_precision": "second",
+        "scheduled_ui": null,
+        "media_completeness": null,
+        "poll": null,
+        "poll_observed_at": null,
+        "live_context": null,
+        "thread_evidence": null,
+        "metric_observed_at": {
+          "follows": "2026-12-03T17:48:44.998Z",
+          "profile_visits": "2026-12-03T17:48:44.998Z",
+          "views": "2026-12-03T17:48:44.998Z",
+          "likes": "2026-12-03T16:34:29.879Z"
+        },
+        "repeat": {
+          "original": 234,
+          "attempt": 0,
+          "hex_r": "R0"
+        },
+        "text": "Профессор Биннс однажды умер — и это почти никак не повлияло на его расписание.\n\nОн уснул у камина в учительской, умер во сне, а на следующее утро просто встал и пошёл вести урок, оставив тело позади.\n\nС тех пор историю магии в Хогвартсе преподавал призрак.\n\nВот какого работника ищут работодатели 😅",
+        "media": [],
+        "threads_id": null,
+        "metrics_history": [
+          {
+            "number": 234,
+            "observed_at": "2026-12-03T16:34:29.879Z",
+            "payload": "{\"likes\": 1200}"
+          },
+          {
+            "number": 234,
+            "observed_at": "2026-12-03T17:48:44.998Z",
+            "payload": "{\"follows\": 15, \"profile_visits\": 234, \"views\": 12473}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "status",
+      "url": "http://127.0.0.1:8765/status",
+      "observed_at": "2026-12-04T11:39:43.568Z",
+      "response": {
+        "source_sha256": "699924f13f812b1229930aaa20315ee37b2ff894c876e70fd4837cfe26f6efbb",
+        "source_filename": "threads-mirpottera-2026-12-03-YqbH9ghR.zip",
+        "source_bytes": 609141286,
+        "posts": 598,
+        "replies": 1560,
+        "draft_records": 21,
+        "scheduled": 21,
+        "media": 1022,
+        "missing_media": [],
+        "db_posts_including_scheduled": 619,
+        "classified": 619,
+        "topics": 549,
+        "current_published": 602,
+        "current_scheduled": 17,
+        "recognized_episode_records": 114,
+        "empty_text_records": 7,
+        "format_only_records": 0,
+        "original_urls": 562,
+        "insights_urls": 314,
+        "known_views": 289,
+        "replies_with_recovered_urls": 388,
+        "history_complete": false,
+        "reply_parents_known": 0,
+        "unresolved_archived_records": 2,
+        "range_utc": [
+          "2026-06-28T05:53:46+00:00",
+          "2026-12-03T08:00:50+00:00"
+        ],
+        "limitations": [
+          "Full account coverage unproven; URLs, numeric post IDs and metrics missing in export",
+          "Reply-parent relationships unavailable; do not infer continuation from proximity"
+        ],
+        "episode_review": {
+          "reviewed_assignments": 619,
+          "status_counts": {
+            "event_reviewed": 136,
+            "boundary_reviewed": 430,
+            "visual_boundary_reviewed": 21,
+            "UNKNOWN": 12,
+            "media_reviewed": 7,
+            "media_boundary_reviewed": 13
+          },
+          "groups": 549,
+          "multi_record_groups": 55,
+          "different_event_controls": 38
+        },
+        "live_database": true,
+        "current_planned": 0,
+        "semantic_index": "current_index",
+        "index_build": {
+          "state": "idle"
+        },
+        "model_inference": "verified by /search semantic_status, not by index presence",
+        "metric_observations": 918,
+        "last_acquisition": "2026-12-04T11:34:20.307Z"
+      }
+    },
+    {
+      "name": "workflow",
+      "url": "http://127.0.0.1:8765/workflow?q=%D0%A4%D0%B0%D0%BD%D0%B0%D1%82%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B3%D0%B8%D0%BF%D0%BE%D1%82%D0%B5%D0%B7%D0%B0%3A%20%D1%88%D0%BA%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%20%D0%B0%D1%80%D1%85%D0%B8%D0%B2%20%D1%85%D1%80%D0%B0%D0%BD%D0%B8%D1%82%20%D1%81%D0%BF%D0%B8%D1%81%D0%BE%D0%BA%20%D1%81%D1%82%D1%80%D0%B0%D1%85%D0%BE%D0%B2%20%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%20%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D1%8F%20%D1%81%20%D0%B1%D0%BE%D0%B3%D0%B3%D0%B0%D1%80%D1%82%D0%BE%D0%BC.%20%D0%9A%D1%82%D0%BE%20%D0%B2%D0%BF%D1%80%D0%B0%D0%B2%D0%B5%20%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%20%D0%B5%D0%B3%D0%BE%20%D1%83%D0%B4%D0%B0%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F%3F",
+      "observed_at": "2026-12-04T11:39:49.776Z",
+      "response": {
+        "recent": {
+          "published": [
+            {
+              "number": 603,
+              "hex": "HAR-HER-RON | HUM-DEB-BTS | VID — 00603",
+              "episode": "topic-00603",
+              "date": "2026-12-04T08:00:10.000Z",
+              "status": "published",
+              "url": "https://www.threads.com/@mirpottera/post/DghOaRUj39W",
+              "url_kind": "original",
+              "summary": "Любопытно пересматривать старые интервью актёров «Гарри Поттера», записанные ещё до финала киносаги. Вот они обсуждают отношения Рона и Гермионы, а мы уже знаем, чем всё закончилос",
+              "metrics": {
+                "follows": 2,
+                "views": 3807
+              },
+              "metrics_at": "2026-12-04T11:32:47.609Z",
+              "views_observed_at": "2026-12-04T11:32:47.609Z",
+              "episode_review_status": "UNKNOWN"
+            },
+            {
+              "number": 602,
+              "hex": "HAR-MOL-ALB | FAM | DIF-NOS | BOOK | TXT — 00602",
+              "episode": "topic-00602",
+              "date": "2026-12-04T04:00:36.000Z",
+              "status": "published",
+              "url": "https://www.threads.com/@mirpottera/post/Dggy_pME8C8",
+              "url_kind": "original",
+              "summary": "Момент из «Кубка огня», который в детстве легко пропустить: когда Гарри выходит из лабиринта с телом Седрика, Дамблдор останавливает его, а потом Гарри уводят. В книге позже к нему",
+              "metrics": {
+                "follows": 2,
+                "views": 1413
+              },
+              "metrics_at": "2026-12-04T11:33:50.494Z",
+              "views_observed_at": "2026-12-04T11:33:50.494Z",
+              "episode_review_status": "boundary_reviewed"
+            },
+            {
+              "number": 601,
+              "hex": "FRE | CLK-HLL | HOG | FAM-DEA | HUM | TXT — 00601",
+              "episode": "percy-return-battle",
+              "date": "2026-12-03T20:00:09.000Z",
+              "status": "published",
+              "url": "https://www.threads.com/@mirpottera/post/Dgf8AsYgMKu",
+              "url_kind": "original",
+              "summary": "В «Дарах Смерти» Перси Уизли возвращается к семье прямо перед битвой за Хогвартс. Признаёт, что был неправ, и просит прощения. А потом Фред погибает рядом с ним. За несколько мгнов",
+              "metrics": {
+                "follows": 2,
+                "views": 1840
+              },
+              "metrics_at": "2026-12-04T11:34:20.307Z",
+              "views_observed_at": "2026-12-04T11:34:20.307Z",
+              "episode_review_status": "event_reviewed"
+            },
+            {
+              "number": 600,
+              "hex": "HAR-FRE-GEO | FRI | DIF-DEB-FCT | BOOK | TXT — 00600",
+              "episode": "twins-shop-prize",
+              "date": "2026-12-03T16:00:46.000Z",
+              "status": "published",
+              "url": "https://www.threads.com/@mirpottera/post/Dgfgnd3D7RG",
+              "url_kind": "original",
+              "summary": "В фильмах Фред и Джордж Уизли просто открывают магазин волшебных приколов. А в книгах есть очень важная деталь: Гарри отдал им тысячу галлеонов, выигранных на Турнире Трёх Волшебни",
+              "metrics": {
+                "likes": 54,
+                "views": 600,
+                "follows": 0
+              },
+              "metrics_at": "2026-12-03T16:34:29.879Z",
+              "views_observed_at": "2026-12-03T16:31:59.966Z",
+              "episode_review_status": "event_reviewed"
+            },
+            {
+              "number": 1,
+              "hex": "HAR-HER-WAT | HUM-BTS | VID — 00001",
+              "episode": "emma-mouths-lines",
+              "date": "2026-12-03T08:00:50.000Z",
+              "status": "published",
+              "url": "https://www.threads.com/@mirpottera/post/DgepsPcjkMe",
+              "url_kind": "original",
+              "summary": "На съёмках первого «Гарри Поттера» Эмма Уотсон настолько хорошо знала сценарий, что иногда беззвучно повторяла реплики других актёров. Присмотритесь к Гермионе в этих кадрах 😁 Роль",
+              "metrics": {
+                "likes": 9,
+                "views": 263,
+                "follows": 0
+              },
+              "metrics_at": "2026-12-03T16:34:29.879Z",
+              "views_observed_at": "2026-12-03T16:31:59.966Z",
+              "episode_review_status": "event_reviewed"
+            }
+          ],
+          "scheduled": [
+            {
+              "number": 604,
+              "hex": "FRE | TXT — 00604",
+              "episode": "topic-00604",
+              "date": "2026-12-04T16:00:24+00:00",
+              "status": "scheduled",
+              "url": null,
+              "url_kind": null,
+              "summary": "В «Графе Монте-Кристо» аббат Фариа годами рыл подземный ход, чтобы выбраться из тюрьмы. Ошибся в расчётах и оказался в камере Эдмона Дантеса. Вместо свободы обрёл ученика. Научил е",
+              "metrics": null,
+              "metrics_at": null,
+              "views_observed_at": null,
+              "episode_review_status": "boundary_reviewed"
+            },
+            {
+              "number": 605,
+              "hex": "MOL-FLE-BIL | FEA | DIF-DEB | BOOK | TXT — 00605",
+              "episode": "fleur-bill-scars",
+              "date": "2026-12-04T20:00:51+00:00",
+              "status": "scheduled",
+              "url": null,
+              "url_kind": null,
+              "summary": "После нападения Сивого Билл Уизли лежал в больничном крыле с изуродованным лицом. Молли боялась, что теперь свадьбы не будет. А Флёр возмутилась: разве она собиралась выйти замуж з",
+              "metrics": null,
+              "metrics_at": null,
+              "views_observed_at": null,
+              "episode_review_status": "event_reviewed"
+            },
+            {
+              "number": 606,
+              "hex": "HAR-MIN-UMR | HOG | CHO | THR | TXT — 00606",
+              "episode": "mcgonagall-auror",
+              "date": "2026-12-05T04:00:16+00:00",
+              "status": "scheduled",
+              "url": null,
+              "url_kind": null,
+              "summary": "На пятом курсе Гарри сказал Макгонагалл, что хочет стать мракоборцем. Амбридж, присутствовавшая на консультации, принялась объяснять, почему у него ничего не получится. В итоге Мак",
+              "metrics": null,
+              "metrics_at": null,
+              "views_observed_at": null,
+              "episode_review_status": "event_reviewed"
+            },
+            {
+              "number": 607,
+              "hex": "HAR-FEL | HOG | HUM-DEB-BTS | VID — 00607",
+              "episode": "topic-00607",
+              "date": "2026-12-05T08:00:51+00:00",
+              "status": "scheduled",
+              "url": null,
+              "url_kind": null,
+              "summary": "Люблю смотреть старые встречи актёров «Гарри Поттера» с поклонниками. Особенно Тома Фелтона: столько лет играл Малфоя, а за пределами Хогвартса вызывает совсем другие эмоции 😁 Инте",
+              "metrics": null,
+              "metrics_at": null,
+              "views_observed_at": null,
+              "episode_review_status": "UNKNOWN"
+            },
+            {
+              "number": 608,
+              "hex": "HAR-HER-RON-LUN-NEV-GIN | POR | HOG | FRI-DEA-LON | DIF-FCT | TXT — 00608",
+              "episode": "luna-friends-ceiling",
+              "date": "2026-12-05T16:00:15+00:00",
+              "status": "scheduled",
+              "url": null,
+              "url_kind": null,
+              "summary": "В доме Полумны Гарри увидел на потолке её комнаты пять портретов: свой, Рона, Гермионы, Джинни и Невилла. Их соединяли тонкие золотые цепочки. Приглядевшись, Гарри понял, что они с",
+              "metrics": null,
+              "metrics_at": null,
+              "views_observed_at": null,
+              "episode_review_status": "event_reviewed"
+            }
+          ]
+        },
+        "check": {
+          "coverage_known": false,
+          "searched": 619,
+          "searched_replies": 1560,
+          "matches": [
+            {
+              "number": 435,
+              "hex": "BOG | FEA | DEB | TXT — 00435",
+              "episode": "topic-00435",
+              "date": "2026-10-09T08:00:00.000Z",
+              "status": "published",
+              "url": "https://www.threads.com/@mirpottera/post/DeRB4DpClWI",
+              "url_kind": "original",
+              "summary": "Никто не знает, как на самом деле выглядит боггарт. Он принимает форму главного страха человека, который его видит. Но мне теперь интересно другое. Что будет, если его сфотографиро",
+              "metrics": {
+                "likes": 5,
+                "views": 593
+              },
+              "metrics_at": "2026-12-03T16:36:01.649Z",
+              "views_observed_at": "2026-12-03T16:31:59.966Z",
+              "episode_review_status": "boundary_reviewed",
+              "kind": "publication",
+              "score": 106.83,
+              "same_episode": false,
+              "exact": false,
+              "lexical_similarity": 0,
+              "semantic_similarity": 0.312
+            },
+            {
+              "number": 18,
+              "hex": "FEA | DEB | IMG — 00018",
+              "episode": "topic-00018",
+              "date": "2026-06-29T00:58:21.000Z",
+              "status": "published",
+              "url": "https://www.threads.com/@mirpottera/post/DaJoilfCJxr",
+              "url_kind": "original",
+              "summary": "Малфой не был великим злодеем. Он был испуганным подростком, который слишком поздно понял, во что ввязался. Согласны?",
+              "metrics": {
+                "likes": 88
+              },
+              "metrics_at": "2026-12-03T16:44:38.352Z",
+              "views_observed_at": null,
+              "episode_review_status": "boundary_reviewed",
+              "kind": "publication",
+              "score": 103.34,
+              "same_episode": false,
+              "exact": false,
+              "lexical_similarity": 0,
+              "semantic_similarity": 0.422
+            },
+            {
+              "number": 36,
+              "hex": "FEA-MOR | DEB | TXT — 00036",
+              "episode": "topic-00036",
+              "date": "2026-07-07T07:59:58.000Z",
+              "status": "published",
+              "url": "https://www.threads.com/@mirpottera/post/Dae_JkggOL5",
+              "url_kind": "original",
+              "summary": "Какую вещь в Поттериане вы принципиально не принимаете? Не \"не нравится\", а прям: нет, и точка. У меня — оправдание Дурслей. Как бы они ни боялись магии, держать ребёнка в чулане —",
+              "metrics": {
+                "likes": 704
+              },
+              "metrics_at": "2026-12-03T16:44:28.920Z",
+              "views_observed_at": null,
+              "episode_review_status": "boundary_reviewed",
+              "kind": "publication",
+              "score": 102.79,
+              "same_episode": false,
+              "exact": false,
+              "lexical_similarity": 0,
+              "semantic_similarity": 0.419
+            },
+            {
+              "number": 571,
+              "hex": "HAR-LIL | LET | HOG | FEA | DEB | TXT — 00571",
+              "episode": "harry-letter-address",
+              "date": "2026-11-16T20:00:00.000Z",
+              "status": "published",
+              "url": "https://www.threads.com/@mirpottera/post/Df0KeyWDYqw",
+              "url_kind": "original",
+              "summary": "Первое письмо Гарри из Хогвартса пришло с адресом, который меня до сих пор поражает. Не просто «Тисовая улица, дом 4». На конверте было написано: «Чулан под лестницей». Дурсли наст",
+              "metrics": {
+                "likes": 41,
+                "views": 3467,
+                "follows": 0
+              },
+              "metrics_at": "2026-12-03T16:34:29.879Z",
+              "views_observed_at": "2026-12-03T16:31:59.966Z",
+              "episode_review_status": "event_reviewed",
+              "kind": "publication",
+              "score": 100.03,
+              "same_episode": false,
+              "exact": false,
+              "lexical_similarity": 0.016,
+              "semantic_similarity": 0.389
+            },
+            {
+              "number": 292,
+              "hex": "HAR-SIR | HOG-MIN | FEA | DEB | TXT — 00292",
+              "episode": "topic-00292",
+              "date": "2026-09-11T07:59:57.000Z",
+              "status": "published",
+              "url": "https://www.threads.com/@mirpottera/post/DdI7nQAEvqm",
+              "url_kind": "original",
+              "summary": "Я не могу перестать смеяться с юридической стороны истории с Сириусом. Сириус Блэк : БЕГЛЫЙ УБИЙЦА ПО ВЕРСИИ МИНИСТЕРСТВА. Его ищут дементоры. Его ищет Министерство. Его боится пол",
+              "metrics": {
+                "likes": 182
+              },
+              "metrics_at": "2026-12-03T16:37:37.090Z",
+              "views_observed_at": null,
+              "episode_review_status": "boundary_reviewed",
+              "kind": "publication",
+              "score": 98.7,
+              "same_episode": false,
+              "exact": false,
+              "lexical_similarity": 0.016,
+              "semantic_similarity": 0.381
+            },
+            {
+              "number": 72,
+              "hex": "HAR-HER-RON | POT-WLF | SLY | WRK | HUM-DEB | TXT — 00072",
+              "episode": "topic-00072",
+              "date": "2026-07-22T16:10:42.000Z",
+              "status": "published",
+              "url": "https://www.threads.com/@mirpottera/post/DbGfO6BiL1n",
+              "url_kind": "original",
+              "summary": "Гермиона на втором курсе варила оборотное зелье в туалете. В туалете, блин. И все обычно вспоминают это как момент, где она супер умная. Ну да, умная. Только меня больше волнует др",
+              "metrics": {
+                "likes": 95
+              },
+              "metrics_at": "2026-12-03T16:43:59.064Z",
+              "views_observed_at": null,
+              "episode_review_status": "boundary_reviewed",
+              "kind": "publication",
+              "score": 95.69,
+              "same_episode": false,
+              "exact": false,
+              "lexical_similarity": 0,
+              "semantic_similarity": 0.505
+            },
+            {
+              "number": 82,
+              "hex": "HAR-HER-DRA-NEV-HAG-UMR | HOG-FOR | HUM-DEB | IMG — 00082",
+              "episode": "topic-00082",
+              "date": "2026-07-26T05:30:27.000Z",
+              "status": "published",
+              "url": "https://www.threads.com/@mirpottera/post/DbPpJIMiJM0",
+              "url_kind": "original",
+              "summary": "Чем дальше, тем страннее выглядит наказание в первом курсе. Гарри, Гермиона, Невилл и Драко нарушили правила. Окей. Ночью. Окей. И наказание какое? Отправить детей в Запретный лес.",
+              "metrics": {
+                "likes": 4
+              },
+              "metrics_at": "2026-12-03T16:43:48.722Z",
+              "views_observed_at": null,
+              "episode_review_status": "boundary_reviewed",
+              "kind": "publication",
+              "score": 94.19,
+              "same_episode": false,
+              "exact": false,
+              "lexical_similarity": 0.035,
+              "semantic_similarity": 0.471
+            },
+            {
+              "number": 270,
+              "hex": "HAG-VOL | WAN | HOG-CHM | DEA-WRK | DEB | TXT — 00270",
+              "episode": "topic-00270",
+              "date": "2026-09-08T07:59:57.000Z",
+              "status": "published",
+              "url": "https://www.threads.com/@mirpottera/post/DdBNOnJkeO9",
+              "url_kind": "original",
+              "summary": "Том Реддл открыл Тайную комнату, выпустил василиска, а потом сделал виноватым Хагрида. И самое дикое — схема сработала идеально. Хагрида исключили из Хогвартса, сломали его палочку",
+              "metrics": {
+                "likes": 156,
+                "views": 13327
+              },
+              "metrics_at": "2026-12-03T16:39:52.898Z",
+              "views_observed_at": "2026-12-03T16:31:59.966Z",
+              "episode_review_status": "boundary_reviewed",
+              "kind": "publication",
+              "score": 93.46,
+              "same_episode": false,
+              "exact": false,
+              "lexical_similarity": 0,
+              "semantic_similarity": 0.49
+            },
+            {
+              "number": 592,
+              "hex": "HER-RIT | ANI | MIN | FEA | DEB | TXT — 00592",
+              "episode": "rita-beetle-jar",
+              "date": "2026-11-22T04:00:04.000Z",
+              "status": "published",
+              "url": "https://www.threads.com/@mirpottera/post/DgB5ZLbjdUh",
+              "url_kind": "original",
+              "summary": "В «Кубке огня» Рита Скитер писала о разговорах, которых не могла слышать. Секрет оказался маленьким и жужжащим: журналистка была незарегистрированным анимагом. Она превращалась в ж",
+              "metrics": {
+                "likes": 126,
+                "views": 4615,
+                "follows": 4
+              },
+              "metrics_at": "2026-12-03T16:34:29.879Z",
+              "views_observed_at": "2026-12-03T16:31:59.966Z",
+              "episode_review_status": "event_reviewed",
+              "kind": "publication",
+              "score": 91.03,
+              "same_episode": false,
+              "exact": false,
+              "lexical_similarity": 0,
+              "semantic_similarity": 0.34
+            },
+            {
+              "number": 136,
+              "hex": "VOL-GIN | CHM | FEA | TXT — 00136",
+              "episode": "topic-00136",
+              "date": "2026-08-06T19:59:57.000Z",
+              "status": "published",
+              "url": "https://www.threads.com/@mirpottera/post/DbthZKhgSGD",
+              "url_kind": "original",
+              "summary": "В одиннадцать лет Джинни почти год была орудием Волан-де-Морта. Она доверилась дневнику, рассказывала ему о своих страхах, а Том Реддл медленно забирал у неё силы и контроль. Джинн",
+              "metrics": {
+                "likes": 43
+              },
+              "metrics_at": "2026-12-03T16:43:23.017Z",
+              "views_observed_at": null,
+              "episode_review_status": "boundary_reviewed",
+              "kind": "publication",
+              "score": 90.73,
+              "same_episode": false,
+              "exact": false,
+              "lexical_similarity": 0.017,
+              "semantic_similarity": 0.46
+            }
+          ],
+          "semantic_status": "ready",
+          "warning": "Candidate similarity is not proof of duplicate content; unknown coverage prevents a uniqueness guarantee.",
+          "result": "SIM",
+          "reasons": [],
+          "plot_repeat": false,
+          "cadence_only": false,
+          "explanation": "Check includes all available planned and published rows; missing coverage or semantic review prevents a uniqueness guarantee."
+        },
+        "next_step": "Read relevant /posts/N, distinguish plot_repeat from cadence_only, then prepare and check the final text. UNKNOWN is not a uniqueness guarantee."
+      }
+    }
+  ]
+}

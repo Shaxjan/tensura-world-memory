@@ -1,0 +1,58 @@
+{
+  "source": "threads_live",
+  "account": "mirpottera",
+  "acquired_at": "2026-12-03T18:20:38.467Z",
+  "records": [
+    {
+      "at": null,
+      "context_description": "Опрос «Что уютнее?»: Нора или Хогвартс.",
+      "metrics": {
+        "follows": 0,
+        "profile_visits": 0,
+        "views": 172
+      },
+      "metrics_at": "2026-12-03T18:19:29.393Z",
+      "poll": {
+        "options": [
+          "Нора",
+          "Хогвартс"
+        ],
+        "percentages": [
+          50,
+          50
+        ],
+        "question": "Что уютне ?",
+        "votes": 10
+      },
+      "source_key": "live:DbMsQbnDOVe",
+      "status": "published",
+      "text": null,
+      "url": "https://www.threads.com/@mirpottera/post/DbMsQbnDOVe"
+    },
+    {
+      "source_key": "live:DdOqmy0CA71",
+      "url": "https://www.threads.com/@mirpottera/post/DdOqmy0CA71",
+      "status": "published",
+      "text": null,
+      "at": null,
+      "metrics": {
+        "views": 739,
+        "profile_visits": 27,
+        "follows": 0,
+        "likes": 11
+      },
+      "metrics_at": "2026-12-03T18:20:10.905Z",
+      "context_description": "Короткая шутка о звонке в Хогвартс: «Ало Хогвартс? Да да магия!» Авторское продолжение шутит об уверенности без письма из школы и приглашает в викторину.",
+      "thread_evidence": {
+        "root_url": "https://www.threads.com/@mirpottera/post/DdOqmy0CA71",
+        "author_reply_url": "https://www.threads.com/@mirpottera/post/DeRtFltCCXT",
+        "display_labels": [
+          "1 / 2",
+          "2 / 2"
+        ],
+        "basis": "Own reply rendered under root in original-page thread"
+      }
+    }
+  ],
+  "acquisition_method": "Visible poll options and author continuation in original IAB thread"
+}

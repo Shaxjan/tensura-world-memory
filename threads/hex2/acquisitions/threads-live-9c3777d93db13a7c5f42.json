@@ -1,0 +1,1027 @@
+{
+  "source": "threads_live",
+  "account": "mirpottera",
+  "acquired_at": "2026-12-03T16:35:28.200Z",
+  "complete": false,
+  "limitations": [
+    "Profile feed includes continuations; unmatched records remain review candidates, never auto-created as roots"
+  ],
+  "records": [
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/De3p4HzCbtm",
+      "url": "https://www.threads.com/@mirpottera/post/De3p4HzCbtm",
+      "at": "2026-10-24T08:00:40.000Z",
+      "text": "Джордж Оруэлл - \"1984\"\nЛюдям объявили, что шоколадный паёк сокращают с 30 до 20 граммов. На следующий день те же 20 грам",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 1850
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/De3OanlEW0D",
+      "url": "https://www.threads.com/@mirpottera/post/De3OanlEW0D",
+      "at": "2026-10-24T04:00:43.000Z",
+      "text": "В первый день Амбридж на посту директора Фред и Джордж устроили в Хогвартсе фейерверк. Причём особенный: попробуешь заст",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 48
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/De2Xf_fAXgQ",
+      "url": "https://www.threads.com/@mirpottera/post/De2Xf_fAXgQ",
+      "at": "2026-10-23T20:00:51.000Z",
+      "text": "В Хогвартс приехал Виктор Крам. Знаменитый ловец, участник чемпионата мира, любимец тысяч болельщиков. Девушки ходили за",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 54
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/De1uOOfikHf",
+      "url": "https://www.threads.com/@mirpottera/post/De1uOOfikHf",
+      "at": "2026-10-23T14:00:10.000Z",
+      "text": "Гермиона придумала зачарованные галлеоны для Отряда Дамблдора не с нуля. Идею тайной связи она подсмотрела у Волан-де-Мо",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 50
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/De1FCoIAmMl",
+      "url": "https://www.threads.com/@mirpottera/post/De1FCoIAmMl",
+      "at": "2026-10-23T08:00:19.000Z",
+      "text": "В \"Собачьем сердце\" больше всего достаётся Шарикову. И заслуженно: человеком он оказался отвратительным. Но меня больше ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 11
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/De0pmjqjKiu",
+      "url": "https://www.threads.com/@mirpottera/post/De0pmjqjKiu",
+      "at": "2026-10-23T04:00:33.000Z",
+      "text": "Хочу поблагодарить компанию \"Ночной рыцарь\" за незабываемую поездку. Очень предусмотрительно установить в автобусе крова",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 7
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DezypopiPlO",
+      "url": "https://www.threads.com/@mirpottera/post/DezypopiPlO",
+      "at": "2026-10-22T20:00:23.000Z",
+      "text": "Когда Гарри пригласил Полумну на рождественскую вечеринку Слизнорта, он смущённо уточнил, что зовёт её просто как друга.",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 3407
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DezJgPcDUWn",
+      "url": "https://www.threads.com/@mirpottera/post/DezJgPcDUWn",
+      "at": "2026-10-22T14:00:50.000Z",
+      "text": "Олливандер бы заплакал, узнав, что творилось на съёмках.",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 23
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeyEy24DfT5",
+      "url": "https://www.threads.com/@mirpottera/post/DeyEy24DfT5",
+      "at": "2026-10-22T04:00:26.000Z",
+      "text": "В Британии волшебникам запретили летать на коврах. Почему? Потому что ковёр считается магловским предметом, а заколдовыв",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 431
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DexN3i9iPpQ",
+      "url": "https://www.threads.com/@mirpottera/post/DexN3i9iPpQ",
+      "at": "2026-10-21T20:00:29.000Z",
+      "text": "Когда Венди пропала, её мама оставляла окно открытым. Она верила, что дочь однажды вернётся. Прошли годы. Венди выросла,",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 27
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DewkrqeDTwF",
+      "url": "https://www.threads.com/@mirpottera/post/DewkrqeDTwF",
+      "at": "2026-10-21T14:00:36.000Z",
+      "text": "Драко Малфой доигрался. Причём не только в фильме.",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 16
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Dev7atwCayJ",
+      "url": "https://www.threads.com/@mirpottera/post/Dev7atwCayJ",
+      "at": "2026-10-21T08:00:01.000Z",
+      "text": "Джеймс, прости. Я обещал присмотреть за твоим сыном. А сегодня он сам бросился спасать меня.\nТы бы его видел. Пятнадцать",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 94
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DevgC08jXOF",
+      "url": "https://www.threads.com/@mirpottera/post/DevgC08jXOF",
+      "at": "2026-10-21T04:00:50.000Z",
+      "text": "Самое удивительное в летающем \"Форде\" Артура Уизли даже не то, что он умел летать.\nПосле аварии машина сбежала в Запретн",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 78
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeupBSFgnvU",
+      "url": "https://www.threads.com/@mirpottera/post/DeupBSFgnvU",
+      "at": "2026-10-20T20:00:01.000Z",
+      "text": "В пятой книге Ханна Аббот расплакалась на травологии: боялась провалить экзамены, называла себя глупой и хотела бросить ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 439
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Det_5m6ieca",
+      "url": "https://www.threads.com/@mirpottera/post/Det_5m6ieca",
+      "at": "2026-10-20T14:00:43.000Z",
+      "text": "Гермиона бы сняла эту сцену с первого дубля. А вот Эмма... 😂",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 16
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DetWrH1gQnB",
+      "url": "https://www.threads.com/@mirpottera/post/DetWrH1gQnB",
+      "at": "2026-10-20T08:00:28.000Z",
+      "text": "Представил письмо, которое Боромир так и не отправил Фарамиру.\n\n\"Фарамир, со мной идут эльф, гном, волшебник, следопыт и",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 36
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Des7NfTCjYk",
+      "url": "https://www.threads.com/@mirpottera/post/Des7NfTCjYk",
+      "at": "2026-10-20T04:00:30.000Z",
+      "text": "Хагрид зовёт мадам Максим ночью в лес. Говорит: \"Олимпия, хочу показать тебе кое-что особенное\".🤭\n\nПредставляю, как она",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 164
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DesESqLgTIA",
+      "url": "https://www.threads.com/@mirpottera/post/DesESqLgTIA",
+      "at": "2026-10-19T20:00:36.000Z",
+      "text": "Рон на Рождество получил бордовый свитер и сразу начал ворчать. Мама каждый год вяжет ему бордовый. Ну сколько можно? 😂",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 680
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DesET2FgcIS",
+      "url": "https://www.threads.com/@mirpottera/post/DesET2FgcIS",
+      "at": "2026-10-19T20:00:46.000Z",
+      "text": "Я, кстати, тоже не жду никаких подарков... Так что, Молли, если ты читаешь Threads, мне тоже зелёный. Размер обсудим в л",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 215
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DerbBhxj5ai",
+      "url": "https://www.threads.com/@mirpottera/post/DerbBhxj5ai",
+      "at": "2026-10-19T14:00:00.000Z",
+      "text": "Драко Малфой семь книг не мог нормально говорить о чувствах. Том Фелтон решил просто спеть.",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 21
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Deqx5a_iJ4O",
+      "url": "https://www.threads.com/@mirpottera/post/Deqx5a_iJ4O",
+      "at": "2026-10-19T08:00:38.000Z",
+      "text": "Чем больше читаю Конан Дойла, тем сильнее убеждаюсь: главным гением маркетинга в этих историях был Ватсон. 😂 Представьт",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 165
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Deqx7YCiLWW",
+      "url": "https://www.threads.com/@mirpottera/post/Deqx7YCiLWW",
+      "at": "2026-10-19T08:00:54.000Z",
+      "text": "И ведь Холмс ещё возмущался, что Ватсон добавляет в его расследования слишком много драмы. Брат, этот человек сделал из ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 38
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeqWcsEAAM4",
+      "url": "https://www.threads.com/@mirpottera/post/DeqWcsEAAM4",
+      "at": "2026-10-19T04:00:47.000Z",
+      "text": "Шестая книга. Драко готовит проникновение 🫦. Пожирателей смерти в Хогвартс. Всё серьёзно 😁, ставки огромные, Волан-де-",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 10
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DepfgPhEwqO",
+      "url": "https://www.threads.com/@mirpottera/post/DepfgPhEwqO",
+      "at": "2026-10-18T20:00:40.000Z",
+      "text": "Я узнавал учеников даже по тому, как они произносили заклинания. Гермиона выговаривала каждый слог. Рон торопился так, б",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 362
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Deo2SlMD9Sh",
+      "url": "https://www.threads.com/@mirpottera/post/Deo2SlMD9Sh",
+      "at": "2026-10-18T14:00:32.000Z",
+      "text": "Кажется, Снейп впервые захотел снять очки со Слизерина.",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 26
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeoNFEgAMBj",
+      "url": "https://www.threads.com/@mirpottera/post/DeoNFEgAMBj",
+      "at": "2026-10-18T08:00:26.000Z",
+      "text": "Джордж Оруэлл. \"1984\". Спойлер к финалу.\n\nВ мире \"1984\" Партии недостаточно просто заставить человека подчиняться. Предс",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 41
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeoNGOjgJpa",
+      "url": "https://www.threads.com/@mirpottera/post/DeoNGOjgJpa",
+      "at": "2026-10-18T08:00:35.000Z",
+      "text": "Пока Уинстон втайне ненавидит Большого Брата, в нём остаётся что-то неподконтрольное. Поэтому его ломают до тех пор, пок",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 30
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Denxn38geph",
+      "url": "https://www.threads.com/@mirpottera/post/Denxn38geph",
+      "at": "2026-10-18T04:00:31.000Z",
+      "text": "Фред и Джордж бросили Хогвартс, открыли магазин приколов и неожиданно стали поставщиками Министерства магии.\nОни придума",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 495
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DenxpGhgSw9",
+      "url": "https://www.threads.com/@mirpottera/post/DenxpGhgSw9",
+      "at": "2026-10-18T04:00:41.000Z",
+      "text": "И Министерство магии заказало сразу 500 таких шляп для своих сотрудников.\nПредставляю служебную записку:\n\"В связи с раст",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 354
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Dem6odjCjmX",
+      "url": "https://www.threads.com/@mirpottera/post/Dem6odjCjmX",
+      "at": "2026-10-17T20:00:00.000Z",
+      "text": "В детстве Гарри терпеть не мог оставаться у миссис Фигг.\n\nПока Дурсли развлекались с Дадли, он сидел в доме странной ста",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 438
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Dem6q_GCmJU",
+      "url": "https://www.threads.com/@mirpottera/post/Dem6q_GCmJU",
+      "at": "2026-10-17T20:00:20.000Z",
+      "text": "Представьте эту ситуацию.\nМальчик сидит у вас дома, скучает и мечтает поскорее уйти.\nА вы надеетесь только на одно: чтоб",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 212
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DemRhHEDdmE",
+      "url": "https://www.threads.com/@mirpottera/post/DemRhHEDdmE",
+      "at": "2026-10-17T14:00:44.000Z",
+      "text": "Он мог стать мальчиком, который выжил. Но стал мальчиком,которого шипперят с тем, кто выжил.",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 212
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeloVDDAuS1",
+      "url": "https://www.threads.com/@mirpottera/post/DeloVDDAuS1",
+      "at": "2026-10-17T08:00:49.000Z",
+      "text": "Люциус Малфой подбросил Джинни дневник Тома Реддла. А сорвать его план помог собственный домовик.\nДобби пытаясь уберечь ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 11
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeloXL-AoRO",
+      "url": "https://www.threads.com/@mirpottera/post/DeloXL-AoRO",
+      "at": "2026-10-17T08:01:07.000Z",
+      "text": "Он отобрал палочку Рона и произнёс \"Обливиэйт\".\nНо палочка была сломана.\nЗаклинание ударило в самого Локонса. Гарри сохр",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 4
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DelM3gtk0bm",
+      "url": "https://www.threads.com/@mirpottera/post/DelM3gtk0bm",
+      "at": "2026-10-17T04:00:51.000Z",
+      "text": "В одном издательстве открылся отдел проверки мужчин для романтического фэнтези.\n\n- Ваши достижения?\n- Захватил три корол",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 97
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DelM4sik4bk",
+      "url": "https://www.threads.com/@mirpottera/post/DelM4sik4bk",
+      "at": "2026-10-17T04:01:01.000Z",
+      "text": "- Подождите, я вообще-то пришёл за направлением к психотерапевту. Хочу разобраться с агрессией, извиниться перед принцес",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 21
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DekPD9-jQ8L",
+      "url": "https://www.threads.com/@mirpottera/post/DekPD9-jQ8L",
+      "at": "2026-10-16T19:00:47.000Z",
+      "text": "В фильме Грин-де-Вальд сам рассказывает Волан-де-Морту, где искать Бузинную палочку. В книге он лжёт, что никогда ею не ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 30
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DekPE0ljalh",
+      "url": "https://www.threads.com/@mirpottera/post/DekPE0ljalh",
+      "at": "2026-10-16T19:00:54.000Z",
+      "text": "Но зачем Грин-де-Вальд солгал Волан-де-Морту?\n\nДамблдор надеялся, что бывший друг раскаялся и попытался помешать новому ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 19
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DejswLIghXy",
+      "url": "https://www.threads.com/@mirpottera/post/DejswLIghXy",
+      "at": "2026-10-16T14:01:00.000Z",
+      "text": "Ромиона выиграла канон. Драмиона выиграла жизнь. 😂",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 168
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DejDcEZCHMs",
+      "url": "https://www.threads.com/@mirpottera/post/DejDcEZCHMs",
+      "at": "2026-10-16T07:59:59.000Z",
+      "text": "Еду в \"Ночном рыцаре\". Напротив сидит приличный с виду волшебник в дорогой мантии. И вдруг начинает рассказывать своему ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 3
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DejDdqxiLJd",
+      "url": "https://www.threads.com/@mirpottera/post/DejDdqxiLJd",
+      "at": "2026-10-16T08:00:12.000Z",
+      "text": "А волшебник продолжает: \"Вчера её муж сам меня помыл. Потом гладил минут двадцать и сказал, что я хороший мальчик\". Тут ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 4
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeioApwDw9R",
+      "url": "https://www.threads.com/@mirpottera/post/DeioApwDw9R",
+      "at": "2026-10-16T04:00:19.000Z",
+      "text": "Волан-де-Морт посвятил жизнь поискам бессмертия. Убивал людей, создавал крестражи, раскалывал собственную душу и в итоге",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 50
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DehxJFFAmzR",
+      "url": "https://www.threads.com/@mirpottera/post/DehxJFFAmzR",
+      "at": "2026-10-15T20:00:52.000Z",
+      "text": "Последним, кто рассмешил Фреда Уизли, был Перси.\nВо время битвы за Хогвартс Перси наконец вернулся к семье. А в разгар с",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 30
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Degeo-kkjeO",
+      "url": "https://www.threads.com/@mirpottera/post/Degeo-kkjeO",
+      "at": "2026-10-15T07:59:57.000Z",
+      "text": "Меня до сих пор мучает один вопрос. Зачем Квиррелл устроил целую шпионскую операцию ради трёхголовой собаки? 😂\n\nВы толь",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 8
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Degep8qkv5K",
+      "url": "https://www.threads.com/@mirpottera/post/Degep8qkv5K",
+      "at": "2026-10-15T08:00:05.000Z",
+      "text": "пальцев.И всё это ради того, чтобы узнать, что пёс засыпает под музыку.Квиррелл, дорогой, у тебя буквально Волан-де-Морт",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 5
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DegSwTmjQs_",
+      "url": "https://www.threads.com/@mirpottera/post/DegSwTmjQs_",
+      "at": "2026-10-15T06:16:06.000Z",
+      "text": "Какая бюджетная находка оказалась лучше люкса???? Я начну:",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 173
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DefFZVxAdXR",
+      "url": "https://www.threads.com/@mirpottera/post/DefFZVxAdXR",
+      "at": "2026-10-14T19:00:08.000Z",
+      "text": "Хвастливый, тщеславный и абсолютно уверенный, что его сын лучше Гарри Поттера.\nПри каждом удобном случае рассказывает о ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 40
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DefFaRNgTqH",
+      "url": "https://www.threads.com/@mirpottera/post/DefFaRNgTqH",
+      "at": "2026-10-14T19:00:15.000Z",
+      "text": "Особенно забавно знакомство Амоса с Гарри. Он при встрече напомнил, что Гарри продул Седрику в квиддиче.\nСам Седрик смут",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 26
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Ded52aHApiA",
+      "url": "https://www.threads.com/@mirpottera/post/Ded52aHApiA",
+      "at": "2026-10-14T08:00:00.000Z",
+      "text": "Волан-де-Морт годами искал способ победить смерть. А в итоге проиграл из-за одной палочки, которую Гарри Поттер отобрал ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 40
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Ded54pgAhKi",
+      "url": "https://www.threads.com/@mirpottera/post/Ded54pgAhKi",
+      "at": "2026-10-14T08:00:18.000Z",
+      "text": "За семь книг таких заклинаний было столько, что уже можно сбиться со счёта. Но палочка Дамблдора была особенной. И в ту ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 11
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DedeYWGjEx4",
+      "url": "https://www.threads.com/@mirpottera/post/DedeYWGjEx4",
+      "at": "2026-10-14T03:59:58.000Z",
+      "text": "Помните, как Златопуст Локонс решил устроить в Хогвартсе День святого Валентина? Нет? Так я вам напомню! 👇 Он украсил Б",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 102
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DedeZXQjLl7",
+      "url": "https://www.threads.com/@mirpottera/post/DedeZXQjLl7",
+      "at": "2026-10-14T04:00:06.000Z",
+      "text": "Начинается настоящая борьба, во время которой у Гарри рвётся сумка и все вещи вываливаются на пол. И тут, конечно же, по",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 51
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Decncp_jNmL",
+      "url": "https://www.threads.com/@mirpottera/post/Decncp_jNmL",
+      "at": "2026-10-13T19:59:57.000Z",
+      "text": "Довольно глубокая сцена в Поттериане для меня - это когда отец Полумны однажды попытался выдать Гарри Пожирателям смерти",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 68
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Decnds6jCyf",
+      "url": "https://www.threads.com/@mirpottera/post/Decnds6jCyf",
+      "at": "2026-10-13T20:00:06.000Z",
+      "text": "Но однажды Пожиратели смерти сняли Полумну с Хогвартс-экспресса, когда она возвращалась домой на рождественские каникулы",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 29
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Deb-VPkk1P-",
+      "url": "https://www.threads.com/@mirpottera/post/Deb-VPkk1P-",
+      "at": "2026-10-13T14:00:41.000Z",
+      "text": "Драко хотя бы по сценарию получил. 😂",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 71
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeduUspiH6j",
+      "url": "https://www.threads.com/@mirpottera/post/DeduUspiH6j",
+      "at": "2026-10-14T06:19:17.000Z",
+      "text": "Где-то Том Фелтон смотрит это интервью и впервые понимает: дело было не в сценарии. Это просто Эмма 😂\nПроверить себя по",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DebVDb6iNxM",
+      "url": "https://www.threads.com/@mirpottera/post/DebVDb6iNxM",
+      "at": "2026-10-13T07:59:59.000Z",
+      "text": "Когда делаете генеральную уборку, всегда дважды, а лучше трижды подумайте, прежде чем что-нибудь выбрасывать! Эх, а ведь",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 25
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DebVFYRCLEa",
+      "url": "https://www.threads.com/@mirpottera/post/DebVFYRCLEa",
+      "at": "2026-10-13T08:00:15.000Z",
+      "text": "Среди найденного хлама оказался тяжёлый медальон, который никто не мог открыть. Вещицу сочли бесполезной и отправили вме",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 14
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Dea5lfrDYma",
+      "url": "https://www.threads.com/@mirpottera/post/Dea5lfrDYma",
+      "at": "2026-10-13T03:59:58.000Z",
+      "text": "Люциус Малфой снарядил всю команду Слизерина новыми \"Нимбусами-2001\". Драко получил место ловца, а его команда получила ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 97
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Dea5mdljQdE",
+      "url": "https://www.threads.com/@mirpottera/post/Dea5mdljQdE",
+      "at": "2026-10-13T04:00:06.000Z",
+      "text": "Бладжер сломал Гарри правую руку, но тот всё равно поймал снитч \"одной левой\" и выиграл матч. Вот что значит сюжетная бр",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 34
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeaCp5jjsmc",
+      "url": "https://www.threads.com/@mirpottera/post/DeaCp5jjsmc",
+      "at": "2026-10-12T19:59:58.000Z",
+      "text": "Колин Криви впервые попал в Хогвартс в одиннадцать лет. Обычный мальчишка из семьи маглов, который ещё недавно даже не п",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 461
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeaCrW0DvZd",
+      "url": "https://www.threads.com/@mirpottera/post/DeaCrW0DvZd",
+      "at": "2026-10-12T20:00:10.000Z",
+      "text": "Волан-де-Морт вернулся, а маглорождённым запретили учиться в Хогвартсе. Мир, которым Колин так восхищался, теперь объяви",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 98
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeZZdZTD5wb",
+      "url": "https://www.threads.com/@mirpottera/post/DeZZdZTD5wb",
+      "at": "2026-10-12T14:00:00.000Z",
+      "text": "Я нашёл старое интервью юного Тома Фелтона. Кажется, это самое обаятельное видео, которое я переводил. ❤️",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 956
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeZlKP-CEjp",
+      "url": "https://www.threads.com/@mirpottera/post/DeZlKP-CEjp",
+      "at": "2026-10-12T15:42:15.000Z",
+      "text": "Малфой ещё даже не научился произносить \"Поттер\" с презрением, а фандом уже был обречён 😭\nЕсли после этого снова потяну",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 30
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeYwUjYiDw3",
+      "url": "https://www.threads.com/@mirpottera/post/DeYwUjYiDw3",
+      "at": "2026-10-12T08:00:32.000Z",
+      "text": "Золотая коллекция мемов по Поттериане. Выпуск №1. 😂\n\nСобрал классику, над которой мы ржали много лет назад. И, судя по ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 23
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeYwW97CI89",
+      "url": "https://www.threads.com/@mirpottera/post/DeYwW97CI89",
+      "at": "2026-10-12T08:00:51.000Z",
+      "text": "Посмотрим, кто сможет переплюнуть эту подборку. 😈",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 3
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeYUypOEwbE",
+      "url": "https://www.threads.com/@mirpottera/post/DeYUypOEwbE",
+      "at": "2026-10-12T03:59:58.000Z",
+      "text": "ДОББИ. РОЖДЁННЫЙ СВОБОДНЫМ\n\nА что, если бы Добби был одержим идеей освободить всех эльфов? Много веков назад волшебники ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 8
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeYUz9uk0rp",
+      "url": "https://www.threads.com/@mirpottera/post/DeYUz9uk0rp",
+      "at": "2026-10-12T04:00:09.000Z",
+      "text": "В годы господства тёмных магов участь эльфов стала ещё страшнее. Наказания ужесточились, самоувечевание стало обыденност",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 5
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeXd4tZgX1O",
+      "url": "https://www.threads.com/@mirpottera/post/DeXd4tZgX1O",
+      "at": "2026-10-11T20:00:12.000Z",
+      "text": "У Флёр Делакур одна из самых трогательных историй любви в Поттериане. ❤️\nПосле нападения Грейбека лицо Билла было страшн",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 370
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeXd5uggfrE",
+      "url": "https://www.threads.com/@mirpottera/post/DeXd5uggfrE",
+      "at": "2026-10-11T20:00:20.000Z",
+      "text": "Какая разница, как он теперь выглядит?Красоты, как она заявила, у неё хватит на двоих! А его шрамы лишь доказывают, како",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 206
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeW0wvOk9Dx",
+      "url": "https://www.threads.com/@mirpottera/post/DeW0wvOk9Dx",
+      "at": "2026-10-11T14:00:51.000Z",
+      "text": "Драко Малфой? Нет. Хуже. Том Фелтон с гитарой. 😏🎸",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 621
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeXQ4vQCB2U",
+      "url": "https://www.threads.com/@mirpottera/post/DeXQ4vQCB2U",
+      "at": "2026-10-11T18:06:36.000Z",
+      "text": "Белые волосы, гитара и песни про любовь. Том, у нас вообще-то аудитория и так держалась из последних сил 😌\nА память по ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 5
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeWLgtGj4uc",
+      "url": "https://www.threads.com/@mirpottera/post/DeWLgtGj4uc",
+      "at": "2026-10-11T08:00:24.000Z",
+      "text": "Артур Уизли выиграл в лотерею 700 галлеонов. И совершенно случайно запустил самый знаменитый побег в мире магии.\n\nНа выи",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 904
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeWLh7ZD3Ov",
+      "url": "https://www.threads.com/@mirpottera/post/DeWLh7ZD3Ov",
+      "at": "2026-10-11T08:00:34.000Z",
+      "text": "Сириус увидел фотографию и сразу узнал в Коросте Питера Петтигрю. Того самого человека, который предал Джеймса и Лили и ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 393
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeVwQGBiIIn",
+      "url": "https://www.threads.com/@mirpottera/post/DeVwQGBiIIn",
+      "at": "2026-10-11T04:02:12.000Z",
+      "text": "Есть одна сцена в \"Ордене Феникса\", после которой я обожаю Макгонагалл ещё больше.\nПосле ухода Фреда и Джорджа Пивз устр",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 769
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeVwQDdCOXo",
+      "url": "https://www.threads.com/@mirpottera/post/DeVwQDdCOXo",
+      "at": "2026-10-11T04:02:11.000Z",
+      "text": "Тихонько подсказала Пивзу, что люстра откручивается в другую сторону. 😂\nАмбридж довела Хогвартс до того, что Макгонагал",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 900
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeU5ITjDpgw",
+      "url": "https://www.threads.com/@mirpottera/post/DeU5ITjDpgw",
+      "at": "2026-10-10T20:00:32.000Z",
+      "text": "В Поттериане полно людей, которых стоит бояться из-за заклинаний.\nА Рите Скитер палочка и заклинания почти не нужны. Ей ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 2
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeU5JJrDsxZ",
+      "url": "https://www.threads.com/@mirpottera/post/DeU5JJrDsxZ",
+      "at": "2026-10-10T20:00:39.000Z",
+      "text": "Ведь людям куда интереснее читать про опасного полувеликана в Хогвартсе. Про девушку, которая вертит Мальчиком-который-в",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUP3qfjcph",
+      "url": "https://www.threads.com/@mirpottera/post/DeUP3qfjcph",
+      "at": "2026-10-10T14:00:00.000Z",
+      "text": "Рон Уизли наконец понял, зачем волшебникам метлы 😁",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 2143
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUWTR4iAIv",
+      "url": "https://www.threads.com/@mirpottera/post/DeUWTR4iAIv",
+      "at": "2026-10-10T14:56:12.000Z",
+      "text": "Рон просто нашёл магловский способ заправить Нимбус 😂\nПроверить свои знания Поттерианы можно здесь:\nt.me/mir_p…⁠�",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 7
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUP3hkjLZ2",
+      "url": "https://www.threads.com/@mirpottera/post/DeUP3hkjLZ2",
+      "at": "2026-10-10T13:59:59.000Z",
+      "text": "Представьте, что письмо всё-таки пришло.\nПросто лет на двадцать позже.",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 7
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeTLM6iE57C",
+      "url": "https://www.threads.com/@mirpottera/post/DeTLM6iE57C",
+      "at": "2026-10-10T03:59:58.000Z",
+      "text": "Забавно, что одни из самых страшных существ Хогвартса видят только те, кто уже пережил что-то действительно страшное.",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 29
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeTShnzCOB2",
+      "url": "https://www.threads.com/@mirpottera/post/DeTShnzCOB2",
+      "at": "2026-10-10T05:03:58.000Z",
+      "text": "Фестралы вообще один из самых мрачных и красивых образов Поттерианы.\nА проверить, какие ещё детали канона ты помнишь:\nt.",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 2
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeSNaISAvY7",
+      "url": "https://www.threads.com/@mirpottera/post/DeSNaISAvY7",
+      "at": "2026-10-09T19:00:01.000Z",
+      "text": "Есть одна вещь в Поттериане, которую Волан-де-Морт так и не научился понимать: что мать может сделать ради своего ребёнк",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 220
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeSNcbKgtYl",
+      "url": "https://www.threads.com/@mirpottera/post/DeSNcbKgtYl",
+      "at": "2026-10-09T19:00:20.000Z",
+      "text": "С помощью Оборотного зелья она осталась вместо него в Азкабане и умерла там, пока Барти выбрался на свободу. Только её с",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:35:28.200Z",
+      "metrics": {
+        "likes": 72
+      }
+    }
+  ]
+}

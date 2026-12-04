@@ -1,0 +1,477 @@
+{
+  "source": "threads_live",
+  "account": "mirpottera",
+  "acquired_at": "2026-12-03T16:34:29.879Z",
+  "complete": false,
+  "limitations": [
+    "Profile feed includes continuations; unmatched records remain review candidates, never auto-created as roots"
+  ],
+  "records": [
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Dcr9qyKjMs9",
+      "url": "https://www.threads.com/@mirpottera/post/Dcr9qyKjMs9",
+      "at": "2026-08-31T01:59:56.000Z",
+      "text": "Профессор Биннс однажды умер — и это почти никак не повлияло на его расписание.\n\nОн уснул у камина в учительской, умер в",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:34:29.879Z",
+      "metrics": {
+        "likes": 1200
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeMiXbYiIN3",
+      "url": "https://www.threads.com/@mirpottera/post/DeMiXbYiIN3",
+      "at": "2026-10-07T14:07:42.000Z",
+      "text": "Самое прекрасное, что Биннс далеко не единственный каноничный момент, который звучит как фанатская шутка 😁\nТакие детали",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:34:29.879Z",
+      "metrics": {
+        "likes": 12
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Dgfgnd3D7RG",
+      "url": "https://www.threads.com/@mirpottera/post/Dgfgnd3D7RG",
+      "at": "2026-12-03T16:00:46.000Z",
+      "text": "В фильмах Фред и Джордж Уизли просто открывают магазин волшебных приколов.\n\nА в книгах есть очень важная деталь: Гарри о",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:34:29.879Z",
+      "metrics": {
+        "likes": 54
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DgepsPcjkMe",
+      "url": "https://www.threads.com/@mirpottera/post/DgepsPcjkMe",
+      "at": "2026-12-03T08:00:50.000Z",
+      "text": "На съёмках первого «Гарри Поттера» Эмма Уотсон настолько хорошо знала сценарий, что иногда беззвучно повторяла реплики д",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:34:29.879Z",
+      "metrics": {
+        "likes": 9
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DgeOI_zDT4c",
+      "url": "https://www.threads.com/@mirpottera/post/DgeOI_zDT4c",
+      "at": "2026-12-03T04:00:05.000Z",
+      "text": "Когда Люпин ушёл с должности преподавателя, Гарри пытался убедить его остаться.\n\nА Люпин знал, что после раскрытия его т",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:34:29.879Z",
+      "metrics": {
+        "likes": 78
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DgdXRpLAfL-",
+      "url": "https://www.threads.com/@mirpottera/post/DgdXRpLAfL-",
+      "at": "2026-12-02T20:00:40.000Z",
+      "text": "В больнице Святого Мунго мама Невилла протянула ему обёртку от жвачки. Бабушка предложила выбросить её.\n\nНо Невилл незам",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:34:29.879Z",
+      "metrics": {
+        "likes": 482
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DgE1C3qCO3K",
+      "url": "https://www.threads.com/@mirpottera/post/DgE1C3qCO3K",
+      "at": "2026-11-23T07:19:47.000Z",
+      "text": "Перед тем как Дурсли навсегда уезжают с Тисовой улицы, Гарри ждёт от Дадли привычной грубости.\n\nНо Дадли вдруг спрашивае",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:34:29.879Z",
+      "metrics": {
+        "likes": 121
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DgDnTxPAh6e",
+      "url": "https://www.threads.com/@mirpottera/post/DgDnTxPAh6e",
+      "at": "2026-11-22T20:00:31.000Z",
+      "text": "В конце первого года в Хогвартсе Хагрид подарил Гарри альбом с фотографиями его родителей.\n\nОн написал друзьям Лили и Дж",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:34:29.879Z",
+      "metrics": {
+        "likes": 20
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DgC-HxiiJUr",
+      "url": "https://www.threads.com/@mirpottera/post/DgC-HxiiJUr",
+      "at": "2026-11-22T14:00:37.000Z",
+      "text": "В «1984» Уинстон снимает комнату над лавкой старьёвщика. Там нет видимого телеэкрана. Ему и Джулии наконец кажется, что ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:34:29.879Z",
+      "metrics": {
+        "likes": 8
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DgCU2Y6kQeN",
+      "url": "https://www.threads.com/@mirpottera/post/DgCU2Y6kQeN",
+      "at": "2026-11-22T07:59:59.000Z",
+      "text": "В «Дарах Смерти» Гермиона выпивает Оборотное зелье и отправляется в Гринготтс в облике Беллатрисы.\n\nПоэтому Хелене Бонэм",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:34:29.879Z",
+      "metrics": {
+        "likes": 3811
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DgB5ZLbjdUh",
+      "url": "https://www.threads.com/@mirpottera/post/DgB5ZLbjdUh",
+      "at": "2026-11-22T04:00:04.000Z",
+      "text": "В «Кубке огня» Рита Скитер писала о разговорах, которых не могла слышать.\n\nСекрет оказался маленьким и жужжащим: журнали",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:34:29.879Z",
+      "metrics": {
+        "likes": 126
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DgBCj0jDRYa",
+      "url": "https://www.threads.com/@mirpottera/post/DgBCj0jDRYa",
+      "at": "2026-11-21T20:00:55.000Z",
+      "text": "Во второй книге Добби пытался «спасти» Гарри от Хогвартса.\n\nДля этого он прятал письма друзей, закрыл проход на платформ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:34:29.879Z",
+      "metrics": {
+        "likes": 42
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DgAZRnvkdSX",
+      "url": "https://www.threads.com/@mirpottera/post/DgAZRnvkdSX",
+      "at": "2026-11-21T14:00:10.000Z",
+      "text": "В «Портрете Дориана Грея» юноша пожелал, чтобы старел портрет, а не он сам.\n\nЖелание сбылось. Но картина начала показыва",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:34:29.879Z",
+      "metrics": {
+        "likes": 1
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Df_wETeD3rr",
+      "url": "https://www.threads.com/@mirpottera/post/Df_wETeD3rr",
+      "at": "2026-11-21T08:00:05.000Z",
+      "text": "Дэниел Рэдклифф признавался, что старается не пересматривать фильмы о Гарри Поттере. А Том Фелтон говорит, что хотел бы ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:34:29.879Z",
+      "metrics": {
+        "likes": 39
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Df_UsXliRGV",
+      "url": "https://www.threads.com/@mirpottera/post/Df_UsXliRGV",
+      "at": "2026-11-21T04:00:53.000Z",
+      "text": "Петунья Дурсль ненавидела волшебство задолго до того, как Гарри оказался у неё дома.\n\nКогда Лили получила приглашение в ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:34:29.879Z",
+      "metrics": {
+        "likes": 45
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Df-dqgOD9wW",
+      "url": "https://www.threads.com/@mirpottera/post/Df-dqgOD9wW",
+      "at": "2026-11-20T20:00:02.000Z",
+      "text": "В первой книге Фред и Джордж заколдовали снежки, чтобы те преследовали профессора Квиррелла и отскакивали от его тюрбана",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:34:29.879Z",
+      "metrics": {
+        "likes": 22
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Df90gyojwqs",
+      "url": "https://www.threads.com/@mirpottera/post/Df90gyojwqs",
+      "at": "2026-11-20T14:00:27.000Z",
+      "text": "В «Цветах для Элджернона» Чарли ведёт дневник. Поначалу его записи полны ошибок: простые слова, сбивчивые фразы, мысли, ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:34:29.879Z",
+      "metrics": {
+        "likes": 128
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Df9LTjJERTl",
+      "url": "https://www.threads.com/@mirpottera/post/Df9LTjJERTl",
+      "at": "2026-11-20T08:00:22.000Z",
+      "text": "Алан Рикман и редкие кадры со съёмок «Гарри Поттера».\n\nВ фильмах Снегг почти всегда холоден и строг. Но стоит увидеть, ч",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:34:29.879Z",
+      "metrics": {
+        "likes": 263
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Df8vzOvjR-V",
+      "url": "https://www.threads.com/@mirpottera/post/Df8vzOvjR-V",
+      "at": "2026-11-20T04:00:02.000Z",
+      "text": "Боггарт Молли Уизли не превращался в паука, дементора или Волан-де-Морта.\n\nОн показывал тела её детей. Одного за другим.",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:34:29.879Z",
+      "metrics": {
+        "likes": 538
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Df749DdDEzA",
+      "url": "https://www.threads.com/@mirpottera/post/Df749DdDEzA",
+      "at": "2026-11-19T20:00:47.000Z",
+      "text": "Регулус Блэк вступил в Пожиратели смерти ещё подростком. А потом догадался, что Волан-де-Морт спрятал часть души в медал",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:34:29.879Z",
+      "metrics": {
+        "likes": 975
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Df7PtEpj9X0",
+      "url": "https://www.threads.com/@mirpottera/post/Df7PtEpj9X0",
+      "at": "2026-11-19T14:00:20.000Z",
+      "text": "В «Собачьем сердце» Шариков едва научился жить человеком, а уже получил документы и должность.\n\nОн стал заведующим подот",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:34:29.879Z",
+      "metrics": {
+        "likes": 4
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Df6mgU6AI6r",
+      "url": "https://www.threads.com/@mirpottera/post/Df6mgU6AI6r",
+      "at": "2026-11-19T08:00:20.000Z",
+      "text": "Эмма Уотсон вспоминает один из самых смешных случаев на съёмках «Гарри Поттера».\n\nВ этом рассказе прекрасно всё: и сама ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:34:29.879Z",
+      "metrics": {
+        "likes": 8
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Df6LBPRihbl",
+      "url": "https://www.threads.com/@mirpottera/post/Df6LBPRihbl",
+      "at": "2026-11-19T04:00:09.000Z",
+      "text": "На похоронах Арагога Слизнорт произнёс трогательную речь и выпил за умершего паука.\n\nНо была у него и очень практичная п",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:34:29.879Z",
+      "metrics": {
+        "likes": 72
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Df5UEJ6DEH4",
+      "url": "https://www.threads.com/@mirpottera/post/Df5UEJ6DEH4",
+      "at": "2026-11-18T19:59:57.000Z",
+      "text": "Волан-де-Морт забрал Бузинную палочку из могилы Дамблдора. Потом приказал убить Снегга, решив, что так станет её хозяино",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:34:29.879Z",
+      "metrics": {
+        "likes": 54
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Df4q9_dgsR4",
+      "url": "https://www.threads.com/@mirpottera/post/Df4q9_dgsR4",
+      "at": "2026-11-18T14:00:51.000Z",
+      "text": "В «451° по Фаренгейту» больше всего меня пугает не то, что пожарные сжигают книги.\n\nМилдред мечтает установить четвёртую",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:34:29.879Z",
+      "metrics": {
+        "likes": 10
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Df4Bwa8iPTv",
+      "url": "https://www.threads.com/@mirpottera/post/Df4Bwa8iPTv",
+      "at": "2026-11-18T08:00:44.000Z",
+      "text": "Каждый раз, когда вижу закулисье «Гарри Поттера», удивляюсь, как актёры умудрялись играть всерьёз.\n\nВокруг камеры, съёмо",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:34:29.879Z",
+      "metrics": {
+        "likes": 1960
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Df3mTG8jR0U",
+      "url": "https://www.threads.com/@mirpottera/post/Df3mTG8jR0U",
+      "at": "2026-11-18T04:00:48.000Z",
+      "text": "Сириус подарил Гарри зеркало, с помощью которого они могли разговаривать на расстоянии.\n\nГарри даже не распаковал подаро",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:34:29.879Z",
+      "metrics": {
+        "likes": 210
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Df2vU87DWAR",
+      "url": "https://www.threads.com/@mirpottera/post/Df2vU87DWAR",
+      "at": "2026-11-17T20:00:27.000Z",
+      "text": "Когда Гарри прятал учебник Принца-полукровки в Выручай-комнате, он придумал, как потом найти его среди тысяч вещей.\n\nПос",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:34:29.879Z",
+      "metrics": {
+        "likes": 35
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Df2GFjAAHhH",
+      "url": "https://www.threads.com/@mirpottera/post/Df2GFjAAHhH",
+      "at": "2026-11-17T14:00:05.000Z",
+      "text": "В «Хоббите» Бильбо мог убить Голлума. Он был невидим, Голлум стоял между ним и выходом из пещеры. Один удар мечом, и пут",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:34:29.879Z",
+      "metrics": {
+        "likes": 233
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Df1c-w9CQES",
+      "url": "https://www.threads.com/@mirpottera/post/Df1c-w9CQES",
+      "at": "2026-11-17T08:00:54.000Z",
+      "text": "В фильмах Хогвартс выглядит как место, где дети спасают мир через день. А за кадром это иногда самый обычный школьный кл",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:34:29.879Z",
+      "metrics": {
+        "likes": 10
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Df1BbcjkW5B",
+      "url": "https://www.threads.com/@mirpottera/post/Df1BbcjkW5B",
+      "at": "2026-11-17T04:00:09.000Z",
+      "text": "В конце первого года Гриффиндор выиграл Кубок благодаря десяти очкам Невилла.\n\nНевилл пытался не выпустить ночью Гарри, ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:34:29.879Z",
+      "metrics": {
+        "likes": 77
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Df0KeyWDYqw",
+      "url": "https://www.threads.com/@mirpottera/post/Df0KeyWDYqw",
+      "at": "2026-11-16T20:00:00.000Z",
+      "text": "Первое письмо Гарри из Хогвартса пришло с адресом, который меня до сих пор поражает.\n\nНе просто «Тисовая улица, дом 4». ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:34:29.879Z",
+      "metrics": {
+        "likes": 41
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DfscJ5TEms2",
+      "url": "https://www.threads.com/@mirpottera/post/DfscJ5TEms2",
+      "at": "2026-11-13T20:00:31.000Z",
+      "text": "Помните, как в детстве обычный красивый камушек, найденный на улице, мог казаться настоящим сокровищем? А теперь у нас е",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:34:29.879Z",
+      "metrics": {
+        "likes": 7
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Dfry5LSgaWd",
+      "url": "https://www.threads.com/@mirpottera/post/Dfry5LSgaWd",
+      "at": "2026-11-13T13:59:58.000Z",
+      "text": "Иногда достаточно услышать первые секунды музыки из любимого фильма, чтобы мысленно вернуться на много лет назад. Даже е",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:34:29.879Z",
+      "metrics": {
+        "likes": 2
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DfrJvaADXwP",
+      "url": "https://www.threads.com/@mirpottera/post/DfrJvaADXwP",
+      "at": "2026-11-13T08:00:22.000Z",
+      "text": "Странное чувство, когда твоя любимая книга вдруг становится популярной и все начинают обсуждать персонажей, которых ты л",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:34:29.879Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DfquOhzCc0Y",
+      "url": "https://www.threads.com/@mirpottera/post/DfquOhzCc0Y",
+      "at": "2026-11-13T03:59:57.000Z",
+      "text": "В пятницу утром у меня всегда грандиозные планы на выходные. К вечеру пятницы остаётся только один: лежать.",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:34:29.879Z",
+      "metrics": {
+        "likes": 4
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Dfpwhs7kvUW",
+      "url": "https://www.threads.com/@mirpottera/post/Dfpwhs7kvUW",
+      "at": "2026-11-12T19:00:48.000Z",
+      "text": "Иногда хочется просто выйти ночью погулять. Без цели, без разговоров. В наушниках любимая музыка, а вокруг почти пустой ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:34:29.879Z",
+      "metrics": {
+        "likes": 5
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Dfok9F0glBp",
+      "url": "https://www.threads.com/@mirpottera/post/Dfok9F0glBp",
+      "at": "2026-11-12T08:00:27.000Z",
+      "text": "Дал другу почитать любимую книгу. Теперь жду, когда он дочитает, словно от его мнения зависит наша дружба.",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:34:29.879Z",
+      "metrics": {
+        "likes": 3
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DfoJhRnkg3Q",
+      "url": "https://www.threads.com/@mirpottera/post/DfoJhRnkg3Q",
+      "at": "2026-11-12T04:00:43.000Z",
+      "text": "Если бы у моего отца была волшебная палочка, он бы всё равно звал меня из другой комнаты, чтобы я нашёл пульт.",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:34:29.879Z",
+      "metrics": {
+        "likes": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,713 @@
+{
+  "meta:post:1783176292": {
+    "description": "Изображение сравнивает каст фильмов и сериала: Хагрид, Дамблдор, Макгонагалл, Снегг. Это содержание пользовательского изображения, не проверенный факт о кастинге.",
+    "basis": "All attached images inspected in a contact sheet from the new official ZIP",
+    "confidence": "high for visible objects; character identification may be uncertain"
+  },
+  "meta:post:1785141373": {
+    "description": "Коллажи Гермионы со змеями и драконами. Фанатские иллюстрации; не каноническая сцена.",
+    "basis": "All attached images inspected in a contact sheet from the new official ZIP",
+    "confidence": "high for visible objects; character identification may be uncertain"
+  },
+  "meta:post:1787660056": {
+    "description": "Кот в образах самурая, императора, пирата, мафиози, короля, волшебника, киберпанка, космонавта и ледяного монарха. Последний кадр — фотография кота.",
+    "basis": "All attached images inspected in a contact sheet from the new official ZIP",
+    "confidence": "high for visible objects; character identification may be uncertain"
+  },
+  "meta:post:1787812149": {
+    "description": "Юмористические иллюстрации: Добби перехватывает письма и противостоит почтовым совам.",
+    "basis": "All attached images inspected in a contact sheet from the new official ZIP",
+    "confidence": "high for visible objects; character identification may be uncertain"
+  },
+  "meta:post:1789562803": {
+    "description": "Два рисунка: тёмноволосые волшебники с палочками противостоят друг другу в мраморном зале. Идентичность персонажей и каноническая сцена не подтверждены.",
+    "basis": "All attached images inspected from new official ZIP; exact duplicate assets reused by SHA-256",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified"
+  },
+  "meta:post:1790640390": {
+    "description": "Мультяшный Хагрид вручает именинный торт персонажу из Смешариков. Кроссовер, не каноническая сцена Поттерианы.",
+    "basis": "All attached images inspected in a contact sheet from the new official ZIP",
+    "confidence": "high for visible objects; character identification may be uncertain"
+  },
+  "meta:post:1791384028": {
+    "description": "Немая романтическая серия у высокого окна: девушка с книгой подходит к светловолосому юноше, они смотрят друг на друга и стоят вместе. Имена не подписаны, не считать канонической сценой.",
+    "basis": "All attached images inspected from new official ZIP; exact duplicate assets reused by SHA-256",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified"
+  },
+  "meta:post:1782627113": {
+    "description": "Вопрос аудитории о любимой сцене и воспоминаниях о Поттериане. Изображение — чёрно-белый GIF с киноперсонажем.",
+    "basis": "New export text and attached-image contact sheets; videos inspected at 2 seconds only",
+    "confidence": "high for visible objects; uncertain identities and video scope explicitly marked"
+  },
+  "meta:post:1787709597": {
+    "description": "Юмористическое сравнение Толстой Дамы на портрете с домофоном: охранница может уйти из картины.",
+    "basis": "New export text and attached-image contact sheets; videos inspected at 2 seconds only",
+    "confidence": "high for visible objects; uncertain identities and video scope explicitly marked"
+  },
+  "meta:post:1788843565": {
+    "description": "Мемы с котами: мама и бабушка, работа и личная жизнь, экономия и доставка еды, ночной голод и зарплата.",
+    "basis": "New export text and attached-image contact sheets; videos inspected at 2 seconds only",
+    "confidence": "high for visible objects; uncertain identities and video scope explicitly marked"
+  },
+  "meta:post:1788851645": {
+    "description": "Мемы с сидящим котом: мама просит сесть нормально; нетерпеливое ожидание.",
+    "basis": "New export text and attached-image contact sheets; videos inspected at 2 seconds only",
+    "confidence": "high for visible objects; uncertain identities and video scope explicitly marked"
+  },
+  "meta:post:1788927912": {
+    "description": "Коты и игра слов «Трикотаж»: три кота как товар, состав 100% коттон, вязание и клубок.",
+    "basis": "New export text and attached-image contact sheets; videos inspected at 2 seconds only",
+    "confidence": "high for visible objects; uncertain identities and video scope explicitly marked"
+  },
+  "meta:post:1789005597": {
+    "description": "Юмор о неполученном письме в Хогвартс в одиннадцать лет.",
+    "basis": "New export text and attached-image contact sheets; videos inspected at 2 seconds only",
+    "confidence": "high for visible objects; uncertain identities and video scope explicitly marked"
+  },
+  "meta:post:1789112783": {
+    "description": "Фанатские иллюстрации: тёмноволосая пара в мантиях и на свадьбе; точная идентификация не подтверждена.",
+    "basis": "New export text and attached-image contact sheets; videos inspected at 2 seconds only",
+    "confidence": "high for visible objects; uncertain identities and video scope explicitly marked"
+  },
+  "meta:post:1789291954": {
+    "description": "Юмористические вымышленные профили Tinder: Драко, Полумна, Гарри, Сириус, Люпин, Грюм, Квиррелл, Седрик, Беллатриса, Хагрид, Макгонагалл, Рон и Гермиона. Не канонические анкеты.",
+    "basis": "New export text and attached-image contact sheets; videos inspected at 2 seconds only",
+    "confidence": "high for visible objects; uncertain identities and video scope explicitly marked"
+  },
+  "meta:post:1789488440": {
+    "description": "Фанатские портреты Гермионы и фотографии Эммы Уотсон, в том числе с книгой и котом.",
+    "basis": "New export text and attached-image contact sheets; videos inspected at 2 seconds only",
+    "confidence": "high for visible objects; uncertain identities and video scope explicitly marked"
+  },
+  "meta:post:1789653600": {
+    "description": "Наблюдение об отношениях: партнёрша специально хвалит нелюбимого персонажа. Юмор о фандомных предпочтениях.",
+    "basis": "New export text and attached-image contact sheets; videos inspected at 2 seconds only",
+    "confidence": "high for visible objects; uncertain identities and video scope explicitly marked"
+  },
+  "meta:post:1789988550": {
+    "description": "Две фанатские иллюстрации: пара и признание «терпеть не могу / ненавижу / люблю», встреча под балконом. Два изображения также входят в №353.",
+    "basis": "All attached images inspected from new official ZIP; exact duplicate assets reused by SHA-256",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified"
+  },
+  "meta:post:1790432166": {
+    "description": "Кроссовер: Том из «Тома и Джерри» в роли Драко и кошка в волшебном платье; отдельный кадр морского пейзажа.",
+    "basis": "New export text and attached-image contact sheets; videos inspected at 2 seconds only",
+    "confidence": "high for visible objects; uncertain identities and video scope explicitly marked"
+  },
+  "meta:post:1790567542": {
+    "description": "Кроссовер Смешариков и Поттерианы: романтическая пара, предложение, свадьба, совместное созерцание звёзд. Фанатская иллюстрация.",
+    "basis": "New export text and attached-image contact sheets; videos inspected at 2 seconds only",
+    "confidence": "high for visible objects; uncertain identities and video scope explicitly marked"
+  },
+  "meta:post:1790654398": {
+    "description": "Кроссовер «Кунг-фу Панды» и Поттерианы: Тай Лунг в Азкабане, По в роли волшебника, Шифу у котла, другие персонажи в Хогвартсе.",
+    "basis": "New export text and attached-image contact sheets; videos inspected at 2 seconds only",
+    "confidence": "high for visible objects; uncertain identities and video scope explicitly marked"
+  },
+  "meta:post:1791431999": {
+    "description": "Мем: дементор над спящим человеком как образ будильника.",
+    "basis": "New export text and attached-image contact sheets; videos inspected at 2 seconds only",
+    "confidence": "high for visible objects; uncertain identities and video scope explicitly marked"
+  },
+  "meta:post:1791835233": {
+    "description": "Монтаж последствий войны: близнецы и сцены у тела Фреда; Седрик в лабиринте, его гибель и горе Гарри и Амоса. Контраст ответственности детей и взрослых. Два видео и иллюстрация.",
+    "basis": "Four sampled frames per clip (not full audiovisual review)",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified",
+    "video_samples": [
+      {
+        "number": 451,
+        "media_index": 1,
+        "sha256": "3936d39d8765618f5e32b866a521acfba253b4e9a104badd1ceb67cf7770f2bb",
+        "duration": 36.62,
+        "video_stream": true,
+        "sampled_seconds": [
+          3.66,
+          10.99,
+          21.97,
+          31.13
+        ]
+      },
+      {
+        "number": 451,
+        "media_index": 2,
+        "sha256": "b1a8062827378070c02ede6bad2fabad784a61ac2589152a15a75ac0f5ce03e3",
+        "duration": 59.91,
+        "video_stream": true,
+        "sampled_seconds": [
+          5.99,
+          17.97,
+          35.95,
+          50.92
+        ]
+      }
+    ]
+  },
+  "meta:post:1792072798": {
+    "description": "Закулисная демонстрация реквизита вязания и реакция собеседника с подписью «Том». Не канонический эпизод вязания, а техника съёмки и реакция.",
+    "basis": "Four sampled frames per clip (not full audiovisual review)",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified",
+    "video_samples": [
+      {
+        "number": 463,
+        "media_index": 0,
+        "sha256": "b8c3daf12b0b70d46164353f6764b2c3973f8dc7be4951f55c3a3f6df854e777",
+        "duration": 9.66,
+        "video_stream": true,
+        "sampled_seconds": [
+          0.97,
+          2.9,
+          5.8,
+          8.21
+        ]
+      }
+    ]
+  },
+  "meta:post:1792245644": {
+    "description": "Монтаж интервью и проб на роль: чтение книг, вопрос о любимой сцене, титр «ему подходит Драко Малфой». Рассказ о подборе роли, не сюжет о Невилле как Избранном.",
+    "basis": "Four sampled frames per clip (not full audiovisual review)",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified",
+    "video_samples": [
+      {
+        "number": 471,
+        "media_index": 0,
+        "sha256": "b83d76b49b88d5523f190caf0b28b134486adbd77fa88684512a86773efdbdf1",
+        "duration": 60.02,
+        "video_stream": true,
+        "sampled_seconds": [
+          6.0,
+          18.01,
+          36.01,
+          51.02
+        ]
+      }
+    ]
+  },
+  "meta:post:1793023198": {
+    "description": "Книжная деталь: чемпионат мира по квиддичу 1877 года и потерянные воспоминания о матчах. Содержание авторского поста, не независимая проверка канона.",
+    "basis": "New export text and attached-image contact sheets; videos inspected at 2 seconds only",
+    "confidence": "high for visible objects; uncertain identities and video scope explicitly marked"
+  },
+  "meta:post:1794542397": {
+    "description": "Мем с лежащим котом: большие планы на выходные сменяются желанием отдыхать.",
+    "basis": "New export text and attached-image contact sheets; videos inspected at 2 seconds only",
+    "confidence": "high for visible objects; uncertain identities and video scope explicitly marked"
+  },
+  "meta:post:1784080798": {
+    "description": "Коллажи пар портретов с подписями 2001 и 2026: сравнение внешности через годы. Подписи годов и личности не проверялись независимо.",
+    "basis": "All attached images inspected from new official ZIP; exact duplicate assets reused by SHA-256",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified"
+  },
+  "meta:post:1784090106": {
+    "description": "Скриншоты обсуждения англоязычного фандома: критика Роулинг, обвинения в трансфобии, спор о чтении и отказе от книг Поттера. Это содержание скриншотов, не оценка участников.",
+    "basis": "All attached images inspected from new official ZIP; exact duplicate assets reused by SHA-256",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified"
+  },
+  "meta:post:1784170798": {
+    "description": "Мем против стереотипов факультетов: не все гриффиндорцы храбрые, слизеринцы злые, когтевранцы мудрые, пуффендуйцы слабые. Примеры через персонажей.",
+    "basis": "All attached images inspected from new official ZIP; exact duplicate assets reused by SHA-256",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified"
+  },
+  "meta:post:1785081058": {
+    "description": "Плакат о мелочах волшебного мира: письмо, карта Мародёров, коридоры, перо, учебники, котёл, платформа, маховик, шоколадная лягушка и ива. Ностальгия по деталям быта.",
+    "basis": "All attached images inspected from new official ZIP; exact duplicate assets reused by SHA-256",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified"
+  },
+  "meta:post:1785210276": {
+    "description": "Два портрета Локонса из фильма, преподавателя второго курса: у арки и в светлом камзоле. Никакой отдельный канонический поступок не изображён.",
+    "basis": "All attached images inspected from new official ZIP; exact duplicate assets reused by SHA-256",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified"
+  },
+  "meta:post:1785210361": {
+    "description": "Те же два изображения Локонса, что в №92: совпадают оба SHA-256.",
+    "basis": "All attached images inspected from new official ZIP; exact duplicate assets reused by SHA-256",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified"
+  },
+  "meta:post:1785210383": {
+    "description": "Те же два изображения Локонса, что в №92: совпадают оба SHA-256.",
+    "basis": "All attached images inspected from new official ZIP; exact duplicate assets reused by SHA-256",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified"
+  },
+  "meta:post:1787577047": {
+    "description": "Один котёнок в разных мирах и ролях: Хогвартс, ресепшен, трактир, магическая библиотека, мафиози, поезд, космос, лавка зелий и детектив. В конце фотография кота.",
+    "basis": "All attached images inspected from new official ZIP; exact duplicate assets reused by SHA-256",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified"
+  },
+  "meta:post:1788956999": {
+    "description": "Комикс о реакции Драмионщиц: Драко грубит Гермионе, а читательница фанфика воспринимает это как любовь. Фанатская пародия, не каноническая романтика.",
+    "basis": "All attached images inspected from new official ZIP; exact duplicate assets reused by SHA-256",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified"
+  },
+  "meta:post:1789195811": {
+    "description": "Пародийный плакат: Волан-де-Морт колдует с кошачьими ушками, сердечками и надписью «Няяяя». Не каноническое заклинание.",
+    "basis": "All attached images inspected from new official ZIP; exact duplicate assets reused by SHA-256",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified"
+  },
+  "meta:post:1789390798": {
+    "description": "Игра выбора автобуса с компанией Поттерианы: А — тихие и умные; Б — хаос и приколы; В — злодеи и опасная компания. Три иллюстрации.",
+    "basis": "All attached images inspected from new official ZIP; exact duplicate assets reused by SHA-256",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified"
+  },
+  "meta:post:1789390809": {
+    "description": "Вторая версия той же игры выбора компании автобуса А/Б/В. Новые иллюстрации; спокойная, хаотичная и тёмная компании, Драко может быть в двух автобусах.",
+    "basis": "All attached images inspected from new official ZIP; exact duplicate assets reused by SHA-256",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified"
+  },
+  "meta:post:1789453583": {
+    "description": "12 фанатских обоев с Драко: чёрно-белые портреты, тёмные мантии, надписи Malfoy/Draco, балкон Хогвартса, лук и лес. Коллекция, не единый канонический эпизод.",
+    "basis": "All attached images inspected from new official ZIP; exact duplicate assets reused by SHA-256",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified"
+  },
+  "meta:post:1789453617": {
+    "description": "Тот же набор 12 обоев с Драко, что в №315; порядок изображений изменён. Совпадает множество SHA-256, а не только подпись.",
+    "basis": "All attached images inspected from new official ZIP; exact duplicate assets reused by SHA-256",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified"
+  },
+  "meta:post:1789527408": {
+    "description": "Кадры и цитата Снегга: Гарри использует против него его же заклинания; раскрытие личности Принца-полукровки. Фильм, противостояние после побега Снегга.",
+    "basis": "All attached images inspected from new official ZIP; exact duplicate assets reused by SHA-256",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified"
+  },
+  "meta:post:1789725939": {
+    "description": "Два скана страницы «Кубка огня»: в поезде Гарри отдаёт выигрыш Фреду и Джорджу на магазин, просит купить Рону мантии. Прямое уточнение эпизода №333/600.",
+    "basis": "All attached images inspected from new official ZIP; exact duplicate assets reused by SHA-256",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified"
+  },
+  "meta:post:1789988927": {
+    "description": "Коллекция Драмионы: поцелуи, объятия у горящего замка, мужчина несёт женщину, встреча у воды, свадьба с рыцарем, коллажи и цитаты о любви. Не канон; 2 изображения повторены из №352.",
+    "basis": "All attached images inspected from new official ZIP; exact duplicate assets reused by SHA-256",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified"
+  },
+  "meta:post:1790085597": {
+    "description": "Пародийная иллюстрация: Олливандер вручает розовую палочку Амбридж у лавки; двусмысленная шутка о выборе палочки. Не каноническая сцена.",
+    "basis": "All attached images inspected from new official ZIP; exact duplicate assets reused by SHA-256",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified"
+  },
+  "meta:post:1790567520": {
+    "description": "Кроссовер Смешариков и Поттерианы: персонажи в образах Гарри, Малфоя, Снегга, Хагрида, Макгонагалл, Беллатрисы и Дамблдора. Галерея образов, не канон.",
+    "basis": "All attached images inspected from new official ZIP; exact duplicate assets reused by SHA-256",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified"
+  },
+  "meta:post:1790841599": {
+    "description": "Фанатский комикс Смешарики/Драмиона: книга «Как быть честным с собой» запирает Гермиону и Драко в комнате, пока они не признают чувства. Гарри в конце забирает книгу. Не канон.",
+    "basis": "All attached images inspected from new official ZIP; exact duplicate assets reused by SHA-256",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified"
+  },
+  "meta:post:1791619199": {
+    "description": "Игра «последняя цифра лайка»: десять карточек 0–9 с романтическими фанартами и цитатами персонажей. Не канонические пары и не предсказание.",
+    "basis": "All attached images inspected from new official ZIP; exact duplicate assets reused by SHA-256",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified"
+  },
+  "meta:post:1791792028": {
+    "description": "20 классических мемов: Дамблдор раздаёт баллы Гриффиндору; поезд домой и ещё шесть курсов; авaда и поправки Гермионы; невкусные яды Снегга; Орден маршрутки; Фадж отрицает возвращение; распределение в училище; работа трио; ссора Рона и Гермионы; Локонс спас бы Гарри; Добби ломает руку; нежелание Слизерина; самолюбие Драко; комикс о найме преподавателей. Мемы не являются достоверными цитатами канона.",
+    "basis": "All attached images inspected from new official ZIP; exact duplicate assets reused by SHA-256",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified"
+  },
+  "meta:post:1792044965": {
+    "description": "Шутка «бюджет лучше люкса»: квиддичная метла на фоне победы Гриффиндора над Слизерином и обычная домашняя метла у дивана. Сравнение магического реквизита с бытовым.",
+    "basis": "All attached images inspected from new official ZIP; exact duplicate assets reused by SHA-256",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified"
+  },
+  "meta:post:1793368324": {
+    "description": "Кроссовер «Ну, погоди!»/Хогвартс: Волк преподаёт, свинья в образе Амбридж, бегемот как Хагрид, заяц как Грюм и заяц в форме Гриффиндора. Не канон.",
+    "basis": "All attached images inspected from new official ZIP; exact duplicate assets reused by SHA-256",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified"
+  },
+  "meta:post:1793476798": {
+    "description": "Фанатская переписка и картинка Драко с предложением стать зятем. Призыв аудитории ответить на флирт, не настоящий чат канонического персонажа.",
+    "basis": "All attached images inspected from new official ZIP; exact duplicate assets reused by SHA-256",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified"
+  },
+  "meta:post:1790923394": {
+    "description": "Сценический диалог взрослых Гарри и Драко: «Испугался, Поттер?», ответ про тренировку Драко и возраст. Театральное представление, не эпизод школьной дуэли из книг.",
+    "basis": "Four sampled frames per clip (not full audiovisual review)",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified",
+    "video_samples": [
+      {
+        "number": 407,
+        "media_index": 0,
+        "sha256": "eb4028a2d2d2c535e0b91aca933849194ca2e7188285a31f26cef3e3140096f8",
+        "duration": 40.47,
+        "video_stream": true,
+        "sampled_seconds": [
+          4.05,
+          12.14,
+          24.28,
+          34.4
+        ]
+      }
+    ]
+  },
+  "meta:post:1790967599": {
+    "description": "Телевизионное интервью с подписями «Том» и «Джимми»: дружелюбие, The Roots, качества Слизерина, три брата-пуффендуйца, сценическая постановка «Проклятого дитя». Два видеовложения.",
+    "basis": "Four sampled frames per clip (not full audiovisual review)",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified",
+    "video_samples": [
+      {
+        "number": 410,
+        "media_index": 0,
+        "sha256": "4d8216c388515240e3db80c5864e491ce7f4734601467d2fd58c3595b818c774",
+        "duration": 240.16,
+        "video_stream": true,
+        "sampled_seconds": [
+          24.02,
+          72.05,
+          144.1,
+          204.14
+        ]
+      },
+      {
+        "number": 410,
+        "media_index": 1,
+        "sha256": "8fc9566ec99c26bedf449942d4609011493aa0b7aa03ca4ffefc24a32ad16787",
+        "duration": 132.82,
+        "video_stream": true,
+        "sampled_seconds": [
+          13.28,
+          39.85,
+          79.69,
+          112.9
+        ]
+      }
+    ]
+  },
+  "meta:post:1791099085": {
+    "description": "Quizzitch в телестудии: ведущий задаёт Эмме вопросы о Поттериане, счётчик ответов 0–3, ответ «Люмос». Та же викторина присутствует в перемонтированном №428.",
+    "basis": "Four sampled frames per clip (not full audiovisual review)",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified",
+    "video_samples": [
+      {
+        "number": 415,
+        "media_index": 0,
+        "sha256": "d69358a33a2b2208e59059c592a37f5b6deecbf96994725d56aa15a89d7d5cb0",
+        "duration": 122.88,
+        "video_stream": true,
+        "sampled_seconds": [
+          12.29,
+          36.86,
+          73.73,
+          104.45
+        ]
+      }
+    ]
+  },
+  "meta:post:1791381599": {
+    "description": "Вертикальный перемонтаж той же Quizzitch с Эммой: вопрос о змеином языке, счётчик 0–3 и финальный результат. Не новая викторина только из-за оформления.",
+    "basis": "Four sampled frames per clip (not full audiovisual review)",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified",
+    "video_samples": [
+      {
+        "number": 428,
+        "media_index": 0,
+        "sha256": "f52496d3584d5d1c1ed682f4a01c3af72107615cf61a6f0cc7be4872eacd13a1",
+        "duration": 76.21000000000001,
+        "video_stream": true,
+        "sampled_seconds": [
+          7.62,
+          22.86,
+          45.73,
+          64.78
+        ]
+      }
+    ]
+  },
+  "meta:post:1791640800": {
+    "description": "Пародия на колдовство на АЗС: человек размахивает бензозаправочным пистолетом и произносит «Экспенсив петролиум» — дорогущий бензин. Подпись ссылается на Рона; личность человека не подтверждалась.",
+    "basis": "Four sampled frames per clip (not full audiovisual review)",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified",
+    "video_samples": [
+      {
+        "number": 441,
+        "media_index": 0,
+        "sha256": "528e233ec2d6b059138e593822f9722b05cf8e2a70e6e4e08bb9fef42430da69",
+        "duration": 9.75,
+        "video_stream": true,
+        "sampled_seconds": [
+          0.98,
+          2.92,
+          5.85,
+          8.29
+        ]
+      }
+    ]
+  },
+  "meta:post:1791813600": {
+    "description": "Старое интервью, названное в подписи интервью юного Тома Фелтона: вопросы о позднем времени, чувствах и смехе. Полные ответы не прослушаны.",
+    "basis": "Four sampled frames per clip (not full audiovisual review)",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified",
+    "video_samples": [
+      {
+        "number": 449,
+        "media_index": 0,
+        "sha256": "ecafeb5e9aab0a6cfae971e4a785c5fc1d3db3a56bde7d6a1b69d1ea7b4bd123",
+        "duration": 75.49,
+        "video_stream": true,
+        "sampled_seconds": [
+          7.55,
+          22.65,
+          45.29,
+          64.17
+        ]
+      }
+    ]
+  },
+  "meta:post:1791900041": {
+    "description": "Телевизионное интервью с подписью «Эмма»: демонстрация удара ведущему, шутки об умении защищаться и извинение. Это не сама съёмка удара Гермионы Драко.",
+    "basis": "Four sampled frames per clip (not full audiovisual review)",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified",
+    "video_samples": [
+      {
+        "number": 454,
+        "media_index": 0,
+        "sha256": "3e57b482912f2fcc28c3f2becbe833ff79556a374d4164d354c36fa1a73caeb3",
+        "duration": 56.75,
+        "video_stream": true,
+        "sampled_seconds": [
+          5.68,
+          17.02,
+          34.05,
+          48.24
+        ]
+      }
+    ]
+  },
+  "meta:post:1791986404": {
+    "description": "Телевизионный фрагмент с подписью «Дэниел»: демонстрация необычного движения языка. Шутка подписи о Джинни, не каноническая сцена.",
+    "basis": "Four sampled frames per clip (not full audiovisual review)",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified",
+    "video_samples": [
+      {
+        "number": 459,
+        "media_index": 0,
+        "sha256": "e41b83c92d4c8040461ef2c7143920a2f4623c803a15e7fe5ea874ddfe51ea81",
+        "duration": 35.62,
+        "video_stream": true,
+        "sampled_seconds": [
+          3.56,
+          10.69,
+          21.37,
+          30.28
+        ]
+      }
+    ]
+  },
+  "meta:post:1792332032": {
+    "description": "Закулисный рассказ: режиссёр велел приблизиться к Алану, тот обернулся и испугал взглядом. Клип содержит лицо Снегга и интервью; точный инцидент целиком не восстановлен.",
+    "basis": "Four sampled frames per clip (not full audiovisual review)",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified",
+    "video_samples": [
+      {
+        "number": 475,
+        "media_index": 0,
+        "sha256": "142a58297a22a767b1ea5879a8ac5bf8b9ae4f8796773cdb2b9aea09961e5411",
+        "duration": 38.54,
+        "video_stream": true,
+        "sampled_seconds": [
+          3.85,
+          11.56,
+          23.12,
+          32.76
+        ]
+      }
+    ]
+  },
+  "meta:post:1792418400": {
+    "description": "Музыкальное выступление под акустическую гитару; русские субтитры лирической песни о том, где быть рядом с другим человеком. Согласно подписи — Том Фелтон.",
+    "basis": "Four sampled frames per clip (not full audiovisual review)",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified",
+    "video_samples": [
+      {
+        "number": 479,
+        "media_index": 0,
+        "sha256": "b1fd368c14493a8341d068b4750d1e7d8dcc178a6f99865644e263b396ab8bf3",
+        "duration": 99.57,
+        "video_stream": true,
+        "sampled_seconds": [
+          9.96,
+          29.87,
+          59.74,
+          84.63
+        ]
+      }
+    ]
+  },
+  "meta:post:1792504843": {
+    "description": "Неудачные дубли: сцена Гермионы и Рона у хижины, смех в доме Лавгуда, интервью о том, как Эмма срывала дубли смехом. Не одна каноническая история.",
+    "basis": "Four sampled frames per clip (not full audiovisual review)",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified",
+    "video_samples": [
+      {
+        "number": 483,
+        "media_index": 0,
+        "sha256": "403adff9ff18d977aedb5371fd06a4ab19e4de03dafc1d5d50f3e5fda7577b40",
+        "duration": 39.1,
+        "video_stream": true,
+        "sampled_seconds": [
+          3.91,
+          11.73,
+          23.46,
+          33.23
+        ]
+      }
+    ]
+  },
+  "meta:post:1792591236": {
+    "description": "Кадр удара Гермионы Драко и интервью с рассказом о том, как снимали удар: «она сказала, что не ударит», «получилось здорово». Закулисье конкретной сцены.",
+    "basis": "Four sampled frames per clip (not full audiovisual review)",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified",
+    "video_samples": [
+      {
+        "number": 487,
+        "media_index": 0,
+        "sha256": "a4678f981013466b53038334743b3b7a691eca5908aa3d37b0c83ac532b27626",
+        "duration": 25.03,
+        "video_stream": true,
+        "sampled_seconds": [
+          2.5,
+          7.51,
+          15.02,
+          21.28
+        ]
+      }
+    ]
+  },
+  "meta:post:1792677650": {
+    "description": "Клип утверждает, что Дэниел сломал 80 палочек, и показывает интервью/обращение с реквизитом. Число — утверждение источника, независимо не проверено.",
+    "basis": "Four sampled frames per clip (not full audiovisual review)",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified",
+    "video_samples": [
+      {
+        "number": 490,
+        "media_index": 0,
+        "sha256": "d0cba8daae4e30f10f64e1ecc41b482777b2c48bb994ecf6047210cc00a44529",
+        "duration": 50.71,
+        "video_stream": true,
+        "sampled_seconds": [
+          5.07,
+          15.21,
+          30.43,
+          43.1
+        ]
+      }
+    ]
+  },
+  "meta:post:1793887253": {
+    "description": "Монтаж тестов актёров на факультет: разные результаты, в конце титр «Том Фелтон — гриффиндорец» и его реакция. Результаты представлены как содержание видео, не независимый факт.",
+    "basis": "Four sampled frames per clip (not full audiovisual review)",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified",
+    "video_samples": [
+      {
+        "number": 544,
+        "media_index": 0,
+        "sha256": "a88b9e9eaae07da07b8257694c95c654da82e63572530260209eab046c54ae1d",
+        "duration": 53.2,
+        "video_stream": true,
+        "sampled_seconds": [
+          5.32,
+          15.96,
+          31.92,
+          45.22
+        ]
+      }
+    ]
+  },
+  "meta:post:1793991642": {
+    "description": "Раннее совместное интервью троицы: Эмму спрашивают о том, как она дразнила мальчиков на съёмках. Не злодеяния Гермионы в каноне.",
+    "basis": "Four sampled frames per clip (not full audiovisual review)",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified",
+    "video_samples": [
+      {
+        "number": 549,
+        "media_index": 0,
+        "sha256": "46c64a7b5aee8812c58786948d10338ef6a212469c6a0448d0ca6e28bf18aeef",
+        "duration": 21.34,
+        "video_stream": true,
+        "sampled_seconds": [
+          2.13,
+          6.4,
+          12.8,
+          18.14
+        ]
+      }
+    ]
+  },
+  "meta:post:1794902454": {
+    "description": "Подборка смешных дублей: квиддичная сцена, школьная компания и реплика о том, что «Ежедневный пророк» — чушь. Съёмки срываются смехом.",
+    "basis": "Four sampled frames per clip (not full audiovisual review)",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified",
+    "video_samples": [
+      {
+        "number": 573,
+        "media_index": 0,
+        "sha256": "8ab3318eeca7240f9793ff8556bd8f24b791d34515acf917ec0fd2df0c7a78a7",
+        "duration": 29.56,
+        "video_stream": true,
+        "sampled_seconds": [
+          2.96,
+          8.87,
+          17.74,
+          25.13
+        ]
+      }
+    ]
+  },
+  "meta:post:1794988844": {
+    "description": "Съёмки до спецэффектов: декорации, зелёный экран, бой, обломки, бег по коридору и съёмочная группа. Общая подборка, не одна сюжетная сцена.",
+    "basis": "Four sampled frames per clip (not full audiovisual review)",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified",
+    "video_samples": [
+      {
+        "number": 577,
+        "media_index": 0,
+        "sha256": "eab4651c13a654945ed122e507dc3a1a1272bda29fbb6d67cafcb7769f4e3ec7",
+        "duration": 38.06,
+        "video_stream": true,
+        "sampled_seconds": [
+          3.81,
+          11.42,
+          22.84,
+          32.35
+        ]
+      }
+    ]
+  },
+  "meta:post:1795075220": {
+    "description": "Рассказ Эммы по субтитрам: Дэн и Руперт разыграли её, отправив посмотреть в витрину и ожидая реакции. Упоминается почти раздетый персонаж/объект; детали полностью не восстановлены.",
+    "basis": "Four sampled frames per clip (not full audiovisual review)",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified",
+    "video_samples": [
+      {
+        "number": 581,
+        "media_index": 0,
+        "sha256": "4a13216bd39021e5240ef54115e130dfd25767bcc723c7adbfa1999c4595751d",
+        "duration": 39.77,
+        "video_stream": true,
+        "sampled_seconds": [
+          3.98,
+          11.93,
+          23.86,
+          33.8
+        ]
+      }
+    ]
+  },
+  "meta:post:1795161622": {
+    "description": "Подборка закулисья с рассказом о рисунке Снегга, реакции актёра и воспоминаниями о съёмках. Не монолог канонического Снегга.",
+    "basis": "Four sampled frames per clip (not full audiovisual review)",
+    "confidence": "scene/premise boundary only; source assertions and identities are not independently verified",
+    "video_samples": [
+      {
+        "number": 585,
+        "media_index": 0,
+        "sha256": "f3aa841521cd6ae959275531346081660f7a6c865d03ca2121d062335417d406",
+        "duration": 59.58,
+        "video_stream": true,
+        "sampled_seconds": [
+          5.96,
+          17.87,
+          35.75,
+          50.64
+        ]
+      }
+    ]
+  }
+}

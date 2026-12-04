@@ -1,0 +1,436 @@
+{
+  "source": "threads_live",
+  "account": "mirpottera",
+  "acquired_at": "2026-12-03T16:44:38.352Z",
+  "complete": false,
+  "records": [
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DaR5m9UCIjp",
+      "url": "https://www.threads.com/@mirpottera/post/DaR5m9UCIjp",
+      "at": "2026-07-02T06:01:25.000Z",
+      "text": "Нарцисса Малфой не была героиней.\n\nНо именно она солгала Волдеморту в Запретном лесу и спасла Гарри — не ради него, а ра",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:38.352Z",
+      "metrics": {
+        "likes": 2
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUfT9aDb5R",
+      "url": "https://www.threads.com/@mirpottera/post/DeUfT9aDb5R",
+      "at": "2026-10-10T16:15:05.000Z",
+      "text": "Нарцисса в тот момент не думала о героизме. Она хотела узнать, жив ли её сын, и оказалась смелее целой армии Пожирателей",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:38.352Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DaQCgTRCC8V",
+      "url": "https://www.threads.com/@mirpottera/post/DaQCgTRCC8V",
+      "at": "2026-07-01T12:40:41.000Z",
+      "text": "Рона часто называют «слабым звеном» золотого трио.\n\nНо именно он возвращался, когда мог уйти, шёл за Гарри туда, куда бы",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:38.352Z",
+      "metrics": {
+        "likes": 10
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DaOuSX6COCi",
+      "url": "https://www.threads.com/@mirpottera/post/DaOuSX6COCi",
+      "at": "2026-07-01T00:24:46.000Z",
+      "text": "Люпин был одним из самых добрых взрослых в истории.\n\nНо когда Тонкс ждала ребёнка, он попытался уйти с Гарри, убеждая се",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:38.352Z",
+      "metrics": {
+        "likes": 5
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DaNeoiWiFGn",
+      "url": "https://www.threads.com/@mirpottera/post/DaNeoiWiFGn",
+      "at": "2026-06-30T12:48:45.000Z",
+      "text": "В каноне между Драко и Гермионой нет никакой романтики.\n\nНо Драмиона до сих пор остаётся одним из самых популярных шипов",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:38.352Z",
+      "metrics": {
+        "likes": 2
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DaOtEhJCN2M",
+      "url": "https://www.threads.com/@mirpottera/post/DaOtEhJCN2M",
+      "at": "2026-07-01T00:14:09.000Z",
+      "text": "Мне кажется, Драмиону любят не за то, что было в каноне, а за то, что между ними могло бы быть.\n\nНо интересно: этот шип ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:38.352Z",
+      "metrics": {
+        "likes": 2
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DaM5JlHiIeh",
+      "url": "https://www.threads.com/@mirpottera/post/DaM5JlHiIeh",
+      "at": "2026-06-30T07:21:13.000Z",
+      "text": "Гермиона была блестящей ведьмой — но не всегда хорошей подругой.\n\nОна часто была права, но порой совершенно не замечала,",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:38.352Z",
+      "metrics": {
+        "likes": 1
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DaK5PpIDIso",
+      "url": "https://www.threads.com/@mirpottera/post/DaK5PpIDIso",
+      "at": "2026-06-29T12:43:33.000Z",
+      "text": "Иногда мне кажется, что Сириус любил Гарри не только как крестника.\n\nВ нём он снова видел Джеймса — того самого друга, к",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:38.352Z",
+      "metrics": {
+        "likes": 4
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUfFfUDYjo",
+      "url": "https://www.threads.com/@mirpottera/post/DeUfFfUDYjo",
+      "at": "2026-10-10T16:13:06.000Z",
+      "text": "Мне кажется, в Сириусе всё время спорили две любви: к крестнику, которому нужна опора, и к другу, которого уже невозможн",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:38.352Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DaJo171iFoc",
+      "url": "https://www.threads.com/@mirpottera/post/DaJo171iFoc",
+      "at": "2026-06-29T01:01:00.000Z",
+      "text": "Какую смерть в истории \"Гарри Поттера\" вы бы отменили?\nМожно выбрать только одного персонажа.",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:38.352Z",
+      "metrics": {
+        "likes": 1
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUfC8iDXqa",
+      "url": "https://www.threads.com/@mirpottera/post/DeUfC8iDXqa",
+      "at": "2026-10-10T16:12:46.000Z",
+      "text": "Каждый раз думаю о Фреде. Хочется, чтобы близнецы хотя бы после войны получили шанс вместе прожить обычную жизнь. Даже р",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:38.352Z",
+      "metrics": {
+        "likes": 1
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DaJorsliHTL",
+      "url": "https://www.threads.com/@mirpottera/post/DaJorsliHTL",
+      "at": "2026-06-29T00:59:36.000Z",
+      "text": "У вас есть одно сообщение, чтобы убедить всех, что Рон Уизли заслуживает большего уважения.\nЧто напишете?",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:38.352Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUfAksjQvC",
+      "url": "https://www.threads.com/@mirpottera/post/DeUfAksjQvC",
+      "at": "2026-10-10T16:12:23.000Z",
+      "text": "Рон вернулся, когда мог уйти навсегда. Для меня этого уже достаточно, чтобы закрыть спор о \"слабом звене\". А уж сколько ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:38.352Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DaJonZvCDH-",
+      "url": "https://www.threads.com/@mirpottera/post/DaJonZvCDH-",
+      "at": "2026-06-29T00:59:01.000Z",
+      "text": "Кого вы считаете самым недооценённым персонажем всей истории Гарри Поттера?",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:38.352Z",
+      "metrics": {
+        "likes": 1
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUe-ItDaq8",
+      "url": "https://www.threads.com/@mirpottera/post/DeUe-ItDaq8",
+      "at": "2026-10-10T16:12:06.000Z",
+      "text": "Я бы назвал Регулуса. Сделал страшный выбор практически в одиночку, а читатель узнаёт о нём по следам, которые он остави",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:38.352Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DaJoilfCJxr",
+      "url": "https://www.threads.com/@mirpottera/post/DaJoilfCJxr",
+      "at": "2026-06-29T00:58:21.000Z",
+      "text": "Малфой не был великим злодеем.\nОн был испуганным подростком, который слишком поздно понял, во что ввязался.\nСогласны?",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:38.352Z",
+      "metrics": {
+        "likes": 88
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUe8CPDWul",
+      "url": "https://www.threads.com/@mirpottera/post/DeUe8CPDWul",
+      "at": "2026-10-10T16:11:48.000Z",
+      "text": "В шестой книге особенно видно, как быстро у Драко заканчивается уверенность, когда семейные лозунги превращаются в реаль",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:38.352Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DaJoa3fiAiC",
+      "url": "https://www.threads.com/@mirpottera/post/DaJoa3fiAiC",
+      "at": "2026-06-29T00:57:18.000Z",
+      "text": "Снейп любил Лили — но был ли он хорошим человеком?",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:38.352Z",
+      "metrics": {
+        "likes": 1
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUe4q1jSVQ",
+      "url": "https://www.threads.com/@mirpottera/post/DeUe4q1jSVQ",
+      "at": "2026-10-10T16:11:28.000Z",
+      "text": "Снейп совершил вещи, которые трудно переоценить. Но это никак не отменяет того, как он унижал учеников. Я бы не стал выд",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:38.352Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DaIav8GCFTP",
+      "url": "https://www.threads.com/@mirpottera/post/DaIav8GCFTP",
+      "at": "2026-06-28T13:38:36.000Z",
+      "text": "Непопулярное мнение:\n\nИногда кажется, что Дамблдор видел в Гарри не ученика, а фигуру на шахматной доске.\n\nОн годами скр",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:38.352Z",
+      "metrics": {
+        "likes": 14
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUe2RPDcT5",
+      "url": "https://www.threads.com/@mirpottera/post/DeUe2RPDcT5",
+      "at": "2026-10-10T16:11:02.000Z",
+      "text": "Чем старше становлюсь, тем сложнее мне смотреть на план Дамблдора глазами Гарри. Победа была нужна, но цену за неё плати",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:38.352Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DaHnoDziEDo",
+      "url": "https://www.threads.com/@mirpottera/post/DaHnoDziEDo",
+      "at": "2026-06-28T06:11:53.000Z",
+      "text": "Назовите сцену, после которой вы окончательно полюбили этот мир.\"Гарр. Поттера\"",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:38.352Z",
+      "metrics": {
+        "likes": 1
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUezUCjdOs",
+      "url": "https://www.threads.com/@mirpottera/post/DeUezUCjdOs",
+      "at": "2026-10-10T16:10:37.000Z",
+      "text": "Меня окончательно купили даже не драконы и заклинания, а ощущение, что где-то существует школа, в которую ужасно хочется",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:38.352Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DaHnkYmiNAQ",
+      "url": "https://www.threads.com/@mirpottera/post/DaHnkYmiNAQ",
+      "at": "2026-06-28T06:11:23.000Z",
+      "text": "Что вы выберете: жить в Хогвартсе без магии или владеть магией, но никогда не увидеть Хогвартс?",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:38.352Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUexoWjW1K",
+      "url": "https://www.threads.com/@mirpottera/post/DeUexoWjW1K",
+      "at": "2026-10-10T16:10:20.000Z",
+      "text": "Магия без Хогвартса. Хотя подозреваю, что уже через месяц я буду пытаться построить себе Хогвартс самостоятельно 😄 А по",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:38.352Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DaHnhfhiLd4",
+      "url": "https://www.threads.com/@mirpottera/post/DaHnhfhiLd4",
+      "at": "2026-06-28T06:10:59.000Z",
+      "text": "Какой персонаж \"Гарри Поттера \" заслуживал отдельную книгу?",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:38.352Z",
+      "metrics": {
+        "likes": 13
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUevLJjQJ5",
+      "url": "https://www.threads.com/@mirpottera/post/DeUevLJjQJ5",
+      "at": "2026-10-10T16:10:04.000Z",
+      "text": "Мне бы хотелось прочитать отдельную историю Андромеды Блэк. Уйти из такой семьи, выбрать собственную жизнь и потом переж",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:38.352Z",
+      "metrics": {
+        "likes": 1
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DaHneL9iPBP",
+      "url": "https://www.threads.com/@mirpottera/post/DaHneL9iPBP",
+      "at": "2026-06-28T06:10:32.000Z",
+      "text": "В каком месте магического мира \"Гарри Поттера \"вы бы хотели провести один день?",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:38.352Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUes4sDaVH",
+      "url": "https://www.threads.com/@mirpottera/post/DeUes4sDaVH",
+      "at": "2026-10-10T16:09:44.000Z",
+      "text": "Я бы выбрал Косой переулок. Зашёл \"просто посмотреть\", а через два часа у меня метла в рассрочку и сова, которая осуждае",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:38.352Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DaHnXetiKKY",
+      "url": "https://www.threads.com/@mirpottera/post/DaHnXetiKKY",
+      "at": "2026-06-28T06:09:37.000Z",
+      "text": "Непопулярное мнение: Гермиона в фильмах получила слишком много сильных моментов Рона?",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:38.352Z",
+      "metrics": {
+        "likes": 1
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUeqvDDUk1",
+      "url": "https://www.threads.com/@mirpottera/post/DeUeqvDDUk1",
+      "at": "2026-10-10T16:09:27.000Z",
+      "text": "Мне Рона в фильмах особенно жалко в моменты, когда он превращается просто в источник шуток. У книжного Рона куда больше ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:38.352Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DaHnTxjiJHZ",
+      "url": "https://www.threads.com/@mirpottera/post/DaHnTxjiJHZ",
+      "at": "2026-06-28T06:09:07.000Z",
+      "text": "Кто был лучшим директором Хогвартса?",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:38.352Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUepK9DeL4",
+      "url": "https://www.threads.com/@mirpottera/post/DeUepK9DeL4",
+      "at": "2026-10-10T16:09:08.000Z",
+      "text": "Слово \"лучший\" тут опаснее любого заклинания: сейчас каждый факультет приведёт своего свидетеля 😂 Мне нравится разбират",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:38.352Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DaHnPt-iMJ6",
+      "url": "https://www.threads.com/@mirpottera/post/DaHnPt-iMJ6",
+      "at": "2026-06-28T06:08:34.000Z",
+      "text": "Вы можете получить только один предмет: — мантию-невидимку — маховик времени — карту Мародёров — волшебную палочку или .",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:38.352Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUem-BDfa_",
+      "url": "https://www.threads.com/@mirpottera/post/DeUem-BDfa_",
+      "at": "2026-10-10T16:08:55.000Z",
+      "text": "Маховик времени, конечно. Вернул бы себе вчерашний вечер, чтобы ещё немного поиграть 😂 А пока приходится обходиться обы",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:38.352Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DaHnIawiMek",
+      "url": "https://www.threads.com/@mirpottera/post/DaHnIawiMek",
+      "at": "2026-06-28T06:07:34.000Z",
+      "text": "Какой фильм о Гарри Поттере вы пересматривали чаще остальных?",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:38.352Z",
+      "metrics": {
+        "likes": 1
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUejYGjVvv",
+      "url": "https://www.threads.com/@mirpottera/post/DeUejYGjVvv",
+      "at": "2026-10-10T16:08:34.000Z",
+      "text": "У меня есть фильмы, которые включаешь ради сюжета, и \"Узник Азкабана\", который включаешь ради атмосферы 😄 После пересмо",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:38.352Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DaHnGLmCId3",
+      "url": "https://www.threads.com/@mirpottera/post/DaHnGLmCId3",
+      "at": "2026-06-28T06:07:15.000Z",
+      "text": "Какой момент из книг \"Гарр. Поттер\" вы больше всего жалеете, что не попал в фильмы?",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:38.352Z",
+      "metrics": {
+        "likes": 1
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUeg-0DVA1",
+      "url": "https://www.threads.com/@mirpottera/post/DeUeg-0DVA1",
+      "at": "2026-10-10T16:08:02.000Z",
+      "text": "Я бы отдал полфильма за книжные сцены, где герои просто живут в Хогвартсе: ссорятся, шутят, идут на уроки. Именно из так",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:38.352Z",
+      "metrics": null
+    }
+  ]
+}

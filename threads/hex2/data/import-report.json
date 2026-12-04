@@ -1,0 +1,48 @@
+{
+  "source_sha256": "699924f13f812b1229930aaa20315ee37b2ff894c876e70fd4837cfe26f6efbb",
+  "source_filename": "threads-mirpottera-2026-12-03-YqbH9ghR.zip",
+  "source_bytes": 609141286,
+  "posts": 598,
+  "replies": 1560,
+  "draft_records": 21,
+  "scheduled": 21,
+  "media": 1022,
+  "missing_media": [],
+  "db_posts_including_scheduled": 619,
+  "classified": 619,
+  "topics": 549,
+  "current_published": 602,
+  "current_scheduled": 17,
+  "recognized_episode_records": 114,
+  "empty_text_records": 7,
+  "format_only_records": 0,
+  "original_urls": 562,
+  "insights_urls": 314,
+  "known_views": 289,
+  "replies_with_recovered_urls": 388,
+  "history_complete": false,
+  "reply_parents_known": 0,
+  "unresolved_archived_records": 2,
+  "range_utc": [
+    "2026-06-28T05:53:46+00:00",
+    "2026-12-03T08:00:50+00:00"
+  ],
+  "limitations": [
+    "Full account coverage unproven; URLs, numeric post IDs and metrics missing in export",
+    "Reply-parent relationships unavailable; do not infer continuation from proximity"
+  ],
+  "episode_review": {
+    "reviewed_assignments": 619,
+    "status_counts": {
+      "event_reviewed": 136,
+      "boundary_reviewed": 430,
+      "visual_boundary_reviewed": 21,
+      "UNKNOWN": 12,
+      "media_reviewed": 7,
+      "media_boundary_reviewed": 13
+    },
+    "groups": 549,
+    "multi_record_groups": 55,
+    "different_event_controls": 38
+  }
+}

@@ -1,0 +1,2397 @@
+{
+  "method": "Cosine candidates screened against explicit editorial event boundaries; no automatic union; individual evidence in episode_review.json",
+  "pairs": [
+    {
+      "left": 400,
+      "right": 552,
+      "cosine": 1.0,
+      "decision": "same_episode",
+      "left_group": "lockhart-theft",
+      "right_group": "lockhart-theft"
+    },
+    {
+      "left": 315,
+      "right": 316,
+      "cosine": 1.0,
+      "decision": "same_media_collection",
+      "left_group": "draco-wallpaper",
+      "right_group": "draco-wallpaper"
+    },
+    {
+      "left": 209,
+      "right": 210,
+      "cosine": 1.0,
+      "decision": "same_episode",
+      "left_group": "rita-norbert-parody",
+      "right_group": "rita-norbert-parody"
+    },
+    {
+      "left": 195,
+      "right": 531,
+      "cosine": 1.0,
+      "decision": "same_episode",
+      "left_group": "dobby-ministry-warning",
+      "right_group": "dobby-ministry-warning"
+    },
+    {
+      "left": 93,
+      "right": 94,
+      "cosine": 1.0,
+      "decision": "same_media_collection",
+      "left_group": "lockhart-course-caption",
+      "right_group": "lockhart-course-caption"
+    },
+    {
+      "left": 92,
+      "right": 94,
+      "cosine": 1.0,
+      "decision": "same_media_collection",
+      "left_group": "lockhart-course-caption",
+      "right_group": "lockhart-course-caption"
+    },
+    {
+      "left": 92,
+      "right": 93,
+      "cosine": 1.0,
+      "decision": "same_media_collection",
+      "left_group": "lockhart-course-caption",
+      "right_group": "lockhart-course-caption"
+    },
+    {
+      "left": 67,
+      "right": 68,
+      "cosine": 1.0,
+      "decision": "same_episode",
+      "left_group": "da-betrayal",
+      "right_group": "da-betrayal"
+    },
+    {
+      "left": 446,
+      "right": 541,
+      "cosine": 0.953,
+      "decision": "same_episode",
+      "left_group": "fleur-bill-scars",
+      "right_group": "fleur-bill-scars"
+    },
+    {
+      "left": 234,
+      "right": 548,
+      "cosine": 0.948,
+      "decision": "same_episode",
+      "left_group": "binns-death-teaching",
+      "right_group": "binns-death-teaching"
+    },
+    {
+      "left": 163,
+      "right": 576,
+      "cosine": 0.927,
+      "decision": "same_episode",
+      "left_group": "sirius-mirror",
+      "right_group": "sirius-mirror"
+    },
+    {
+      "left": 154,
+      "right": 416,
+      "cosine": 0.92,
+      "decision": "same_episode",
+      "left_group": "ron-toy-spider",
+      "right_group": "ron-toy-spider"
+    },
+    {
+      "left": 198,
+      "right": 571,
+      "cosine": 0.908,
+      "decision": "same_episode",
+      "left_group": "harry-letter-address",
+      "right_group": "harry-letter-address"
+    },
+    {
+      "left": 121,
+      "right": 163,
+      "cosine": 0.908,
+      "decision": "keep_separate",
+      "left_group": "sirius-fatal-vision",
+      "right_group": "sirius-mirror"
+    },
+    {
+      "left": 131,
+      "right": 601,
+      "cosine": 0.893,
+      "decision": "same_episode",
+      "left_group": "percy-return-battle",
+      "right_group": "percy-return-battle"
+    },
+    {
+      "left": 121,
+      "right": 178,
+      "cosine": 0.88,
+      "decision": "keep_separate",
+      "left_group": "sirius-fatal-vision",
+      "right_group": "harry-detentions-marauders"
+    },
+    {
+      "left": 121,
+      "right": 576,
+      "cosine": 0.877,
+      "decision": "keep_separate",
+      "left_group": "sirius-fatal-vision",
+      "right_group": "sirius-mirror"
+    },
+    {
+      "left": 173,
+      "right": 596,
+      "cosine": 0.872,
+      "decision": "keep_separate",
+      "left_group": "harry-dudley-afterwar",
+      "right_group": "dudley-tea-farewell"
+    },
+    {
+      "left": 246,
+      "right": 595,
+      "cosine": 0.87,
+      "decision": "same_episode",
+      "left_group": "hagrid-photo-album",
+      "right_group": "hagrid-photo-album"
+    },
+    {
+      "left": 163,
+      "right": 244,
+      "cosine": 0.869,
+      "decision": "keep_separate",
+      "left_group": "sirius-mirror",
+      "right_group": "topic-00244"
+    },
+    {
+      "left": 118,
+      "right": 163,
+      "cosine": 0.869,
+      "decision": "keep_separate",
+      "left_group": "topic-00118",
+      "right_group": "sirius-mirror"
+    },
+    {
+      "left": 217,
+      "right": 591,
+      "cosine": 0.863,
+      "decision": "keep_separate",
+      "left_group": "dobby-intercepts-mail",
+      "right_group": "topic-00591"
+    },
+    {
+      "left": 184,
+      "right": 613,
+      "cosine": 0.86,
+      "decision": "keep_separate",
+      "left_group": "topic-00184",
+      "right_group": "topic-00613"
+    },
+    {
+      "left": 364,
+      "right": 596,
+      "cosine": 0.857,
+      "decision": "same_episode",
+      "left_group": "dudley-tea-farewell",
+      "right_group": "dudley-tea-farewell"
+    },
+    {
+      "left": 121,
+      "right": 244,
+      "cosine": 0.856,
+      "decision": "keep_separate",
+      "left_group": "sirius-fatal-vision",
+      "right_group": "topic-00244"
+    },
+    {
+      "left": 596,
+      "right": 602,
+      "cosine": 0.854,
+      "decision": "keep_separate",
+      "left_group": "dudley-tea-farewell",
+      "right_group": "topic-00602"
+    },
+    {
+      "left": 458,
+      "right": 579,
+      "cosine": 0.852,
+      "decision": "same_episode",
+      "left_group": "elder-wand-allegiance",
+      "right_group": "elder-wand-allegiance"
+    },
+    {
+      "left": 306,
+      "right": 521,
+      "cosine": 0.852,
+      "decision": "keep_separate",
+      "left_group": "topic-00306",
+      "right_group": "topic-00521"
+    },
+    {
+      "left": 121,
+      "right": 596,
+      "cosine": 0.852,
+      "decision": "keep_separate",
+      "left_group": "sirius-fatal-vision",
+      "right_group": "dudley-tea-farewell"
+    },
+    {
+      "left": 220,
+      "right": 222,
+      "cosine": 0.851,
+      "decision": "keep_separate",
+      "left_group": "topic-00220",
+      "right_group": "topic-00222"
+    },
+    {
+      "left": 163,
+      "right": 318,
+      "cosine": 0.851,
+      "decision": "keep_separate",
+      "left_group": "sirius-mirror",
+      "right_group": "topic-00318"
+    },
+    {
+      "left": 173,
+      "right": 364,
+      "cosine": 0.849,
+      "decision": "keep_separate",
+      "left_group": "harry-dudley-afterwar",
+      "right_group": "dudley-tea-farewell"
+    },
+    {
+      "left": 174,
+      "right": 455,
+      "cosine": 0.846,
+      "decision": "keep_separate",
+      "left_group": "topic-00174",
+      "right_group": "topic-00455"
+    },
+    {
+      "left": 163,
+      "right": 591,
+      "cosine": 0.846,
+      "decision": "keep_separate",
+      "left_group": "sirius-mirror",
+      "right_group": "topic-00591"
+    },
+    {
+      "left": 163,
+      "right": 178,
+      "cosine": 0.846,
+      "decision": "keep_separate",
+      "left_group": "sirius-mirror",
+      "right_group": "harry-detentions-marauders"
+    },
+    {
+      "left": 118,
+      "right": 121,
+      "cosine": 0.844,
+      "decision": "keep_separate",
+      "left_group": "topic-00118",
+      "right_group": "sirius-fatal-vision"
+    },
+    {
+      "left": 8,
+      "right": 42,
+      "cosine": 0.844,
+      "decision": "keep_separate",
+      "left_group": "topic-00008",
+      "right_group": "topic-00042"
+    },
+    {
+      "left": 318,
+      "right": 596,
+      "cosine": 0.843,
+      "decision": "keep_separate",
+      "left_group": "topic-00318",
+      "right_group": "dudley-tea-farewell"
+    },
+    {
+      "left": 121,
+      "right": 318,
+      "cosine": 0.842,
+      "decision": "keep_separate",
+      "left_group": "sirius-fatal-vision",
+      "right_group": "topic-00318"
+    },
+    {
+      "left": 173,
+      "right": 318,
+      "cosine": 0.841,
+      "decision": "keep_separate",
+      "left_group": "harry-dudley-afterwar",
+      "right_group": "topic-00318"
+    },
+    {
+      "left": 69,
+      "right": 432,
+      "cosine": 0.841,
+      "decision": "keep_separate",
+      "left_group": "da-betrayal",
+      "right_group": "topic-00432"
+    },
+    {
+      "left": 118,
+      "right": 575,
+      "cosine": 0.84,
+      "decision": "keep_separate",
+      "left_group": "topic-00118",
+      "right_group": "topic-00575"
+    },
+    {
+      "left": 349,
+      "right": 494,
+      "cosine": 0.838,
+      "decision": "same_episode",
+      "left_group": "da-coins",
+      "right_group": "da-coins"
+    },
+    {
+      "left": 148,
+      "right": 225,
+      "cosine": 0.838,
+      "decision": "same_episode",
+      "left_group": "dumbledore-mirror-socks",
+      "right_group": "dumbledore-mirror-socks"
+    },
+    {
+      "left": 121,
+      "right": 184,
+      "cosine": 0.838,
+      "decision": "keep_separate",
+      "left_group": "sirius-fatal-vision",
+      "right_group": "topic-00184"
+    },
+    {
+      "left": 123,
+      "right": 583,
+      "cosine": 0.837,
+      "decision": "same_episode",
+      "left_group": "regulus-horcrux",
+      "right_group": "regulus-horcrux"
+    },
+    {
+      "left": 163,
+      "right": 596,
+      "cosine": 0.836,
+      "decision": "keep_separate",
+      "left_group": "sirius-mirror",
+      "right_group": "dudley-tea-farewell"
+    },
+    {
+      "left": 121,
+      "right": 364,
+      "cosine": 0.836,
+      "decision": "keep_separate",
+      "left_group": "sirius-fatal-vision",
+      "right_group": "dudley-tea-farewell"
+    },
+    {
+      "left": 163,
+      "right": 575,
+      "cosine": 0.835,
+      "decision": "keep_separate",
+      "left_group": "sirius-mirror",
+      "right_group": "topic-00575"
+    },
+    {
+      "left": 156,
+      "right": 602,
+      "cosine": 0.834,
+      "decision": "keep_separate",
+      "left_group": "harry-first-broom",
+      "right_group": "topic-00602"
+    },
+    {
+      "left": 128,
+      "right": 608,
+      "cosine": 0.834,
+      "decision": "same_episode",
+      "left_group": "luna-friends-ceiling",
+      "right_group": "luna-friends-ceiling"
+    },
+    {
+      "left": 121,
+      "right": 613,
+      "cosine": 0.834,
+      "decision": "keep_separate",
+      "left_group": "sirius-fatal-vision",
+      "right_group": "topic-00613"
+    },
+    {
+      "left": 22,
+      "right": 121,
+      "cosine": 0.834,
+      "decision": "keep_separate",
+      "left_group": "topic-00022",
+      "right_group": "sirius-fatal-vision"
+    },
+    {
+      "left": 215,
+      "right": 220,
+      "cosine": 0.832,
+      "decision": "keep_separate",
+      "left_group": "topic-00215",
+      "right_group": "topic-00220"
+    },
+    {
+      "left": 591,
+      "right": 596,
+      "cosine": 0.831,
+      "decision": "keep_separate",
+      "left_group": "topic-00591",
+      "right_group": "dudley-tea-farewell"
+    },
+    {
+      "left": 472,
+      "right": 596,
+      "cosine": 0.831,
+      "decision": "keep_separate",
+      "left_group": "topic-00472",
+      "right_group": "dudley-tea-farewell"
+    },
+    {
+      "left": 121,
+      "right": 591,
+      "cosine": 0.831,
+      "decision": "keep_separate",
+      "left_group": "sirius-fatal-vision",
+      "right_group": "topic-00591"
+    },
+    {
+      "left": 22,
+      "right": 163,
+      "cosine": 0.831,
+      "decision": "keep_separate",
+      "left_group": "topic-00022",
+      "right_group": "sirius-mirror"
+    },
+    {
+      "left": 118,
+      "right": 458,
+      "cosine": 0.829,
+      "decision": "keep_separate",
+      "left_group": "topic-00118",
+      "right_group": "elder-wand-allegiance"
+    },
+    {
+      "left": 163,
+      "right": 458,
+      "cosine": 0.828,
+      "decision": "keep_separate",
+      "left_group": "sirius-mirror",
+      "right_group": "elder-wand-allegiance"
+    },
+    {
+      "left": 163,
+      "right": 173,
+      "cosine": 0.828,
+      "decision": "keep_separate",
+      "left_group": "sirius-mirror",
+      "right_group": "harry-dudley-afterwar"
+    },
+    {
+      "left": 155,
+      "right": 193,
+      "cosine": 0.828,
+      "decision": "keep_separate",
+      "left_group": "topic-00155",
+      "right_group": "topic-00193"
+    },
+    {
+      "left": 222,
+      "right": 360,
+      "cosine": 0.827,
+      "decision": "keep_separate",
+      "left_group": "topic-00222",
+      "right_group": "topic-00360"
+    },
+    {
+      "left": 121,
+      "right": 150,
+      "cosine": 0.827,
+      "decision": "keep_separate",
+      "left_group": "sirius-fatal-vision",
+      "right_group": "topic-00150"
+    },
+    {
+      "left": 163,
+      "right": 364,
+      "cosine": 0.826,
+      "decision": "keep_separate",
+      "left_group": "sirius-mirror",
+      "right_group": "dudley-tea-farewell"
+    },
+    {
+      "left": 121,
+      "right": 174,
+      "cosine": 0.826,
+      "decision": "keep_separate",
+      "left_group": "sirius-fatal-vision",
+      "right_group": "topic-00174"
+    },
+    {
+      "left": 150,
+      "right": 375,
+      "cosine": 0.824,
+      "decision": "keep_separate",
+      "left_group": "topic-00150",
+      "right_group": "crouch-teaches"
+    },
+    {
+      "left": 111,
+      "right": 584,
+      "cosine": 0.824,
+      "decision": "same_episode",
+      "left_group": "molly-boggart",
+      "right_group": "molly-boggart"
+    },
+    {
+      "left": 178,
+      "right": 184,
+      "cosine": 0.823,
+      "decision": "keep_separate",
+      "left_group": "harry-detentions-marauders",
+      "right_group": "topic-00184"
+    },
+    {
+      "left": 576,
+      "right": 596,
+      "cosine": 0.822,
+      "decision": "keep_separate",
+      "left_group": "sirius-mirror",
+      "right_group": "dudley-tea-farewell"
+    },
+    {
+      "left": 118,
+      "right": 576,
+      "cosine": 0.822,
+      "decision": "keep_separate",
+      "left_group": "topic-00118",
+      "right_group": "sirius-mirror"
+    },
+    {
+      "left": 318,
+      "right": 364,
+      "cosine": 0.82,
+      "decision": "keep_separate",
+      "left_group": "topic-00318",
+      "right_group": "dudley-tea-farewell"
+    },
+    {
+      "left": 121,
+      "right": 458,
+      "cosine": 0.82,
+      "decision": "keep_separate",
+      "left_group": "sirius-fatal-vision",
+      "right_group": "elder-wand-allegiance"
+    },
+    {
+      "left": 364,
+      "right": 554,
+      "cosine": 0.819,
+      "decision": "keep_separate",
+      "left_group": "dudley-tea-farewell",
+      "right_group": "topic-00554"
+    },
+    {
+      "left": 220,
+      "right": 286,
+      "cosine": 0.819,
+      "decision": "keep_separate",
+      "left_group": "topic-00220",
+      "right_group": "topic-00286"
+    },
+    {
+      "left": 156,
+      "right": 163,
+      "cosine": 0.819,
+      "decision": "keep_separate",
+      "left_group": "harry-first-broom",
+      "right_group": "sirius-mirror"
+    },
+    {
+      "left": 220,
+      "right": 360,
+      "cosine": 0.818,
+      "decision": "keep_separate",
+      "left_group": "topic-00220",
+      "right_group": "topic-00360"
+    },
+    {
+      "left": 121,
+      "right": 173,
+      "cosine": 0.818,
+      "decision": "keep_separate",
+      "left_group": "sirius-fatal-vision",
+      "right_group": "harry-dudley-afterwar"
+    },
+    {
+      "left": 22,
+      "right": 576,
+      "cosine": 0.818,
+      "decision": "keep_separate",
+      "left_group": "topic-00022",
+      "right_group": "sirius-mirror"
+    },
+    {
+      "left": 156,
+      "right": 198,
+      "cosine": 0.817,
+      "decision": "keep_separate",
+      "left_group": "harry-first-broom",
+      "right_group": "harry-letter-address"
+    },
+    {
+      "left": 1,
+      "right": 581,
+      "cosine": 0.817,
+      "decision": "keep_separate",
+      "left_group": "emma-mouths-lines",
+      "right_group": "topic-00581"
+    },
+    {
+      "left": 244,
+      "right": 318,
+      "cosine": 0.816,
+      "decision": "keep_separate",
+      "left_group": "topic-00244",
+      "right_group": "topic-00318"
+    },
+    {
+      "left": 178,
+      "right": 360,
+      "cosine": 0.816,
+      "decision": "keep_separate",
+      "left_group": "harry-detentions-marauders",
+      "right_group": "topic-00360"
+    },
+    {
+      "left": 244,
+      "right": 576,
+      "cosine": 0.815,
+      "decision": "keep_separate",
+      "left_group": "topic-00244",
+      "right_group": "sirius-mirror"
+    },
+    {
+      "left": 184,
+      "right": 591,
+      "cosine": 0.815,
+      "decision": "keep_separate",
+      "left_group": "topic-00184",
+      "right_group": "topic-00591"
+    },
+    {
+      "left": 174,
+      "right": 180,
+      "cosine": 0.815,
+      "decision": "keep_separate",
+      "left_group": "topic-00174",
+      "right_group": "topic-00180"
+    },
+    {
+      "left": 163,
+      "right": 174,
+      "cosine": 0.815,
+      "decision": "keep_separate",
+      "left_group": "sirius-mirror",
+      "right_group": "topic-00174"
+    },
+    {
+      "left": 152,
+      "right": 364,
+      "cosine": 0.814,
+      "decision": "keep_separate",
+      "left_group": "topic-00152",
+      "right_group": "dudley-tea-farewell"
+    },
+    {
+      "left": 118,
+      "right": 591,
+      "cosine": 0.814,
+      "decision": "keep_separate",
+      "left_group": "topic-00118",
+      "right_group": "topic-00591"
+    },
+    {
+      "left": 364,
+      "right": 602,
+      "cosine": 0.813,
+      "decision": "keep_separate",
+      "left_group": "dudley-tea-farewell",
+      "right_group": "topic-00602"
+    },
+    {
+      "left": 360,
+      "right": 409,
+      "cosine": 0.813,
+      "decision": "keep_separate",
+      "left_group": "topic-00360",
+      "right_group": "topic-00409"
+    },
+    {
+      "left": 318,
+      "right": 576,
+      "cosine": 0.813,
+      "decision": "keep_separate",
+      "left_group": "topic-00318",
+      "right_group": "sirius-mirror"
+    },
+    {
+      "left": 118,
+      "right": 244,
+      "cosine": 0.813,
+      "decision": "keep_separate",
+      "left_group": "topic-00118",
+      "right_group": "topic-00244"
+    },
+    {
+      "left": 26,
+      "right": 33,
+      "cosine": 0.813,
+      "decision": "keep_separate",
+      "left_group": "topic-00026",
+      "right_group": "ron-film-character"
+    },
+    {
+      "left": 222,
+      "right": 458,
+      "cosine": 0.812,
+      "decision": "keep_separate",
+      "left_group": "topic-00222",
+      "right_group": "elder-wand-allegiance"
+    },
+    {
+      "left": 215,
+      "right": 222,
+      "cosine": 0.812,
+      "decision": "keep_separate",
+      "left_group": "topic-00215",
+      "right_group": "topic-00222"
+    },
+    {
+      "left": 184,
+      "right": 617,
+      "cosine": 0.812,
+      "decision": "keep_separate",
+      "left_group": "topic-00184",
+      "right_group": "kreacher-locket"
+    },
+    {
+      "left": 148,
+      "right": 596,
+      "cosine": 0.812,
+      "decision": "keep_separate",
+      "left_group": "dumbledore-mirror-socks",
+      "right_group": "dudley-tea-farewell"
+    },
+    {
+      "left": 318,
+      "right": 591,
+      "cosine": 0.811,
+      "decision": "keep_separate",
+      "left_group": "topic-00318",
+      "right_group": "topic-00591"
+    },
+    {
+      "left": 239,
+      "right": 280,
+      "cosine": 0.811,
+      "decision": "keep_separate",
+      "left_group": "topic-00239",
+      "right_group": "topic-00280"
+    },
+    {
+      "left": 178,
+      "right": 591,
+      "cosine": 0.811,
+      "decision": "keep_separate",
+      "left_group": "harry-detentions-marauders",
+      "right_group": "topic-00591"
+    },
+    {
+      "left": 152,
+      "right": 163,
+      "cosine": 0.811,
+      "decision": "keep_separate",
+      "left_group": "topic-00152",
+      "right_group": "sirius-mirror"
+    },
+    {
+      "left": 121,
+      "right": 455,
+      "cosine": 0.811,
+      "decision": "keep_separate",
+      "left_group": "sirius-fatal-vision",
+      "right_group": "topic-00455"
+    },
+    {
+      "left": 121,
+      "right": 280,
+      "cosine": 0.811,
+      "decision": "keep_separate",
+      "left_group": "sirius-fatal-vision",
+      "right_group": "topic-00280"
+    },
+    {
+      "left": 118,
+      "right": 220,
+      "cosine": 0.811,
+      "decision": "keep_separate",
+      "left_group": "topic-00118",
+      "right_group": "topic-00220"
+    },
+    {
+      "left": 333,
+      "right": 600,
+      "cosine": 0.81,
+      "decision": "same_episode",
+      "left_group": "twins-shop-prize",
+      "right_group": "twins-shop-prize"
+    },
+    {
+      "left": 325,
+      "right": 387,
+      "cosine": 0.809,
+      "decision": "keep_separate",
+      "left_group": "topic-00325",
+      "right_group": "bathilda-nagini"
+    },
+    {
+      "left": 249,
+      "right": 458,
+      "cosine": 0.809,
+      "decision": "keep_separate",
+      "left_group": "topic-00249",
+      "right_group": "elder-wand-allegiance"
+    },
+    {
+      "left": 163,
+      "right": 249,
+      "cosine": 0.809,
+      "decision": "keep_separate",
+      "left_group": "sirius-mirror",
+      "right_group": "topic-00249"
+    },
+    {
+      "left": 121,
+      "right": 427,
+      "cosine": 0.809,
+      "decision": "keep_separate",
+      "left_group": "sirius-fatal-vision",
+      "right_group": "harry-luna-alternative"
+    },
+    {
+      "left": 118,
+      "right": 178,
+      "cosine": 0.809,
+      "decision": "keep_separate",
+      "left_group": "topic-00118",
+      "right_group": "harry-detentions-marauders"
+    },
+    {
+      "left": 2,
+      "right": 7,
+      "cosine": 0.809,
+      "decision": "keep_separate",
+      "left_group": "first-beloved-scene",
+      "right_group": "topic-00007"
+    },
+    {
+      "left": 576,
+      "right": 591,
+      "cosine": 0.808,
+      "decision": "keep_separate",
+      "left_group": "sirius-mirror",
+      "right_group": "topic-00591"
+    },
+    {
+      "left": 239,
+      "right": 542,
+      "cosine": 0.808,
+      "decision": "keep_separate",
+      "left_group": "topic-00239",
+      "right_group": "luna-harry-escape"
+    },
+    {
+      "left": 222,
+      "right": 542,
+      "cosine": 0.808,
+      "decision": "keep_separate",
+      "left_group": "topic-00222",
+      "right_group": "luna-harry-escape"
+    },
+    {
+      "left": 178,
+      "right": 575,
+      "cosine": 0.808,
+      "decision": "keep_separate",
+      "left_group": "harry-detentions-marauders",
+      "right_group": "topic-00575"
+    },
+    {
+      "left": 173,
+      "right": 190,
+      "cosine": 0.808,
+      "decision": "keep_separate",
+      "left_group": "harry-dudley-afterwar",
+      "right_group": "topic-00190"
+    },
+    {
+      "left": 156,
+      "right": 596,
+      "cosine": 0.808,
+      "decision": "keep_separate",
+      "left_group": "harry-first-broom",
+      "right_group": "dudley-tea-farewell"
+    },
+    {
+      "left": 121,
+      "right": 166,
+      "cosine": 0.808,
+      "decision": "keep_separate",
+      "left_group": "sirius-fatal-vision",
+      "right_group": "topic-00166"
+    },
+    {
+      "left": 98,
+      "right": 379,
+      "cosine": 0.808,
+      "decision": "keep_separate",
+      "left_group": "topic-00098",
+      "right_group": "topic-00379"
+    },
+    {
+      "left": 455,
+      "right": 602,
+      "cosine": 0.807,
+      "decision": "keep_separate",
+      "left_group": "topic-00455",
+      "right_group": "topic-00602"
+    },
+    {
+      "left": 354,
+      "right": 360,
+      "cosine": 0.807,
+      "decision": "keep_separate",
+      "left_group": "topic-00354",
+      "right_group": "topic-00360"
+    },
+    {
+      "left": 220,
+      "right": 542,
+      "cosine": 0.807,
+      "decision": "keep_separate",
+      "left_group": "topic-00220",
+      "right_group": "luna-harry-escape"
+    },
+    {
+      "left": 163,
+      "right": 602,
+      "cosine": 0.807,
+      "decision": "keep_separate",
+      "left_group": "sirius-mirror",
+      "right_group": "topic-00602"
+    },
+    {
+      "left": 163,
+      "right": 455,
+      "cosine": 0.807,
+      "decision": "keep_separate",
+      "left_group": "sirius-mirror",
+      "right_group": "topic-00455"
+    },
+    {
+      "left": 163,
+      "right": 220,
+      "cosine": 0.807,
+      "decision": "keep_separate",
+      "left_group": "sirius-mirror",
+      "right_group": "topic-00220"
+    },
+    {
+      "left": 121,
+      "right": 360,
+      "cosine": 0.807,
+      "decision": "keep_separate",
+      "left_group": "sirius-fatal-vision",
+      "right_group": "topic-00360"
+    },
+    {
+      "left": 106,
+      "right": 450,
+      "cosine": 0.807,
+      "decision": "same_episode",
+      "left_group": "colin-arrival",
+      "right_group": "colin-arrival"
+    },
+    {
+      "left": 379,
+      "right": 525,
+      "cosine": 0.806,
+      "decision": "keep_separate",
+      "left_group": "topic-00379",
+      "right_group": "topic-00525"
+    },
+    {
+      "left": 174,
+      "right": 602,
+      "cosine": 0.806,
+      "decision": "keep_separate",
+      "left_group": "topic-00174",
+      "right_group": "topic-00602"
+    },
+    {
+      "left": 163,
+      "right": 617,
+      "cosine": 0.806,
+      "decision": "keep_separate",
+      "left_group": "sirius-mirror",
+      "right_group": "kreacher-locket"
+    },
+    {
+      "left": 156,
+      "right": 576,
+      "cosine": 0.806,
+      "decision": "keep_separate",
+      "left_group": "harry-first-broom",
+      "right_group": "sirius-mirror"
+    },
+    {
+      "left": 470,
+      "right": 591,
+      "cosine": 0.805,
+      "decision": "keep_separate",
+      "left_group": "topic-00470",
+      "right_group": "topic-00591"
+    },
+    {
+      "left": 220,
+      "right": 602,
+      "cosine": 0.805,
+      "decision": "keep_separate",
+      "left_group": "topic-00220",
+      "right_group": "topic-00602"
+    },
+    {
+      "left": 156,
+      "right": 364,
+      "cosine": 0.805,
+      "decision": "keep_separate",
+      "left_group": "harry-first-broom",
+      "right_group": "dudley-tea-farewell"
+    },
+    {
+      "left": 149,
+      "right": 587,
+      "cosine": 0.805,
+      "decision": "same_episode",
+      "left_group": "twins-quirrell-snow",
+      "right_group": "twins-quirrell-snow"
+    },
+    {
+      "left": 354,
+      "right": 409,
+      "cosine": 0.804,
+      "decision": "keep_separate",
+      "left_group": "topic-00354",
+      "right_group": "topic-00409"
+    },
+    {
+      "left": 178,
+      "right": 364,
+      "cosine": 0.804,
+      "decision": "keep_separate",
+      "left_group": "harry-detentions-marauders",
+      "right_group": "dudley-tea-farewell"
+    },
+    {
+      "left": 174,
+      "right": 325,
+      "cosine": 0.804,
+      "decision": "keep_separate",
+      "left_group": "topic-00174",
+      "right_group": "topic-00325"
+    },
+    {
+      "left": 152,
+      "right": 575,
+      "cosine": 0.804,
+      "decision": "keep_separate",
+      "left_group": "topic-00152",
+      "right_group": "topic-00575"
+    },
+    {
+      "left": 22,
+      "right": 244,
+      "cosine": 0.804,
+      "decision": "keep_separate",
+      "left_group": "topic-00022",
+      "right_group": "topic-00244"
+    },
+    {
+      "left": 591,
+      "right": 617,
+      "cosine": 0.803,
+      "decision": "keep_separate",
+      "left_group": "topic-00591",
+      "right_group": "kreacher-locket"
+    },
+    {
+      "left": 575,
+      "right": 576,
+      "cosine": 0.803,
+      "decision": "keep_separate",
+      "left_group": "topic-00575",
+      "right_group": "sirius-mirror"
+    },
+    {
+      "left": 455,
+      "right": 554,
+      "cosine": 0.803,
+      "decision": "keep_separate",
+      "left_group": "topic-00455",
+      "right_group": "topic-00554"
+    },
+    {
+      "left": 437,
+      "right": 455,
+      "cosine": 0.803,
+      "decision": "keep_separate",
+      "left_group": "topic-00437",
+      "right_group": "topic-00455"
+    },
+    {
+      "left": 244,
+      "right": 455,
+      "cosine": 0.803,
+      "decision": "keep_separate",
+      "left_group": "topic-00244",
+      "right_group": "topic-00455"
+    },
+    {
+      "left": 173,
+      "right": 576,
+      "cosine": 0.803,
+      "decision": "keep_separate",
+      "left_group": "harry-dudley-afterwar",
+      "right_group": "sirius-mirror"
+    },
+    {
+      "left": 163,
+      "right": 542,
+      "cosine": 0.803,
+      "decision": "keep_separate",
+      "left_group": "sirius-mirror",
+      "right_group": "luna-harry-escape"
+    },
+    {
+      "left": 163,
+      "right": 325,
+      "cosine": 0.803,
+      "decision": "keep_separate",
+      "left_group": "sirius-mirror",
+      "right_group": "topic-00325"
+    },
+    {
+      "left": 121,
+      "right": 602,
+      "cosine": 0.803,
+      "decision": "keep_separate",
+      "left_group": "sirius-fatal-vision",
+      "right_group": "topic-00602"
+    },
+    {
+      "left": 121,
+      "right": 152,
+      "cosine": 0.803,
+      "decision": "keep_separate",
+      "left_group": "sirius-fatal-vision",
+      "right_group": "topic-00152"
+    },
+    {
+      "left": 613,
+      "right": 617,
+      "cosine": 0.802,
+      "decision": "keep_separate",
+      "left_group": "topic-00613",
+      "right_group": "kreacher-locket"
+    },
+    {
+      "left": 121,
+      "right": 554,
+      "cosine": 0.802,
+      "decision": "keep_separate",
+      "left_group": "sirius-fatal-vision",
+      "right_group": "topic-00554"
+    },
+    {
+      "left": 118,
+      "right": 150,
+      "cosine": 0.802,
+      "decision": "keep_separate",
+      "left_group": "topic-00118",
+      "right_group": "topic-00150"
+    },
+    {
+      "left": 7,
+      "right": 8,
+      "cosine": 0.802,
+      "decision": "keep_separate",
+      "left_group": "topic-00007",
+      "right_group": "topic-00008"
+    },
+    {
+      "left": 198,
+      "right": 361,
+      "cosine": 0.801,
+      "decision": "keep_separate",
+      "left_group": "harry-letter-address",
+      "right_group": "topic-00361"
+    },
+    {
+      "left": 503,
+      "right": 602,
+      "cosine": 0.8,
+      "decision": "keep_separate",
+      "left_group": "topic-00503",
+      "right_group": "topic-00602"
+    },
+    {
+      "left": 244,
+      "right": 364,
+      "cosine": 0.8,
+      "decision": "keep_separate",
+      "left_group": "topic-00244",
+      "right_group": "dudley-tea-farewell"
+    },
+    {
+      "left": 13,
+      "right": 19,
+      "cosine": 0.8,
+      "decision": "keep_separate",
+      "left_group": "topic-00013",
+      "right_group": "topic-00019"
+    },
+    {
+      "left": 576,
+      "right": 617,
+      "cosine": 0.799,
+      "decision": "keep_separate",
+      "left_group": "sirius-mirror",
+      "right_group": "kreacher-locket"
+    },
+    {
+      "left": 472,
+      "right": 576,
+      "cosine": 0.799,
+      "decision": "keep_separate",
+      "left_group": "topic-00472",
+      "right_group": "sirius-mirror"
+    },
+    {
+      "left": 121,
+      "right": 617,
+      "cosine": 0.799,
+      "decision": "keep_separate",
+      "left_group": "sirius-fatal-vision",
+      "right_group": "kreacher-locket"
+    },
+    {
+      "left": 77,
+      "right": 280,
+      "cosine": 0.799,
+      "decision": "keep_separate",
+      "left_group": "topic-00077",
+      "right_group": "topic-00280"
+    },
+    {
+      "left": 364,
+      "right": 455,
+      "cosine": 0.798,
+      "decision": "keep_separate",
+      "left_group": "dudley-tea-farewell",
+      "right_group": "topic-00455"
+    },
+    {
+      "left": 178,
+      "right": 613,
+      "cosine": 0.798,
+      "decision": "keep_separate",
+      "left_group": "harry-detentions-marauders",
+      "right_group": "topic-00613"
+    },
+    {
+      "left": 178,
+      "right": 354,
+      "cosine": 0.798,
+      "decision": "keep_separate",
+      "left_group": "harry-detentions-marauders",
+      "right_group": "topic-00354"
+    },
+    {
+      "left": 174,
+      "right": 244,
+      "cosine": 0.798,
+      "decision": "keep_separate",
+      "left_group": "topic-00174",
+      "right_group": "topic-00244"
+    },
+    {
+      "left": 364,
+      "right": 591,
+      "cosine": 0.797,
+      "decision": "keep_separate",
+      "left_group": "dudley-tea-farewell",
+      "right_group": "topic-00591"
+    },
+    {
+      "left": 220,
+      "right": 554,
+      "cosine": 0.797,
+      "decision": "keep_separate",
+      "left_group": "topic-00220",
+      "right_group": "topic-00554"
+    },
+    {
+      "left": 184,
+      "right": 244,
+      "cosine": 0.797,
+      "decision": "keep_separate",
+      "left_group": "topic-00184",
+      "right_group": "topic-00244"
+    },
+    {
+      "left": 163,
+      "right": 166,
+      "cosine": 0.797,
+      "decision": "keep_separate",
+      "left_group": "sirius-mirror",
+      "right_group": "topic-00166"
+    },
+    {
+      "left": 148,
+      "right": 173,
+      "cosine": 0.797,
+      "decision": "keep_separate",
+      "left_group": "dumbledore-mirror-socks",
+      "right_group": "harry-dudley-afterwar"
+    },
+    {
+      "left": 33,
+      "right": 61,
+      "cosine": 0.797,
+      "decision": "same_episode",
+      "left_group": "ron-film-character",
+      "right_group": "ron-film-character"
+    },
+    {
+      "left": 602,
+      "right": 613,
+      "cosine": 0.796,
+      "decision": "keep_separate",
+      "left_group": "topic-00602",
+      "right_group": "topic-00613"
+    },
+    {
+      "left": 596,
+      "right": 617,
+      "cosine": 0.796,
+      "decision": "keep_separate",
+      "left_group": "dudley-tea-farewell",
+      "right_group": "kreacher-locket"
+    },
+    {
+      "left": 591,
+      "right": 613,
+      "cosine": 0.796,
+      "decision": "keep_separate",
+      "left_group": "topic-00591",
+      "right_group": "topic-00613"
+    },
+    {
+      "left": 576,
+      "right": 602,
+      "cosine": 0.796,
+      "decision": "keep_separate",
+      "left_group": "sirius-mirror",
+      "right_group": "topic-00602"
+    },
+    {
+      "left": 503,
+      "right": 596,
+      "cosine": 0.796,
+      "decision": "keep_separate",
+      "left_group": "topic-00503",
+      "right_group": "dudley-tea-farewell"
+    },
+    {
+      "left": 244,
+      "right": 613,
+      "cosine": 0.796,
+      "decision": "keep_separate",
+      "left_group": "topic-00244",
+      "right_group": "topic-00613"
+    },
+    {
+      "left": 178,
+      "right": 325,
+      "cosine": 0.796,
+      "decision": "keep_separate",
+      "left_group": "harry-detentions-marauders",
+      "right_group": "topic-00325"
+    },
+    {
+      "left": 121,
+      "right": 409,
+      "cosine": 0.796,
+      "decision": "keep_separate",
+      "left_group": "sirius-fatal-vision",
+      "right_group": "topic-00409"
+    },
+    {
+      "left": 318,
+      "right": 325,
+      "cosine": 0.795,
+      "decision": "keep_separate",
+      "left_group": "topic-00318",
+      "right_group": "topic-00325"
+    },
+    {
+      "left": 178,
+      "right": 576,
+      "cosine": 0.795,
+      "decision": "keep_separate",
+      "left_group": "harry-detentions-marauders",
+      "right_group": "sirius-mirror"
+    },
+    {
+      "left": 173,
+      "right": 460,
+      "cosine": 0.795,
+      "decision": "keep_separate",
+      "left_group": "harry-dudley-afterwar",
+      "right_group": "topic-00460"
+    },
+    {
+      "left": 143,
+      "right": 407,
+      "cosine": 0.795,
+      "decision": "keep_separate",
+      "left_group": "topic-00143",
+      "right_group": "topic-00407"
+    },
+    {
+      "left": 121,
+      "right": 249,
+      "cosine": 0.795,
+      "decision": "keep_separate",
+      "left_group": "sirius-fatal-vision",
+      "right_group": "topic-00249"
+    },
+    {
+      "left": 121,
+      "right": 220,
+      "cosine": 0.795,
+      "decision": "keep_separate",
+      "left_group": "sirius-fatal-vision",
+      "right_group": "topic-00220"
+    },
+    {
+      "left": 31,
+      "right": 223,
+      "cosine": 0.795,
+      "decision": "same_episode",
+      "left_group": "dramione-appeal",
+      "right_group": "dramione-appeal"
+    },
+    {
+      "left": 22,
+      "right": 617,
+      "cosine": 0.795,
+      "decision": "keep_separate",
+      "left_group": "topic-00022",
+      "right_group": "kreacher-locket"
+    },
+    {
+      "left": 409,
+      "right": 591,
+      "cosine": 0.794,
+      "decision": "keep_separate",
+      "left_group": "topic-00409",
+      "right_group": "topic-00591"
+    },
+    {
+      "left": 318,
+      "right": 602,
+      "cosine": 0.794,
+      "decision": "keep_separate",
+      "left_group": "topic-00318",
+      "right_group": "topic-00602"
+    },
+    {
+      "left": 313,
+      "right": 316,
+      "cosine": 0.794,
+      "decision": "keep_separate",
+      "left_group": "topic-00313",
+      "right_group": "draco-wallpaper"
+    },
+    {
+      "left": 313,
+      "right": 315,
+      "cosine": 0.794,
+      "decision": "keep_separate",
+      "left_group": "topic-00313",
+      "right_group": "draco-wallpaper"
+    },
+    {
+      "left": 379,
+      "right": 393,
+      "cosine": 0.793,
+      "decision": "keep_separate",
+      "left_group": "topic-00379",
+      "right_group": "topic-00393"
+    },
+    {
+      "left": 364,
+      "right": 576,
+      "cosine": 0.793,
+      "decision": "keep_separate",
+      "left_group": "dudley-tea-farewell",
+      "right_group": "sirius-mirror"
+    },
+    {
+      "left": 354,
+      "right": 364,
+      "cosine": 0.793,
+      "decision": "keep_separate",
+      "left_group": "topic-00354",
+      "right_group": "dudley-tea-farewell"
+    },
+    {
+      "left": 286,
+      "right": 360,
+      "cosine": 0.793,
+      "decision": "keep_separate",
+      "left_group": "topic-00286",
+      "right_group": "topic-00360"
+    },
+    {
+      "left": 220,
+      "right": 576,
+      "cosine": 0.793,
+      "decision": "keep_separate",
+      "left_group": "topic-00220",
+      "right_group": "sirius-mirror"
+    },
+    {
+      "left": 173,
+      "right": 554,
+      "cosine": 0.793,
+      "decision": "keep_separate",
+      "left_group": "harry-dudley-afterwar",
+      "right_group": "topic-00554"
+    },
+    {
+      "left": 156,
+      "right": 472,
+      "cosine": 0.793,
+      "decision": "keep_separate",
+      "left_group": "harry-first-broom",
+      "right_group": "topic-00472"
+    },
+    {
+      "left": 156,
+      "right": 173,
+      "cosine": 0.793,
+      "decision": "keep_separate",
+      "left_group": "harry-first-broom",
+      "right_group": "harry-dudley-afterwar"
+    },
+    {
+      "left": 150,
+      "right": 178,
+      "cosine": 0.793,
+      "decision": "keep_separate",
+      "left_group": "topic-00150",
+      "right_group": "harry-detentions-marauders"
+    },
+    {
+      "left": 455,
+      "right": 613,
+      "cosine": 0.792,
+      "decision": "keep_separate",
+      "left_group": "topic-00455",
+      "right_group": "topic-00613"
+    },
+    {
+      "left": 369,
+      "right": 393,
+      "cosine": 0.792,
+      "decision": "keep_separate",
+      "left_group": "topic-00369",
+      "right_group": "topic-00393"
+    },
+    {
+      "left": 360,
+      "right": 591,
+      "cosine": 0.792,
+      "decision": "keep_separate",
+      "left_group": "topic-00360",
+      "right_group": "topic-00591"
+    },
+    {
+      "left": 178,
+      "right": 244,
+      "cosine": 0.792,
+      "decision": "keep_separate",
+      "left_group": "harry-detentions-marauders",
+      "right_group": "topic-00244"
+    },
+    {
+      "left": 65,
+      "right": 229,
+      "cosine": 0.792,
+      "decision": "same_episode",
+      "left_group": "umbridge-dementors",
+      "right_group": "umbridge-dementors"
+    },
+    {
+      "left": 409,
+      "right": 596,
+      "cosine": 0.791,
+      "decision": "keep_separate",
+      "left_group": "topic-00409",
+      "right_group": "dudley-tea-farewell"
+    },
+    {
+      "left": 285,
+      "right": 602,
+      "cosine": 0.791,
+      "decision": "keep_separate",
+      "left_group": "molly-fabian-watch",
+      "right_group": "topic-00602"
+    },
+    {
+      "left": 244,
+      "right": 591,
+      "cosine": 0.791,
+      "decision": "keep_separate",
+      "left_group": "topic-00244",
+      "right_group": "topic-00591"
+    },
+    {
+      "left": 173,
+      "right": 591,
+      "cosine": 0.791,
+      "decision": "keep_separate",
+      "left_group": "harry-dudley-afterwar",
+      "right_group": "topic-00591"
+    },
+    {
+      "left": 173,
+      "right": 472,
+      "cosine": 0.791,
+      "decision": "keep_separate",
+      "left_group": "harry-dudley-afterwar",
+      "right_group": "topic-00472"
+    },
+    {
+      "left": 121,
+      "right": 575,
+      "cosine": 0.791,
+      "decision": "keep_separate",
+      "left_group": "sirius-fatal-vision",
+      "right_group": "topic-00575"
+    },
+    {
+      "left": 121,
+      "right": 222,
+      "cosine": 0.791,
+      "decision": "keep_separate",
+      "left_group": "sirius-fatal-vision",
+      "right_group": "topic-00222"
+    },
+    {
+      "left": 610,
+      "right": 613,
+      "cosine": 0.79,
+      "decision": "keep_separate",
+      "left_group": "topic-00610",
+      "right_group": "topic-00613"
+    },
+    {
+      "left": 360,
+      "right": 613,
+      "cosine": 0.79,
+      "decision": "keep_separate",
+      "left_group": "topic-00360",
+      "right_group": "topic-00613"
+    },
+    {
+      "left": 178,
+      "right": 409,
+      "cosine": 0.79,
+      "decision": "keep_separate",
+      "left_group": "harry-detentions-marauders",
+      "right_group": "topic-00409"
+    },
+    {
+      "left": 174,
+      "right": 364,
+      "cosine": 0.79,
+      "decision": "keep_separate",
+      "left_group": "topic-00174",
+      "right_group": "dudley-tea-farewell"
+    },
+    {
+      "left": 172,
+      "right": 331,
+      "cosine": 0.79,
+      "decision": "same_episode",
+      "left_group": "neville-cruciatus-lesson",
+      "right_group": "neville-cruciatus-lesson"
+    },
+    {
+      "left": 163,
+      "right": 280,
+      "cosine": 0.79,
+      "decision": "keep_separate",
+      "left_group": "sirius-mirror",
+      "right_group": "topic-00280"
+    },
+    {
+      "left": 150,
+      "right": 184,
+      "cosine": 0.79,
+      "decision": "keep_separate",
+      "left_group": "topic-00150",
+      "right_group": "topic-00184"
+    },
+    {
+      "left": 576,
+      "right": 613,
+      "cosine": 0.789,
+      "decision": "keep_separate",
+      "left_group": "sirius-mirror",
+      "right_group": "topic-00613"
+    },
+    {
+      "left": 503,
+      "right": 576,
+      "cosine": 0.789,
+      "decision": "keep_separate",
+      "left_group": "topic-00503",
+      "right_group": "sirius-mirror"
+    },
+    {
+      "left": 472,
+      "right": 602,
+      "cosine": 0.789,
+      "decision": "keep_separate",
+      "left_group": "topic-00472",
+      "right_group": "topic-00602"
+    },
+    {
+      "left": 360,
+      "right": 375,
+      "cosine": 0.789,
+      "decision": "keep_separate",
+      "left_group": "topic-00360",
+      "right_group": "crouch-teaches"
+    },
+    {
+      "left": 280,
+      "right": 600,
+      "cosine": 0.789,
+      "decision": "keep_separate",
+      "left_group": "topic-00280",
+      "right_group": "twins-shop-prize"
+    },
+    {
+      "left": 220,
+      "right": 458,
+      "cosine": 0.789,
+      "decision": "keep_separate",
+      "left_group": "topic-00220",
+      "right_group": "elder-wand-allegiance"
+    },
+    {
+      "left": 178,
+      "right": 215,
+      "cosine": 0.789,
+      "decision": "keep_separate",
+      "left_group": "harry-detentions-marauders",
+      "right_group": "topic-00215"
+    },
+    {
+      "left": 173,
+      "right": 602,
+      "cosine": 0.789,
+      "decision": "keep_separate",
+      "left_group": "harry-dudley-afterwar",
+      "right_group": "topic-00602"
+    },
+    {
+      "left": 457,
+      "right": 596,
+      "cosine": 0.788,
+      "decision": "keep_separate",
+      "left_group": "topic-00457",
+      "right_group": "dudley-tea-farewell"
+    },
+    {
+      "left": 360,
+      "right": 554,
+      "cosine": 0.788,
+      "decision": "keep_separate",
+      "left_group": "topic-00360",
+      "right_group": "topic-00554"
+    },
+    {
+      "left": 220,
+      "right": 409,
+      "cosine": 0.788,
+      "decision": "keep_separate",
+      "left_group": "topic-00220",
+      "right_group": "topic-00409"
+    },
+    {
+      "left": 150,
+      "right": 244,
+      "cosine": 0.788,
+      "decision": "keep_separate",
+      "left_group": "topic-00150",
+      "right_group": "topic-00244"
+    },
+    {
+      "left": 112,
+      "right": 584,
+      "cosine": 0.788,
+      "decision": "same_episode",
+      "left_group": "molly-boggart",
+      "right_group": "molly-boggart"
+    },
+    {
+      "left": 318,
+      "right": 472,
+      "cosine": 0.787,
+      "decision": "keep_separate",
+      "left_group": "topic-00318",
+      "right_group": "topic-00472"
+    },
+    {
+      "left": 472,
+      "right": 503,
+      "cosine": 0.786,
+      "decision": "keep_separate",
+      "left_group": "topic-00472",
+      "right_group": "topic-00503"
+    },
+    {
+      "left": 220,
+      "right": 596,
+      "cosine": 0.786,
+      "decision": "keep_separate",
+      "left_group": "topic-00220",
+      "right_group": "dudley-tea-farewell"
+    },
+    {
+      "left": 220,
+      "right": 354,
+      "cosine": 0.786,
+      "decision": "keep_separate",
+      "left_group": "topic-00220",
+      "right_group": "topic-00354"
+    },
+    {
+      "left": 150,
+      "right": 364,
+      "cosine": 0.786,
+      "decision": "keep_separate",
+      "left_group": "topic-00150",
+      "right_group": "dudley-tea-farewell"
+    },
+    {
+      "left": 118,
+      "right": 252,
+      "cosine": 0.786,
+      "decision": "keep_separate",
+      "left_group": "topic-00118",
+      "right_group": "topic-00252"
+    },
+    {
+      "left": 542,
+      "right": 602,
+      "cosine": 0.785,
+      "decision": "keep_separate",
+      "left_group": "luna-harry-escape",
+      "right_group": "topic-00602"
+    },
+    {
+      "left": 354,
+      "right": 596,
+      "cosine": 0.785,
+      "decision": "keep_separate",
+      "left_group": "topic-00354",
+      "right_group": "dudley-tea-farewell"
+    },
+    {
+      "left": 354,
+      "right": 534,
+      "cosine": 0.785,
+      "decision": "keep_separate",
+      "left_group": "topic-00354",
+      "right_group": "topic-00534"
+    },
+    {
+      "left": 221,
+      "right": 409,
+      "cosine": 0.785,
+      "decision": "keep_separate",
+      "left_group": "topic-00221",
+      "right_group": "topic-00409"
+    },
+    {
+      "left": 178,
+      "right": 455,
+      "cosine": 0.785,
+      "decision": "keep_separate",
+      "left_group": "harry-detentions-marauders",
+      "right_group": "topic-00455"
+    },
+    {
+      "left": 174,
+      "right": 178,
+      "cosine": 0.785,
+      "decision": "keep_separate",
+      "left_group": "topic-00174",
+      "right_group": "harry-detentions-marauders"
+    },
+    {
+      "left": 118,
+      "right": 375,
+      "cosine": 0.785,
+      "decision": "keep_separate",
+      "left_group": "topic-00118",
+      "right_group": "crouch-teaches"
+    },
+    {
+      "left": 22,
+      "right": 318,
+      "cosine": 0.785,
+      "decision": "keep_separate",
+      "left_group": "topic-00022",
+      "right_group": "topic-00318"
+    },
+    {
+      "left": 184,
+      "right": 364,
+      "cosine": 0.784,
+      "decision": "keep_separate",
+      "left_group": "topic-00184",
+      "right_group": "dudley-tea-farewell"
+    },
+    {
+      "left": 152,
+      "right": 178,
+      "cosine": 0.784,
+      "decision": "keep_separate",
+      "left_group": "topic-00152",
+      "right_group": "harry-detentions-marauders"
+    },
+    {
+      "left": 121,
+      "right": 472,
+      "cosine": 0.784,
+      "decision": "keep_separate",
+      "left_group": "sirius-fatal-vision",
+      "right_group": "topic-00472"
+    },
+    {
+      "left": 33,
+      "right": 184,
+      "cosine": 0.784,
+      "decision": "keep_separate",
+      "left_group": "ron-film-character",
+      "right_group": "topic-00184"
+    },
+    {
+      "left": 26,
+      "right": 251,
+      "cosine": 0.784,
+      "decision": "keep_separate",
+      "left_group": "topic-00026",
+      "right_group": "ron-locket-departure"
+    },
+    {
+      "left": 26,
+      "right": 61,
+      "cosine": 0.784,
+      "decision": "keep_separate",
+      "left_group": "topic-00026",
+      "right_group": "ron-film-character"
+    },
+    {
+      "left": 22,
+      "right": 554,
+      "cosine": 0.784,
+      "decision": "keep_separate",
+      "left_group": "topic-00022",
+      "right_group": "topic-00554"
+    },
+    {
+      "left": 22,
+      "right": 184,
+      "cosine": 0.784,
+      "decision": "keep_separate",
+      "left_group": "topic-00022",
+      "right_group": "topic-00184"
+    },
+    {
+      "left": 442,
+      "right": 530,
+      "cosine": 0.783,
+      "decision": "keep_separate",
+      "left_group": "topic-00442",
+      "right_group": "topic-00530"
+    },
+    {
+      "left": 354,
+      "right": 602,
+      "cosine": 0.783,
+      "decision": "keep_separate",
+      "left_group": "topic-00354",
+      "right_group": "topic-00602"
+    },
+    {
+      "left": 215,
+      "right": 244,
+      "cosine": 0.783,
+      "decision": "keep_separate",
+      "left_group": "topic-00215",
+      "right_group": "topic-00244"
+    },
+    {
+      "left": 178,
+      "right": 318,
+      "cosine": 0.783,
+      "decision": "keep_separate",
+      "left_group": "harry-detentions-marauders",
+      "right_group": "topic-00318"
+    },
+    {
+      "left": 163,
+      "right": 184,
+      "cosine": 0.783,
+      "decision": "keep_separate",
+      "left_group": "sirius-mirror",
+      "right_group": "topic-00184"
+    },
+    {
+      "left": 120,
+      "right": 183,
+      "cosine": 0.783,
+      "decision": "keep_separate",
+      "left_group": "topic-00120",
+      "right_group": "topic-00183"
+    },
+    {
+      "left": 118,
+      "right": 610,
+      "cosine": 0.783,
+      "decision": "keep_separate",
+      "left_group": "topic-00118",
+      "right_group": "topic-00610"
+    },
+    {
+      "left": 602,
+      "right": 610,
+      "cosine": 0.782,
+      "decision": "keep_separate",
+      "left_group": "topic-00602",
+      "right_group": "topic-00610"
+    },
+    {
+      "left": 455,
+      "right": 576,
+      "cosine": 0.782,
+      "decision": "keep_separate",
+      "left_group": "topic-00455",
+      "right_group": "sirius-mirror"
+    },
+    {
+      "left": 318,
+      "right": 437,
+      "cosine": 0.782,
+      "decision": "keep_separate",
+      "left_group": "topic-00318",
+      "right_group": "topic-00437"
+    },
+    {
+      "left": 178,
+      "right": 596,
+      "cosine": 0.782,
+      "decision": "keep_separate",
+      "left_group": "harry-detentions-marauders",
+      "right_group": "dudley-tea-farewell"
+    },
+    {
+      "left": 178,
+      "right": 375,
+      "cosine": 0.782,
+      "decision": "keep_separate",
+      "left_group": "harry-detentions-marauders",
+      "right_group": "crouch-teaches"
+    },
+    {
+      "left": 173,
+      "right": 617,
+      "cosine": 0.782,
+      "decision": "keep_separate",
+      "left_group": "harry-dudley-afterwar",
+      "right_group": "kreacher-locket"
+    },
+    {
+      "left": 163,
+      "right": 213,
+      "cosine": 0.782,
+      "decision": "keep_separate",
+      "left_group": "sirius-mirror",
+      "right_group": "topic-00213"
+    },
+    {
+      "left": 150,
+      "right": 222,
+      "cosine": 0.782,
+      "decision": "keep_separate",
+      "left_group": "topic-00150",
+      "right_group": "topic-00222"
+    },
+    {
+      "left": 42,
+      "right": 607,
+      "cosine": 0.782,
+      "decision": "keep_separate",
+      "left_group": "topic-00042",
+      "right_group": "topic-00607"
+    },
+    {
+      "left": 33,
+      "right": 251,
+      "cosine": 0.782,
+      "decision": "keep_separate",
+      "left_group": "ron-film-character",
+      "right_group": "ron-locket-departure"
+    },
+    {
+      "left": 591,
+      "right": 602,
+      "cosine": 0.781,
+      "decision": "keep_separate",
+      "left_group": "topic-00591",
+      "right_group": "topic-00602"
+    },
+    {
+      "left": 437,
+      "right": 602,
+      "cosine": 0.781,
+      "decision": "keep_separate",
+      "left_group": "topic-00437",
+      "right_group": "topic-00602"
+    },
+    {
+      "left": 409,
+      "right": 503,
+      "cosine": 0.781,
+      "decision": "keep_separate",
+      "left_group": "topic-00409",
+      "right_group": "topic-00503"
+    },
+    {
+      "left": 378,
+      "right": 614,
+      "cosine": 0.781,
+      "decision": "same_episode",
+      "left_group": "dobby-salary",
+      "right_group": "dobby-salary"
+    },
+    {
+      "left": 364,
+      "right": 503,
+      "cosine": 0.781,
+      "decision": "keep_separate",
+      "left_group": "dudley-tea-farewell",
+      "right_group": "topic-00503"
+    },
+    {
+      "left": 364,
+      "right": 472,
+      "cosine": 0.781,
+      "decision": "keep_separate",
+      "left_group": "dudley-tea-farewell",
+      "right_group": "topic-00472"
+    },
+    {
+      "left": 280,
+      "right": 409,
+      "cosine": 0.781,
+      "decision": "keep_separate",
+      "left_group": "topic-00280",
+      "right_group": "topic-00409"
+    },
+    {
+      "left": 239,
+      "right": 409,
+      "cosine": 0.781,
+      "decision": "keep_separate",
+      "left_group": "topic-00239",
+      "right_group": "topic-00409"
+    },
+    {
+      "left": 222,
+      "right": 286,
+      "cosine": 0.781,
+      "decision": "keep_separate",
+      "left_group": "topic-00222",
+      "right_group": "topic-00286"
+    },
+    {
+      "left": 220,
+      "right": 455,
+      "cosine": 0.781,
+      "decision": "keep_separate",
+      "left_group": "topic-00220",
+      "right_group": "topic-00455"
+    },
+    {
+      "left": 215,
+      "right": 610,
+      "cosine": 0.781,
+      "decision": "keep_separate",
+      "left_group": "topic-00215",
+      "right_group": "topic-00610"
+    },
+    {
+      "left": 184,
+      "right": 455,
+      "cosine": 0.781,
+      "decision": "keep_separate",
+      "left_group": "topic-00184",
+      "right_group": "topic-00455"
+    },
+    {
+      "left": 178,
+      "right": 617,
+      "cosine": 0.781,
+      "decision": "keep_separate",
+      "left_group": "harry-detentions-marauders",
+      "right_group": "kreacher-locket"
+    },
+    {
+      "left": 174,
+      "right": 387,
+      "cosine": 0.781,
+      "decision": "keep_separate",
+      "left_group": "topic-00174",
+      "right_group": "bathilda-nagini"
+    },
+    {
+      "left": 163,
+      "right": 409,
+      "cosine": 0.781,
+      "decision": "keep_separate",
+      "left_group": "sirius-mirror",
+      "right_group": "topic-00409"
+    },
+    {
+      "left": 150,
+      "right": 163,
+      "cosine": 0.781,
+      "decision": "keep_separate",
+      "left_group": "topic-00150",
+      "right_group": "sirius-mirror"
+    },
+    {
+      "left": 121,
+      "right": 251,
+      "cosine": 0.781,
+      "decision": "keep_separate",
+      "left_group": "sirius-fatal-vision",
+      "right_group": "ron-locket-departure"
+    },
+    {
+      "left": 105,
+      "right": 270,
+      "cosine": 0.781,
+      "decision": "keep_separate",
+      "left_group": "topic-00105",
+      "right_group": "topic-00270"
+    },
+    {
+      "left": 25,
+      "right": 598,
+      "cosine": 0.781,
+      "decision": "keep_separate",
+      "left_group": "lupin-leaves-tonks",
+      "right_group": "lupin-resignation"
+    },
+    {
+      "left": 22,
+      "right": 173,
+      "cosine": 0.781,
+      "decision": "keep_separate",
+      "left_group": "topic-00022",
+      "right_group": "harry-dudley-afterwar"
+    },
+    {
+      "left": 503,
+      "right": 613,
+      "cosine": 0.78,
+      "decision": "keep_separate",
+      "left_group": "topic-00503",
+      "right_group": "topic-00613"
+    },
+    {
+      "left": 379,
+      "right": 410,
+      "cosine": 0.78,
+      "decision": "keep_separate",
+      "left_group": "topic-00379",
+      "right_group": "topic-00410"
+    },
+    {
+      "left": 244,
+      "right": 458,
+      "cosine": 0.78,
+      "decision": "keep_separate",
+      "left_group": "topic-00244",
+      "right_group": "elder-wand-allegiance"
+    },
+    {
+      "left": 163,
+      "right": 613,
+      "cosine": 0.78,
+      "decision": "keep_separate",
+      "left_group": "sirius-mirror",
+      "right_group": "topic-00613"
+    },
+    {
+      "left": 121,
+      "right": 215,
+      "cosine": 0.78,
+      "decision": "keep_separate",
+      "left_group": "sirius-fatal-vision",
+      "right_group": "topic-00215"
+    },
+    {
+      "left": 107,
+      "right": 427,
+      "cosine": 0.78,
+      "decision": "same_episode",
+      "left_group": "harry-luna-alternative",
+      "right_group": "harry-luna-alternative"
+    }
+  ]
+}

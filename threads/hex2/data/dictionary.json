@@ -1,0 +1,698 @@
+[
+  {
+    "category": "characters",
+    "code": "ALB",
+    "label": "Дамблдор",
+    "aliases": []
+  },
+  {
+    "category": "characters",
+    "code": "BEL",
+    "label": "Беллатриса",
+    "aliases": []
+  },
+  {
+    "category": "characters",
+    "code": "BIL",
+    "label": "Билл",
+    "aliases": []
+  },
+  {
+    "category": "characters",
+    "code": "BIN",
+    "label": "Биннс",
+    "aliases": []
+  },
+  {
+    "category": "characters",
+    "code": "DOB",
+    "label": "Добби",
+    "aliases": []
+  },
+  {
+    "category": "characters",
+    "code": "DRA",
+    "label": "Драко",
+    "aliases": []
+  },
+  {
+    "category": "characters",
+    "code": "FEL",
+    "label": "Том Фелтон",
+    "aliases": []
+  },
+  {
+    "category": "characters",
+    "code": "FLE",
+    "label": "Флёр",
+    "aliases": []
+  },
+  {
+    "category": "characters",
+    "code": "FRE",
+    "label": "Фред",
+    "aliases": []
+  },
+  {
+    "category": "characters",
+    "code": "GEO",
+    "label": "Джордж",
+    "aliases": []
+  },
+  {
+    "category": "characters",
+    "code": "GIN",
+    "label": "Джинни",
+    "aliases": []
+  },
+  {
+    "category": "characters",
+    "code": "HAG",
+    "label": "Хагрид",
+    "aliases": []
+  },
+  {
+    "category": "characters",
+    "code": "HAR",
+    "label": "Гарри",
+    "aliases": []
+  },
+  {
+    "category": "characters",
+    "code": "HER",
+    "label": "Гермиона",
+    "aliases": []
+  },
+  {
+    "category": "characters",
+    "code": "JAM",
+    "label": "Джеймс",
+    "aliases": []
+  },
+  {
+    "category": "characters",
+    "code": "KRE",
+    "label": "Кикимер",
+    "aliases": []
+  },
+  {
+    "category": "characters",
+    "code": "LIL",
+    "label": "Лили",
+    "aliases": []
+  },
+  {
+    "category": "characters",
+    "code": "LOC",
+    "label": "Локонс",
+    "aliases": []
+  },
+  {
+    "category": "characters",
+    "code": "LUN",
+    "label": "Полумна",
+    "aliases": []
+  },
+  {
+    "category": "characters",
+    "code": "MIN",
+    "label": "Макгонагалл",
+    "aliases": []
+  },
+  {
+    "category": "characters",
+    "code": "MOL",
+    "label": "Молли",
+    "aliases": []
+  },
+  {
+    "category": "characters",
+    "code": "NEV",
+    "label": "Невилл",
+    "aliases": []
+  },
+  {
+    "category": "characters",
+    "code": "NIC",
+    "label": "Почти Безголовый Ник",
+    "aliases": []
+  },
+  {
+    "category": "characters",
+    "code": "PET",
+    "label": "Петунья",
+    "aliases": []
+  },
+  {
+    "category": "characters",
+    "code": "QUI",
+    "label": "Квиррелл",
+    "aliases": []
+  },
+  {
+    "category": "characters",
+    "code": "RAD",
+    "label": "Дэниел Рэдклифф",
+    "aliases": []
+  },
+  {
+    "category": "characters",
+    "code": "REG",
+    "label": "Регулус",
+    "aliases": []
+  },
+  {
+    "category": "characters",
+    "code": "REM",
+    "label": "Люпин",
+    "aliases": []
+  },
+  {
+    "category": "characters",
+    "code": "RIC",
+    "label": "Алан Рикман",
+    "aliases": []
+  },
+  {
+    "category": "characters",
+    "code": "RIT",
+    "label": "Рита Скитер",
+    "aliases": []
+  },
+  {
+    "category": "characters",
+    "code": "RON",
+    "label": "Рон",
+    "aliases": []
+  },
+  {
+    "category": "characters",
+    "code": "SIR",
+    "label": "Сириус",
+    "aliases": []
+  },
+  {
+    "category": "characters",
+    "code": "SNP",
+    "label": "Снегг",
+    "aliases": []
+  },
+  {
+    "category": "characters",
+    "code": "TRE",
+    "label": "Трелони",
+    "aliases": []
+  },
+  {
+    "category": "characters",
+    "code": "UMR",
+    "label": "Амбридж",
+    "aliases": []
+  },
+  {
+    "category": "characters",
+    "code": "VOL",
+    "label": "Волан-де-Морт",
+    "aliases": []
+  },
+  {
+    "category": "characters",
+    "code": "WAT",
+    "label": "Эмма Уотсон",
+    "aliases": []
+  },
+  {
+    "category": "delivery",
+    "code": "BTS",
+    "label": "Закулисье",
+    "aliases": []
+  },
+  {
+    "category": "delivery",
+    "code": "DEB",
+    "label": "Дискуссия",
+    "aliases": []
+  },
+  {
+    "category": "delivery",
+    "code": "DIF",
+    "label": "Книга и фильм",
+    "aliases": []
+  },
+  {
+    "category": "delivery",
+    "code": "EMO",
+    "label": "Эмоциональная подача",
+    "aliases": []
+  },
+  {
+    "category": "delivery",
+    "code": "FCT",
+    "label": "Деталь",
+    "aliases": []
+  },
+  {
+    "category": "delivery",
+    "code": "FIC",
+    "label": "Фанфик",
+    "aliases": []
+  },
+  {
+    "category": "delivery",
+    "code": "HUM",
+    "label": "Юмор",
+    "aliases": []
+  },
+  {
+    "category": "delivery",
+    "code": "MEME",
+    "label": "Мем",
+    "aliases": []
+  },
+  {
+    "category": "delivery",
+    "code": "NOS",
+    "label": "Ностальгия",
+    "aliases": []
+  },
+  {
+    "category": "delivery",
+    "code": "THR",
+    "label": "Теория",
+    "aliases": []
+  },
+  {
+    "category": "delivery",
+    "code": "XOV",
+    "label": "Кроссовер",
+    "aliases": []
+  },
+  {
+    "category": "direction",
+    "code": "BOOK",
+    "label": "Литература",
+    "aliases": []
+  },
+  {
+    "category": "direction",
+    "code": "CAT",
+    "label": "Авторский кот",
+    "aliases": []
+  },
+  {
+    "category": "format",
+    "code": "CAR",
+    "label": "Карусель",
+    "aliases": []
+  },
+  {
+    "category": "format",
+    "code": "IMG",
+    "label": "Изображение",
+    "aliases": []
+  },
+  {
+    "category": "format",
+    "code": "TXT",
+    "label": "Текст",
+    "aliases": []
+  },
+  {
+    "category": "format",
+    "code": "VID",
+    "label": "Видео",
+    "aliases": []
+  },
+  {
+    "category": "objects",
+    "code": "ALB",
+    "label": "Фотоальбом",
+    "aliases": []
+  },
+  {
+    "category": "objects",
+    "code": "ANI",
+    "label": "Анимагия",
+    "aliases": []
+  },
+  {
+    "category": "objects",
+    "code": "ART",
+    "label": "Иллюстрация",
+    "aliases": []
+  },
+  {
+    "category": "objects",
+    "code": "BOG",
+    "label": "Боггарт",
+    "aliases": []
+  },
+  {
+    "category": "objects",
+    "code": "CLK",
+    "label": "Часы",
+    "aliases": []
+  },
+  {
+    "category": "objects",
+    "code": "CRU",
+    "label": "Круциатус",
+    "aliases": []
+  },
+  {
+    "category": "objects",
+    "code": "DRG",
+    "label": "Дракон",
+    "aliases": []
+  },
+  {
+    "category": "objects",
+    "code": "ELF",
+    "label": "Домовик",
+    "aliases": []
+  },
+  {
+    "category": "objects",
+    "code": "HAT",
+    "label": "Распределяющая шляпа",
+    "aliases": []
+  },
+  {
+    "category": "objects",
+    "code": "HLL",
+    "label": "Дары Смерти",
+    "aliases": []
+  },
+  {
+    "category": "objects",
+    "code": "HRX",
+    "label": "Крестраж",
+    "aliases": []
+  },
+  {
+    "category": "objects",
+    "code": "INV",
+    "label": "Мантия-невидимка",
+    "aliases": []
+  },
+  {
+    "category": "objects",
+    "code": "LCK",
+    "label": "Медальон",
+    "aliases": []
+  },
+  {
+    "category": "objects",
+    "code": "LET",
+    "label": "Письмо",
+    "aliases": []
+  },
+  {
+    "category": "objects",
+    "code": "MIR",
+    "label": "Зеркало",
+    "aliases": []
+  },
+  {
+    "category": "objects",
+    "code": "OWL",
+    "label": "Сова",
+    "aliases": []
+  },
+  {
+    "category": "objects",
+    "code": "PAT",
+    "label": "Патронус",
+    "aliases": []
+  },
+  {
+    "category": "objects",
+    "code": "PHX",
+    "label": "Феникс",
+    "aliases": []
+  },
+  {
+    "category": "objects",
+    "code": "POR",
+    "label": "Портрет",
+    "aliases": []
+  },
+  {
+    "category": "objects",
+    "code": "POT",
+    "label": "Зелье",
+    "aliases": []
+  },
+  {
+    "category": "objects",
+    "code": "QUD",
+    "label": "Квиддич",
+    "aliases": []
+  },
+  {
+    "category": "objects",
+    "code": "SNT",
+    "label": "Снитч",
+    "aliases": []
+  },
+  {
+    "category": "objects",
+    "code": "SNW",
+    "label": "Снежки",
+    "aliases": []
+  },
+  {
+    "category": "objects",
+    "code": "SPL",
+    "label": "Заклинание",
+    "aliases": []
+  },
+  {
+    "category": "objects",
+    "code": "SWD",
+    "label": "Меч",
+    "aliases": []
+  },
+  {
+    "category": "objects",
+    "code": "TMT",
+    "label": "Маховик времени",
+    "aliases": []
+  },
+  {
+    "category": "objects",
+    "code": "TOR",
+    "label": "Торт",
+    "aliases": []
+  },
+  {
+    "category": "objects",
+    "code": "TRN",
+    "label": "Поезд",
+    "aliases": []
+  },
+  {
+    "category": "objects",
+    "code": "WAN",
+    "label": "Волшебная палочка",
+    "aliases": []
+  },
+  {
+    "category": "objects",
+    "code": "WLF",
+    "label": "Оборотень",
+    "aliases": []
+  },
+  {
+    "category": "places",
+    "code": "AZK",
+    "label": "Азкабан",
+    "aliases": []
+  },
+  {
+    "category": "places",
+    "code": "BUS",
+    "label": "Ночной рыцарь",
+    "aliases": []
+  },
+  {
+    "category": "places",
+    "code": "CAV",
+    "label": "Пещера",
+    "aliases": []
+  },
+  {
+    "category": "places",
+    "code": "CHM",
+    "label": "Тайная комната",
+    "aliases": []
+  },
+  {
+    "category": "places",
+    "code": "FOR",
+    "label": "Запретный лес",
+    "aliases": []
+  },
+  {
+    "category": "places",
+    "code": "GRI",
+    "label": "Гринготтс",
+    "aliases": []
+  },
+  {
+    "category": "places",
+    "code": "HAL",
+    "label": "Большой зал",
+    "aliases": []
+  },
+  {
+    "category": "places",
+    "code": "HOG",
+    "label": "Хогвартс",
+    "aliases": []
+  },
+  {
+    "category": "places",
+    "code": "LAK",
+    "label": "Озеро",
+    "aliases": []
+  },
+  {
+    "category": "places",
+    "code": "MIN",
+    "label": "Министерство",
+    "aliases": []
+  },
+  {
+    "category": "places",
+    "code": "PLT",
+    "label": "Платформа",
+    "aliases": []
+  },
+  {
+    "category": "places",
+    "code": "SLY",
+    "label": "Слизерин",
+    "aliases": []
+  },
+  {
+    "category": "themes",
+    "code": "BET",
+    "label": "Предательство",
+    "aliases": []
+  },
+  {
+    "category": "themes",
+    "code": "CHO",
+    "label": "Выбор",
+    "aliases": []
+  },
+  {
+    "category": "themes",
+    "code": "DEA",
+    "label": "Смерть",
+    "aliases": []
+  },
+  {
+    "category": "themes",
+    "code": "EDU",
+    "label": "Образование",
+    "aliases": []
+  },
+  {
+    "category": "themes",
+    "code": "FAM",
+    "label": "Семья",
+    "aliases": []
+  },
+  {
+    "category": "themes",
+    "code": "FEA",
+    "label": "Страх",
+    "aliases": []
+  },
+  {
+    "category": "themes",
+    "code": "FRE",
+    "label": "Свобода",
+    "aliases": []
+  },
+  {
+    "category": "themes",
+    "code": "FRI",
+    "label": "Дружба",
+    "aliases": []
+  },
+  {
+    "category": "themes",
+    "code": "IDN",
+    "label": "Идентичность",
+    "aliases": []
+  },
+  {
+    "category": "themes",
+    "code": "JUS",
+    "label": "Справедливость",
+    "aliases": []
+  },
+  {
+    "category": "themes",
+    "code": "LOG",
+    "label": "Логика",
+    "aliases": []
+  },
+  {
+    "category": "themes",
+    "code": "LON",
+    "label": "Одиночество",
+    "aliases": []
+  },
+  {
+    "category": "themes",
+    "code": "LOV",
+    "label": "Любовь",
+    "aliases": []
+  },
+  {
+    "category": "themes",
+    "code": "LOY",
+    "label": "Преданность",
+    "aliases": []
+  },
+  {
+    "category": "themes",
+    "code": "MEM",
+    "label": "Память",
+    "aliases": []
+  },
+  {
+    "category": "themes",
+    "code": "MOR",
+    "label": "Мораль",
+    "aliases": []
+  },
+  {
+    "category": "themes",
+    "code": "POW",
+    "label": "Власть",
+    "aliases": []
+  },
+  {
+    "category": "themes",
+    "code": "RED",
+    "label": "Искупление",
+    "aliases": []
+  },
+  {
+    "category": "themes",
+    "code": "SAC",
+    "label": "Самопожертвование",
+    "aliases": []
+  },
+  {
+    "category": "themes",
+    "code": "WRK",
+    "label": "Работа",
+    "aliases": []
+  }
+]

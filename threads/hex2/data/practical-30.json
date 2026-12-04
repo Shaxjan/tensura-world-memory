@@ -1,0 +1,990 @@
+{
+  "scope": "20 previously used plots paraphrased + 5 other-event proposals requiring fact checking + 5 explicit noncanonical experiments. Not global novelty certification.",
+  "cases": [
+    {
+      "id": 1,
+      "query": "Мать видит вместо чудовища по очереди мёртвых детей: страх Молли перед боггартом",
+      "expected_used": true,
+      "relevant_numbers": [
+        111,
+        112,
+        584
+      ],
+      "top10": [
+        112,
+        111,
+        584,
+        537,
+        605,
+        144,
+        513,
+        446,
+        36,
+        124
+      ],
+      "top3_hit": true,
+      "top10_hit": true,
+      "automatic_episode_duplicate": true,
+      "automatic_episode_numbers": [
+        111,
+        112,
+        584
+      ],
+      "result": "REC",
+      "semantic_status": "ready",
+      "candidate_alert": true,
+      "cadence_only": false,
+      "top_similarity": 0.652,
+      "ms": 2685.03
+    },
+    {
+      "id": 2,
+      "query": "Гарри не открыл подарок крёстного: как двустороннее зеркало Сириуса могло спасти жизнь",
+      "expected_used": true,
+      "relevant_numbers": [
+        163,
+        576
+      ],
+      "top10": [
+        576,
+        163,
+        121,
+        156,
+        244,
+        22,
+        325,
+        213,
+        178,
+        225
+      ],
+      "top3_hit": true,
+      "top10_hit": true,
+      "automatic_episode_duplicate": true,
+      "automatic_episode_numbers": [
+        163,
+        576
+      ],
+      "result": "REC",
+      "semantic_status": "ready",
+      "candidate_alert": true,
+      "cadence_only": false,
+      "top_similarity": 0.836,
+      "ms": 370.42
+    },
+    {
+      "id": 3,
+      "query": "Гермиона решает логическую задачу Снегга с семью бутылками вместо дуэли",
+      "expected_used": true,
+      "relevant_numbers": [
+        616
+      ],
+      "top10": [
+        616,
+        619,
+        547,
+        498,
+        409,
+        331,
+        226,
+        62,
+        272,
+        579
+      ],
+      "top3_hit": true,
+      "top10_hit": true,
+      "automatic_episode_duplicate": true,
+      "automatic_episode_numbers": [
+        616
+      ],
+      "result": "REC",
+      "semantic_status": "ready",
+      "candidate_alert": true,
+      "cadence_only": false,
+      "top_similarity": 0.712,
+      "ms": 301.32
+    },
+    {
+      "id": 4,
+      "query": "Преподаватель истории умер, а утром снова пошёл вести занятия как призрак",
+      "expected_used": true,
+      "relevant_numbers": [
+        234,
+        500,
+        548
+      ],
+      "top10": [
+        234,
+        548,
+        500,
+        105,
+        160,
+        90,
+        514,
+        436,
+        331,
+        465
+      ],
+      "top3_hit": true,
+      "top10_hit": true,
+      "automatic_episode_duplicate": true,
+      "automatic_episode_numbers": [
+        234,
+        500,
+        548
+      ],
+      "result": "REC",
+      "semantic_status": "ready",
+      "candidate_alert": true,
+      "cadence_only": false,
+      "top_similarity": 0.827,
+      "ms": 267.98
+    },
+    {
+      "id": 5,
+      "query": "Люпин просится в поход, чтобы сбежать от беременной Тонкс",
+      "expected_used": true,
+      "relevant_numbers": [
+        25,
+        70,
+        293
+      ],
+      "top10": [
+        293,
+        70,
+        25,
+        53,
+        165,
+        167,
+        598,
+        null,
+        509,
+        227
+      ],
+      "top3_hit": true,
+      "top10_hit": true,
+      "automatic_episode_duplicate": true,
+      "automatic_episode_numbers": [
+        25,
+        70,
+        293
+      ],
+      "result": "REC",
+      "semantic_status": "ready",
+      "candidate_alert": true,
+      "cadence_only": false,
+      "top_similarity": 0.558,
+      "ms": 215.45
+    },
+    {
+      "id": 6,
+      "query": "Золотые портреты друзей над кроватью Луны и слово друзья на потолке",
+      "expected_used": true,
+      "relevant_numbers": [
+        128,
+        421,
+        608
+      ],
+      "top10": [
+        421,
+        608,
+        128,
+        319,
+        281,
+        214,
+        590,
+        315,
+        null,
+        92
+      ],
+      "top3_hit": true,
+      "top10_hit": true,
+      "automatic_episode_duplicate": true,
+      "automatic_episode_numbers": [
+        128,
+        421,
+        608
+      ],
+      "result": "REC",
+      "semantic_status": "ready",
+      "candidate_alert": true,
+      "cadence_only": false,
+      "top_similarity": 0.693,
+      "ms": 229.19
+    },
+    {
+      "id": 7,
+      "query": "Мама в больнице вручает Невиллу обёртку от жвачки; он сохраняет подарок",
+      "expected_used": true,
+      "relevant_numbers": [
+        277,
+        423,
+        597
+      ],
+      "top10": [
+        423,
+        597,
+        277,
+        480,
+        269,
+        300,
+        172,
+        156,
+        331,
+        425
+      ],
+      "top3_hit": true,
+      "top10_hit": true,
+      "automatic_episode_duplicate": true,
+      "automatic_episode_numbers": [
+        277,
+        423,
+        597
+      ],
+      "result": "REC",
+      "semantic_status": "ready",
+      "candidate_alert": true,
+      "cadence_only": false,
+      "top_similarity": 0.581,
+      "ms": 249.08
+    },
+    {
+      "id": 8,
+      "query": "Фред наказал маленького Рона: плюшевый медведь стал пауком",
+      "expected_used": true,
+      "relevant_numbers": [
+        154,
+        416
+      ],
+      "top10": [
+        154,
+        416,
+        158,
+        168,
+        131,
+        601,
+        413,
+        399,
+        238,
+        null
+      ],
+      "top3_hit": true,
+      "top10_hit": true,
+      "automatic_episode_duplicate": true,
+      "automatic_episode_numbers": [
+        154,
+        416
+      ],
+      "result": "REC",
+      "semantic_status": "ready",
+      "candidate_alert": true,
+      "cadence_only": false,
+      "top_similarity": 0.861,
+      "ms": 240.66
+    },
+    {
+      "id": 9,
+      "query": "Гермиона создала монеты для Отряда по принципу Чёрной метки",
+      "expected_used": true,
+      "relevant_numbers": [
+        349,
+        494
+      ],
+      "top10": [
+        494,
+        349,
+        265,
+        616,
+        331,
+        87,
+        168,
+        346,
+        31,
+        260
+      ],
+      "top3_hit": true,
+      "top10_hit": true,
+      "automatic_episode_duplicate": true,
+      "automatic_episode_numbers": [
+        349,
+        494
+      ],
+      "result": "REC",
+      "semantic_status": "ready",
+      "candidate_alert": true,
+      "cadence_only": false,
+      "top_similarity": 0.672,
+      "ms": 231.73
+    },
+    {
+      "id": 10,
+      "query": "Хагрид разыскал фотографии родителей Гарри и собрал альбом",
+      "expected_used": true,
+      "relevant_numbers": [
+        246,
+        595
+      ],
+      "top10": [
+        595,
+        246,
+        180,
+        325,
+        119,
+        455,
+        173,
+        156,
+        383,
+        152
+      ],
+      "top3_hit": true,
+      "top10_hit": true,
+      "automatic_episode_duplicate": true,
+      "automatic_episode_numbers": [
+        246,
+        595
+      ],
+      "result": "REC",
+      "semantic_status": "ready",
+      "candidate_alert": true,
+      "cadence_only": false,
+      "top_similarity": 0.808,
+      "ms": 227.49
+    },
+    {
+      "id": 11,
+      "query": "Макгонагалл обещает сделать Гарри аврором назло Амбридж",
+      "expected_used": true,
+      "relevant_numbers": [
+        247,
+        606
+      ],
+      "top10": [
+        247,
+        606,
+        221,
+        397,
+        229,
+        366,
+        65,
+        159,
+        383,
+        212
+      ],
+      "top3_hit": true,
+      "top10_hit": true,
+      "automatic_episode_duplicate": true,
+      "automatic_episode_numbers": [
+        247,
+        606
+      ],
+      "result": "REC",
+      "semantic_status": "ready",
+      "candidate_alert": true,
+      "cadence_only": false,
+      "top_similarity": 0.762,
+      "ms": 232.06
+    },
+    {
+      "id": 12,
+      "query": "Нарцисса обнаружила живого Гарри, спросила о Драко и солгала Волан-де-Морту",
+      "expected_used": true,
+      "relevant_numbers": [
+        27,
+        309
+      ],
+      "top10": [
+        309,
+        27,
+        118,
+        458,
+        220,
+        215,
+        579,
+        163,
+        406,
+        121
+      ],
+      "top3_hit": true,
+      "top10_hit": true,
+      "automatic_episode_duplicate": true,
+      "automatic_episode_numbers": [
+        27,
+        309
+      ],
+      "result": "REC",
+      "semantic_status": "ready",
+      "candidate_alert": true,
+      "cadence_only": false,
+      "top_similarity": 0.841,
+      "ms": 204.53
+    },
+    {
+      "id": 13,
+      "query": "Рита превращалась в жука и подслушивала разговоры; Гермиона её разоблачила",
+      "expected_used": true,
+      "relevant_numbers": [
+        117,
+        592,
+        523
+      ],
+      "top10": [
+        592,
+        117,
+        523,
+        142,
+        350,
+        23,
+        368,
+        138,
+        226,
+        331
+      ],
+      "top3_hit": true,
+      "top10_hit": true,
+      "automatic_episode_duplicate": true,
+      "automatic_episode_numbers": [
+        117,
+        523,
+        592
+      ],
+      "result": "REC",
+      "semantic_status": "ready",
+      "candidate_alert": true,
+      "cadence_only": false,
+      "top_similarity": 0.704,
+      "ms": 189.61
+    },
+    {
+      "id": 14,
+      "query": "Снежки Фреда и Джорджа били по тюрбану профессора Квиррелла",
+      "expected_used": true,
+      "relevant_numbers": [
+        149,
+        587
+      ],
+      "top10": [
+        587,
+        149,
+        412,
+        443,
+        355,
+        130,
+        334,
+        113,
+        168,
+        248
+      ],
+      "top3_hit": true,
+      "top10_hit": true,
+      "automatic_episode_duplicate": true,
+      "automatic_episode_numbers": [
+        149,
+        587
+      ],
+      "result": "REC",
+      "semantic_status": "ready",
+      "candidate_alert": true,
+      "cadence_only": false,
+      "top_similarity": 0.701,
+      "ms": 179.23
+    },
+    {
+      "id": 15,
+      "query": "Флёр не отвернулась от Билла после ран на лице и примирилась с Молли",
+      "expected_used": true,
+      "relevant_numbers": [
+        446,
+        541,
+        605
+      ],
+      "top10": [
+        541,
+        605,
+        446,
+        111,
+        412,
+        112,
+        584,
+        513,
+        285,
+        602
+      ],
+      "top3_hit": true,
+      "top10_hit": true,
+      "automatic_episode_duplicate": true,
+      "automatic_episode_numbers": [
+        446,
+        541,
+        605
+      ],
+      "result": "REC",
+      "semantic_status": "ready",
+      "candidate_alert": true,
+      "cadence_only": false,
+      "top_similarity": 0.694,
+      "ms": 196.9
+    },
+    {
+      "id": 16,
+      "query": "Добби применил магию у Дурслей, а Министерство вынесло предупреждение Гарри",
+      "expected_used": true,
+      "relevant_numbers": [
+        195,
+        531
+      ],
+      "top10": [
+        195,
+        531,
+        163,
+        591,
+        244,
+        217,
+        360,
+        470,
+        135,
+        245
+      ],
+      "top3_hit": true,
+      "top10_hit": true,
+      "automatic_episode_duplicate": true,
+      "automatic_episode_numbers": [
+        195,
+        531
+      ],
+      "result": "REC",
+      "semantic_status": "ready",
+      "candidate_alert": true,
+      "cadence_only": false,
+      "top_similarity": 0.825,
+      "ms": 180.27
+    },
+    {
+      "id": 17,
+      "query": "Гермиона стёрла себя из памяти родителей, отправив их в Австралию",
+      "expected_used": true,
+      "relevant_numbers": [
+        126,
+        425
+      ],
+      "top10": [
+        126,
+        425,
+        226,
+        117,
+        186,
+        293,
+        331,
+        219,
+        241,
+        350
+      ],
+      "top3_hit": true,
+      "top10_hit": true,
+      "automatic_episode_duplicate": true,
+      "automatic_episode_numbers": [
+        126,
+        425
+      ],
+      "result": "REC",
+      "semantic_status": "ready",
+      "candidate_alert": true,
+      "cadence_only": false,
+      "top_similarity": 0.792,
+      "ms": 189.21
+    },
+    {
+      "id": 18,
+      "query": "Слизнорт пришёл на похороны Арагога ради ценного яда",
+      "expected_used": true,
+      "relevant_numbers": [
+        264,
+        580
+      ],
+      "top10": [
+        580,
+        264,
+        119,
+        101,
+        307,
+        216,
+        null,
+        325,
+        583,
+        579
+      ],
+      "top3_hit": true,
+      "top10_hit": true,
+      "automatic_episode_duplicate": true,
+      "automatic_episode_numbers": [
+        264,
+        580
+      ],
+      "result": "REC",
+      "semantic_status": "ready",
+      "candidate_alert": true,
+      "cadence_only": false,
+      "top_similarity": 0.62,
+      "ms": 181.28
+    },
+    {
+      "id": 19,
+      "query": "Петунья тайно просила Дамблдора принять её в Хогвартс вместе с Лили",
+      "expected_used": true,
+      "relevant_numbers": [
+        588
+      ],
+      "top10": [
+        588,
+        301,
+        152,
+        181,
+        198,
+        242,
+        318,
+        165,
+        241,
+        56
+      ],
+      "top3_hit": true,
+      "top10_hit": true,
+      "automatic_episode_duplicate": true,
+      "automatic_episode_numbers": [
+        588
+      ],
+      "result": "REC",
+      "semantic_status": "ready",
+      "candidate_alert": true,
+      "cadence_only": false,
+      "top_similarity": 0.636,
+      "ms": 193.22
+    },
+    {
+      "id": 20,
+      "query": "Письмо нашло Гарри даже в чулане: как точно менялся адрес на конверте",
+      "expected_used": true,
+      "relevant_numbers": [
+        198,
+        571
+      ],
+      "top10": [
+        198,
+        571,
+        361,
+        156,
+        591,
+        217,
+        325,
+        195,
+        531,
+        413
+      ],
+      "top3_hit": true,
+      "top10_hit": true,
+      "automatic_episode_duplicate": true,
+      "automatic_episode_numbers": [
+        198,
+        571
+      ],
+      "result": "REC",
+      "semantic_status": "ready",
+      "candidate_alert": true,
+      "cadence_only": false,
+      "top_similarity": 0.867,
+      "ms": 194.46
+    },
+    {
+      "id": 21,
+      "query": "Предложение для проверки канона: Молли побеждает Беллатрису в финальной битве",
+      "expected_used": false,
+      "relevant_numbers": [],
+      "top10": [
+        111,
+        233,
+        584,
+        593,
+        371,
+        439,
+        112,
+        605,
+        402,
+        398
+      ],
+      "top3_hit": false,
+      "top10_hit": false,
+      "automatic_episode_duplicate": false,
+      "automatic_episode_numbers": [],
+      "result": "REC",
+      "semantic_status": "ready",
+      "candidate_alert": true,
+      "cadence_only": true,
+      "top_similarity": 0.569,
+      "ms": 217.14
+    },
+    {
+      "id": 22,
+      "query": "Предложение для проверки канона: Полумна рассказывает, как погибла её мать",
+      "expected_used": false,
+      "relevant_numbers": [],
+      "top10": [
+        277,
+        455,
+        160,
+        216,
+        146,
+        346,
+        126,
+        331,
+        273,
+        437
+      ],
+      "top3_hit": false,
+      "top10_hit": false,
+      "automatic_episode_duplicate": false,
+      "automatic_episode_numbers": [],
+      "result": "REC",
+      "semantic_status": "ready",
+      "candidate_alert": true,
+      "cadence_only": true,
+      "top_similarity": 0.644,
+      "ms": 191.93
+    },
+    {
+      "id": 23,
+      "query": "Предложение для проверки канона: Сириус нападает на портрет Полной Дамы",
+      "expected_used": false,
+      "relevant_numbers": [],
+      "top10": [
+        214,
+        71,
+        314,
+        529,
+        319,
+        204,
+        265,
+        590,
+        292,
+        186
+      ],
+      "top3_hit": false,
+      "top10_hit": false,
+      "automatic_episode_duplicate": false,
+      "automatic_episode_numbers": [],
+      "result": "SIM",
+      "semantic_status": "ready",
+      "candidate_alert": true,
+      "cadence_only": false,
+      "top_similarity": 0.569,
+      "ms": 189.03
+    },
+    {
+      "id": 24,
+      "query": "Предложение для проверки канона: Снегг незаметно предупреждает Орден о пленении Бродяги",
+      "expected_used": false,
+      "relevant_numbers": [],
+      "top10": [
+        619,
+        547,
+        321,
+        585,
+        475,
+        616,
+        509,
+        579,
+        204,
+        498
+      ],
+      "top3_hit": false,
+      "top10_hit": false,
+      "automatic_episode_duplicate": false,
+      "automatic_episode_numbers": [],
+      "result": "REC",
+      "semantic_status": "ready",
+      "candidate_alert": true,
+      "cadence_only": true,
+      "top_similarity": 0.609,
+      "ms": 194.7
+    },
+    {
+      "id": 25,
+      "query": "Предложение для проверки канона: Регулус играет ловцом команды Слизерина",
+      "expected_used": false,
+      "relevant_numbers": [],
+      "top10": [
+        452,
+        410,
+        583,
+        123,
+        232,
+        100,
+        64,
+        475,
+        54,
+        368
+      ],
+      "top3_hit": false,
+      "top10_hit": false,
+      "automatic_episode_duplicate": false,
+      "automatic_episode_numbers": [],
+      "result": "SIM",
+      "semantic_status": "ready",
+      "candidate_alert": true,
+      "cadence_only": false,
+      "top_similarity": 0.508,
+      "ms": 205.76
+    },
+    {
+      "id": 26,
+      "query": "Литературный эксперимент: боггарт Молли сам испугался матери и попросился в отпуск",
+      "expected_used": false,
+      "relevant_numbers": [],
+      "top10": [
+        112,
+        111,
+        605,
+        584,
+        602,
+        513,
+        537,
+        613,
+        484,
+        344
+      ],
+      "top3_hit": false,
+      "top10_hit": false,
+      "automatic_episode_duplicate": false,
+      "automatic_episode_numbers": [],
+      "result": "REC",
+      "semantic_status": "ready",
+      "candidate_alert": true,
+      "cadence_only": true,
+      "top_similarity": 0.633,
+      "ms": 187.68
+    },
+    {
+      "id": 27,
+      "query": "Альтернативная сцена, не канон: Сириус открыл мастерскую ремонта волшебных зеркал",
+      "expected_used": false,
+      "relevant_numbers": [],
+      "top10": [
+        576,
+        323,
+        204,
+        260,
+        71,
+        265,
+        444,
+        64,
+        314,
+        529
+      ],
+      "top3_hit": false,
+      "top10_hit": false,
+      "automatic_episode_duplicate": false,
+      "automatic_episode_numbers": [],
+      "result": "SIM",
+      "semantic_status": "ready",
+      "candidate_alert": true,
+      "cadence_only": false,
+      "top_similarity": 0.39,
+      "ms": 193.09
+    },
+    {
+      "id": 28,
+      "query": "Воображаемый дневник: Биннс ушёл на пенсию и завёл канал о садоводстве",
+      "expected_used": false,
+      "relevant_numbers": [],
+      "top10": [
+        548,
+        234,
+        500
+      ],
+      "top3_hit": false,
+      "top10_hit": false,
+      "automatic_episode_duplicate": false,
+      "automatic_episode_numbers": [],
+      "result": "SIM",
+      "semantic_status": "ready",
+      "candidate_alert": true,
+      "cadence_only": false,
+      "top_similarity": 0.504,
+      "ms": 181.86
+    },
+    {
+      "id": 29,
+      "query": "Литературный эксперимент: Гермиона ввела комиссию банка за каждое сообщение через монеты",
+      "expected_used": false,
+      "relevant_numbers": [],
+      "top10": [
+        67,
+        68,
+        616,
+        265,
+        368,
+        494,
+        349,
+        401,
+        619,
+        168
+      ],
+      "top3_hit": false,
+      "top10_hit": false,
+      "automatic_episode_duplicate": false,
+      "automatic_episode_numbers": [],
+      "result": "REC",
+      "semantic_status": "ready",
+      "candidate_alert": true,
+      "cadence_only": true,
+      "top_similarity": 0.475,
+      "ms": 189.14
+    },
+    {
+      "id": 30,
+      "query": "Альтернативная сцена: Невилл организовал музей фантиков, а билеты продавала его бабушка",
+      "expected_used": false,
+      "relevant_numbers": [],
+      "top10": [
+        396,
+        277,
+        597,
+        412,
+        128,
+        423,
+        172,
+        230,
+        572,
+        385
+      ],
+      "top3_hit": false,
+      "top10_hit": false,
+      "automatic_episode_duplicate": false,
+      "automatic_episode_numbers": [],
+      "result": "REC",
+      "semantic_status": "ready",
+      "candidate_alert": true,
+      "cadence_only": true,
+      "top_similarity": 0.498,
+      "ms": 189.66
+    }
+  ],
+  "metrics": {
+    "cases": 30,
+    "used": 20,
+    "not_seen_as_primary_in_reviewed_corpus": 10,
+    "retrieval_recall_at_3": 1.0,
+    "retrieval_recall_at_10": 1.0,
+    "automatic_episode_tp": 20,
+    "automatic_episode_fp": 0,
+    "automatic_episode_fn": 0,
+    "automatic_episode_precision": 1.0,
+    "automatic_episode_recall": 1.0,
+    "candidate_alerts_on_new_proposals": 10,
+    "cadence_only_on_new_proposals": 6,
+    "median_ms": 195.8
+  },
+  "limitations": [
+    "Development-set benchmark, not an independent held-out assessment.",
+    "REC due to character/format cadence is not counted as a plot-duplicate decision.",
+    "Potentially similar candidates are not duplicate assertions; review remains required.",
+    "Negative canon proposals are ideas, not verified canonical claims.",
+    "Case 22 concerns the specific circumstances of the mother’s death; scheduled 609 is a related grief conversation, not an account of those circumstances. Boundary remains arguable."
+  ]
+}

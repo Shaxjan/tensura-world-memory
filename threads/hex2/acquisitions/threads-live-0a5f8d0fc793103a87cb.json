@@ -1,0 +1,540 @@
+{
+  "source": "threads_live",
+  "account": "mirpottera",
+  "acquired_at": "2026-12-03T16:44:28.920Z",
+  "complete": false,
+  "records": [
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DazOENAiGz1",
+      "url": "https://www.threads.com/@mirpottera/post/DazOENAiGz1",
+      "at": "2026-07-15T04:35:07.000Z",
+      "text": "Что происходит с англоязычным фандомом Гарри Поттера?",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": {
+        "likes": 1
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUni6okZCa",
+      "url": "https://www.threads.com/@mirpottera/post/DeUni6okZCa",
+      "at": "2026-10-10T17:27:02.000Z",
+      "text": "Англоязычный фандом временами живёт в совершенно отдельной вселенной - и именно поэтому так интересно наблюдать, какие с",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Day8T-IDth0",
+      "url": "https://www.threads.com/@mirpottera/post/Day8T-IDth0",
+      "at": "2026-07-15T01:59:59.000Z",
+      "text": "Когда понимаешь, что прошло уже больше 20 лет...\"",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": {
+        "likes": 39
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Day8U0qDg6A",
+      "url": "https://www.threads.com/@mirpottera/post/Day8U0qDg6A",
+      "at": "2026-07-15T02:00:06.000Z",
+      "text": "Кого из них вы бы хотели увидеть в новом сериале больше всего?",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DaxAtzRCLtQ",
+      "url": "https://www.threads.com/@mirpottera/post/DaxAtzRCLtQ",
+      "at": "2026-07-14T07:59:59.000Z",
+      "text": "Кого фильмы почти обокрали как персонажа?\nНе просто мало показали. А прям забрали характер, важность или лучшие сцены.",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUgFdVjdu9",
+      "url": "https://www.threads.com/@mirpottera/post/DeUgFdVjdu9",
+      "at": "2026-10-10T16:21:50.000Z",
+      "text": "Больше всех, наверное, Рону и Джинни. В книгах оба куда объёмнее, а в кино многое осталось за кадром. Я люблю устраивать",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Daub6-Dgi7W",
+      "url": "https://www.threads.com/@mirpottera/post/Daub6-Dgi7W",
+      "at": "2026-07-13T07:59:59.000Z",
+      "text": "Кого в Поттериане фанаты слишком быстро прощают?\nУ меня иногда Драко. Да, он был ребёнком. Но ребёнком, который очень до",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": {
+        "likes": 12
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUgDChjUoR",
+      "url": "https://www.threads.com/@mirpottera/post/DeUgDChjUoR",
+      "at": "2026-10-10T16:21:31.000Z",
+      "text": "Драко можно сочувствовать в шестой книге, не стирая того, что он натворил до неё. Мне нравится, когда у героев есть посл",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": {
+        "likes": 1
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Dar3IEOgoJR",
+      "url": "https://www.threads.com/@mirpottera/post/Dar3IEOgoJR",
+      "at": "2026-07-12T07:59:59.000Z",
+      "text": "Какого персонажа фильмы реально спасли?\nУ меня — Снейп. В книге он намного неприятнее, а Рикман сделал так, что его хоче",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": {
+        "likes": 9
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUgBlKDTNe",
+      "url": "https://www.threads.com/@mirpottera/post/DeUgBlKDTNe",
+      "at": "2026-10-10T16:21:13.000Z",
+      "text": "Книжный Снейп временами делает всё, чтобы его ненавидели. А Рикман произносит одну реплику - и зритель уже готов написат",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DapSVJcimCo",
+      "url": "https://www.threads.com/@mirpottera/post/DapSVJcimCo",
+      "at": "2026-07-11T07:59:59.000Z",
+      "text": "С возрастом семья Уизли у меня стала вызывать больше вопросов.\nГарри они правда любили. Но почему Рон так часто ощущался",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": {
+        "likes": 3
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUf_U5jXvm",
+      "url": "https://www.threads.com/@mirpottera/post/DeUf_U5jXvm",
+      "at": "2026-10-10T16:21:00.000Z",
+      "text": "У Рона дома все уже были кем-то: отличниками, героями квиддича, шутниками, начальниками. Иногда ему отчаянно хотелось, ч",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DandmPsAdpc",
+      "url": "https://www.threads.com/@mirpottera/post/DandmPsAdpc",
+      "at": "2026-07-10T14:59:57.000Z",
+      "text": "Какой сюжетный ход в Поттериане вы бы отменили без сожаления?\nТолько один.\nЯ бы дал Сириусу больше времени после Азкабан",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": {
+        "likes": 1193
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Dau0XhdCIqx",
+      "url": "https://www.threads.com/@mirpottera/post/Dau0XhdCIqx",
+      "at": "2026-07-13T11:33:36.000Z",
+      "text": "",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": {
+        "likes": 1
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DamtiG1kkom",
+      "url": "https://www.threads.com/@mirpottera/post/DamtiG1kkom",
+      "at": "2026-07-10T07:59:57.000Z",
+      "text": "Какую пару в Поттериане вы вообще не понимаете?\nУ меня это Рон с Гермионой 😭",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": {
+        "likes": 4
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUf4i6jQ--",
+      "url": "https://www.threads.com/@mirpottera/post/DeUf4i6jQ--",
+      "at": "2026-10-10T16:20:11.000Z",
+      "text": "Мне интереснее всего, что книжные Рон и Гермиона годами одновременно раздражали и спасали друг друга. Это очень человече",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DamSEddimvB",
+      "url": "https://www.threads.com/@mirpottera/post/DamSEddimvB",
+      "at": "2026-07-10T03:59:59.000Z",
+      "text": "Если бы можно было забрать одну вещь из мира Гарри Поттера в реальную жизнь что бы вы выбрали?\nМантию-невидимку, карту М",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": {
+        "likes": 3
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUf2LWDQek",
+      "url": "https://www.threads.com/@mirpottera/post/DeUf2LWDQek",
+      "at": "2026-10-10T16:19:45.000Z",
+      "text": "Забрал бы мантию. Просто представьте, сколько времени можно сэкономить, когда никто не просит \"помочь на пять минут\" 😂 ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Dak4zp4Cifr",
+      "url": "https://www.threads.com/@mirpottera/post/Dak4zp4Cifr",
+      "at": "2026-07-09T14:59:59.000Z",
+      "text": "Что в фильмах по Гарри Поттеру вам нравится больше, чем в книгах?\nДа, такое тоже бывает 😅\nУ меня это некоторые сцены со",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": {
+        "likes": 17
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUfzzrDT6g",
+      "url": "https://www.threads.com/@mirpottera/post/DeUfzzrDT6g",
+      "at": "2026-10-10T16:19:26.000Z",
+      "text": "Фильмы иногда умеют добавить сцене то, чего не описать страницей текста: взгляд, паузу, музыку. И Рикман здесь отдельный",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DakIvPzgBx8",
+      "url": "https://www.threads.com/@mirpottera/post/DakIvPzgBx8",
+      "at": "2026-07-09T07:59:57.000Z",
+      "text": "Какой персонаж Поттерианы, по-вашему, получил слишком мало экранного времени?\nНе \"любимый\", а именно тот, кого фильмы мо",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": {
+        "likes": 10
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUfxrRjeMw",
+      "url": "https://www.threads.com/@mirpottera/post/DeUfxrRjeMw",
+      "at": "2026-10-10T16:19:08.000Z",
+      "text": "Невилл в книгах проходит путь, ради которого другому персонажу выделили бы отдельный фильм. А у нас он слишком долго ост",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Dajq-5rjR-x",
+      "url": "https://www.threads.com/@mirpottera/post/Dajq-5rjR-x",
+      "at": "2026-07-09T03:39:57.000Z",
+      "text": "Есть сцена в Поттериане, которую вы каждый раз смотрите или читаете с одной и той же реакцией?\nТипа уже знаешь всё наизу",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": {
+        "likes": 43
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Dbnz3T8CJ2_",
+      "url": "https://www.threads.com/@mirpottera/post/Dbnz3T8CJ2_",
+      "at": "2026-08-04T14:45:55.000Z",
+      "text": "Сцену можно знать наизусть.\nА потом попасться на одном вопросе о том, что было за минуту до неё.\nПроверить себя можно в ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DaiUAvPijkb",
+      "url": "https://www.threads.com/@mirpottera/post/DaiUAvPijkb",
+      "at": "2026-07-08T14:59:59.000Z",
+      "text": "Самая болезненная потеря в Поттериане?\nНе обязательно самая важная для сюжета. Именно та, после которой у вас внутри всё",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": {
+        "likes": 6
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUfv_TjUqR",
+      "url": "https://www.threads.com/@mirpottera/post/DeUfv_TjUqR",
+      "at": "2026-10-10T16:18:49.000Z",
+      "text": "У меня тоже Добби. Свободы ему досталось так мало, что после финала хочется буквально отмотать историю назад и дать ему ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Dahj8Rmke0R",
+      "url": "https://www.threads.com/@mirpottera/post/Dahj8Rmke0R",
+      "at": "2026-07-08T07:59:57.000Z",
+      "text": "Какой персонаж Поттерианы для вас стал хуже с возрастом?\nВ детстве нравился или казался нормальным, а потом перечитали/п",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": {
+        "likes": 802
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Dbn0JICCM3j",
+      "url": "https://www.threads.com/@mirpottera/post/Dbn0JICCM3j",
+      "at": "2026-08-04T14:48:21.000Z",
+      "text": "Иногда персонаж становится хуже не с возрастом.\nПросто ты наконец начинаешь замечать детали.\nПроверить себя в нашей викт",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DafypXTk4Bg",
+      "url": "https://www.threads.com/@mirpottera/post/DafypXTk4Bg",
+      "at": "2026-07-07T15:29:57.000Z",
+      "text": "Какого персонажа Поттерианы фанаты, по-вашему, слишком сильно романтизируют?\nНе просто любят, а прям закрывают глаза на ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": {
+        "likes": 147
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUfsDlDcNH",
+      "url": "https://www.threads.com/@mirpottera/post/DeUfsDlDcNH",
+      "at": "2026-10-10T16:18:21.000Z",
+      "text": "У меня сразу всплывает Снейп. Любить сложного персонажа можно, но когда ему начинают прощать вообще всё, обсуждение стан",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Dae_JkggOL5",
+      "url": "https://www.threads.com/@mirpottera/post/Dae_JkggOL5",
+      "at": "2026-07-07T07:59:58.000Z",
+      "text": "Какую вещь в Поттериане вы принципиально не принимаете?\nНе \"не нравится\", а прям: нет, и точка.\nУ меня — оправдание Дурс",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": {
+        "likes": 704
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUfpwUDaes",
+      "url": "https://www.threads.com/@mirpottera/post/DeUfpwUDaes",
+      "at": "2026-10-10T16:18:04.000Z",
+      "text": "С Дурслями у меня тоже нет желания искать \"уважительные причины\". Взрослые отвечают за то, как обращаются с ребёнком. В ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Daec0UZgBkh",
+      "url": "https://www.threads.com/@mirpottera/post/Daec0UZgBkh",
+      "at": "2026-07-07T02:59:58.000Z",
+      "text": "Есть такое: видишь под постом уже 300 комментариев и думаешь — всё, без меня уже разобрались? 😅\nЯ иногда так и не пишу,",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": {
+        "likes": 1
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUfoH2jduD",
+      "url": "https://www.threads.com/@mirpottera/post/DeUfoH2jduD",
+      "at": "2026-10-10T16:17:45.000Z",
+      "text": "Бывает, читаю огромную ветку и вижу, что мой аргумент уже кто-то написал лучше меня 😄 А вот в викторине ждать, пока отв",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DadMtW_jEry",
+      "url": "https://www.threads.com/@mirpottera/post/DadMtW_jEry",
+      "at": "2026-07-06T15:19:58.000Z",
+      "text": "Назовите фанфик по Поттериане, после которого вы подумали:\n\"Да это уже не фанфик, это альтернативная книга\".\nНеважно, ка",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": {
+        "likes": 8
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUfl8IjV9M",
+      "url": "https://www.threads.com/@mirpottera/post/DeUfl8IjV9M",
+      "at": "2026-10-10T16:17:32.000Z",
+      "text": "Мне нравятся фанфики, после которых уже невозможно сказать \"это просто маленькая зарисовка\". Некоторые строят целый мир ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/Dacbw_MiMBA",
+      "url": "https://www.threads.com/@mirpottera/post/Dacbw_MiMBA",
+      "at": "2026-07-06T08:12:18.000Z",
+      "text": "У Рона в фильмах будто украли половину характера.\nВ книгах он не просто «смешной друг Гарри». Он лучше всех из троицы по",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": {
+        "likes": 6
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUfkMkDSc9",
+      "url": "https://www.threads.com/@mirpottera/post/DeUfkMkDSc9",
+      "at": "2026-10-10T16:17:13.000Z",
+      "text": "Книжный Рон не просто знает магический мир - он в нём вырос. Без него Гарри с Гермионой временами выглядели бы как два о",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DacB2atCFEv",
+      "url": "https://www.threads.com/@mirpottera/post/DacB2atCFEv",
+      "at": "2026-07-06T04:25:51.000Z",
+      "text": "Один фанфик по Поттериане получает экранизацию. Какой выбираете?\nМой выбор — «Правильный поступок» / The Right Thing to ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": {
+        "likes": 4
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUfdBxDQy-",
+      "url": "https://www.threads.com/@mirpottera/post/DeUfdBxDQy-",
+      "at": "2026-10-10T16:16:19.000Z",
+      "text": "Я бы вообще посмотрел сериал по хорошему фанфику, где героям дали время нормально разговаривать, ошибаться и взрослеть. ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DaY--JWCM4q",
+      "url": "https://www.threads.com/@mirpottera/post/DaY--JWCM4q",
+      "at": "2026-07-05T00:02:58.000Z",
+      "text": "Объясните мне феномен Драмионы 😅\nВ каноне между Драко и Гермионой почти нет ничего, кроме неприязни.\nНо фанаты построил",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": {
+        "likes": 120
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DaY_GuYCCCT",
+      "url": "https://www.threads.com/@mirpottera/post/DaY_GuYCCCT",
+      "at": "2026-07-05T00:04:08.000Z",
+      "text": "Арт найден в сети, автор неизвестен. Если знаете автора 👇 напишите, отмечу.",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": {
+        "likes": 2
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DaX_Gh1CGYO",
+      "url": "https://www.threads.com/@mirpottera/post/DaX_Gh1CGYO",
+      "at": "2026-07-04T14:44:52.000Z",
+      "text": "",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": {
+        "likes": 2
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DaYArr6CKBx",
+      "url": "https://www.threads.com/@mirpottera/post/DaYArr6CKBx",
+      "at": "2026-07-04T14:58:41.000Z",
+      "text": "У Снейпа, по-моему, самая тяжёлая задача. После Рикмана там можно идеально сыграть — и всё равно половина зрителей скаже",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": {
+        "likes": 2
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DaVNp86CIt6",
+      "url": "https://www.threads.com/@mirpottera/post/DaVNp86CIt6",
+      "at": "2026-07-03T12:54:19.000Z",
+      "text": "Сейчас скажу вещь, за которую меня сожрут 😅\nПоловина любви к Снейпу — это любовь к Алану Рикману.\nКнижный Снейп куда зл",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": {
+        "likes": 1133
+      }
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUfYeuDX1S",
+      "url": "https://www.threads.com/@mirpottera/post/DeUfYeuDX1S",
+      "at": "2026-10-10T16:15:41.000Z",
+      "text": "Рикман сделал Снейпа почти отдельным произведением искусства. В книге его язвительность порой хочется остановить вместе ",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DaUVQQCCJgK",
+      "url": "https://www.threads.com/@mirpottera/post/DaUVQQCCJgK",
+      "at": "2026-07-03T04:41:28.000Z",
+      "text": "Нам постоянно говорят, что Джеймс Поттер повзрослел и стал хорошим человеком.\n\nНо почти всё, что мы видим своими глазами",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": null
+    },
+    {
+      "source_key": "url:https://www.threads.com/@mirpottera/post/DeUfWSWDQTY",
+      "url": "https://www.threads.com/@mirpottera/post/DeUfWSWDQTY",
+      "at": "2026-10-10T16:15:24.000Z",
+      "text": "Мне не хватает не чужих рассказов о взрослом Джеймсе, а хотя бы одной полноценной сцены, где он поступает иначе, чем шко",
+      "partial_text": true,
+      "status": "published",
+      "metrics_at": "2026-12-03T16:44:28.920Z",
+      "metrics": null
+    }
+  ]
+}
