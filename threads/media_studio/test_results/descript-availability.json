@@ -1,0 +1,42 @@
+[
+  {
+    "id": "7a5155ad-43f7-49f1-806e-b26e6e36833b",
+    "name": "Мир Поттера — Том Фелтон 2001 — расшифровка",
+    "media_files": {
+      "TOM FELTON AT THE PREMIERE OF HARRY POTTER AND THE PHILOSOPHER'S STONE (2001).mp4": {
+        "type": "video",
+        "duration": 29
+      }
+    },
+    "compositions": [
+      {
+        "id": "067a3180-01cd-4336-b017-71e1ccb5f8be",
+        "name": "Tom Felton 2001",
+        "duration": 29.001723,
+        "media_type": "video"
+      }
+    ],
+    "publishes": [],
+    "operation": "read-only get_project; no processing/publishing"
+  },
+  {
+    "id": "7969872d-6c0b-4b36-83ee-f30cb81014a7",
+    "name": "Мир Поттера — Рон и Гермиона — расшифровка",
+    "media_files": {
+      "Daniel Radcliffe asks Emma Watson and Rupert Grint if they think RON & HERMIONE.mp4": {
+        "type": "video",
+        "duration": 58.9
+      }
+    },
+    "compositions": [
+      {
+        "id": "6830895d-b08f-4ec8-8ce8-77b6a73dcded",
+        "name": "Ron Hermione interview",
+        "duration": 58.955465000000004,
+        "media_type": "video"
+      }
+    ],
+    "publishes": [],
+    "operation": "read-only get_project; no processing/publishing"
+  }
+]

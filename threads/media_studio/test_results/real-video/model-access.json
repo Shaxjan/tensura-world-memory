@@ -1,0 +1,13 @@
+[
+  {
+    "model": "base.en",
+    "state": "download_blocked",
+    "error": "<urlopen error _ssl.c:989: The handshake operation timed out>",
+    "seconds": 12.063
+  },
+  {
+    "model": "small.en",
+    "revision": "d1d751a5f8271d482d14ca55d9e2deeebbae577f",
+    "state": "available"
+  }
+]

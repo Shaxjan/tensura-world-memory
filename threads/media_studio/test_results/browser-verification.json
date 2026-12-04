@@ -1,0 +1,45 @@
+{
+  "browser": "existing mir-pottera-chrome",
+  "studio": {
+    "message": "Операция завершена. Оцените результат.",
+    "quality": "Файл прошёл техническую проверку. Нужен просмотр: Мерцание",
+    "videos": [
+      {
+        "ready": 4,
+        "duration": 12.88,
+        "error": null
+      },
+      {
+        "ready": 4,
+        "duration": 12.88,
+        "error": null
+      }
+    ],
+    "download": [
+      "http://127.0.0.1:8770/file/72d7b58029679c9d789146a7/stages/render/79b45ce99126212c-ed61e703/preview.mp4?download=1",
+      "http://127.0.0.1:8770/file/72d7b58029679c9d789146a7/stages/subtitles/3bbd39f7517979db-c7538248/ru.srt?download=1",
+      "http://127.0.0.1:8770/file/72d7b58029679c9d789146a7/stages/subtitles/3bbd39f7517979db-c7538248/ru.ass?download=1"
+    ]
+  },
+  "hex_integration": {
+    "message": {
+      "source": "live_local_HEX",
+      "searched": 619,
+      "result": "REC",
+      "plot_repeat": true,
+      "first": 234
+    }
+  },
+  "same_translation_saved_without_revision_change": {
+    "before": "76a7a8fdccf1420a",
+    "after": "76a7a8fdccf1420a",
+    "approval": "approved"
+  },
+  "browser_render_history": [
+    "cache_hit:probe",
+    "cache_hit:subtitles",
+    "cache_hit:probe",
+    "cache_hit:render"
+  ],
+  "source_picker_automation": "Connector file-path scope rejected the fixture upload; not bypassed. Underlying HTTP import tested separately."
+}

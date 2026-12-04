@@ -1,0 +1,30 @@
+{
+  "browser": "existing mir-pottera-chrome",
+  "fixture": "Final fresh-directory synthetic sample, not the earlier 12.88-second trial",
+  "project": "a698c56c9b5f8e99fa161ddf",
+  "observed": {
+    "message": "Выберите материал или добавьте MP4. Оригинал хранится отдельно от результатов.",
+    "quality": "Файл прошёл техническую проверку. Нужен просмотр: Мерцание",
+    "cues": 3,
+    "videos": [
+      {
+        "ready": 4,
+        "duration": 10.72,
+        "error": null,
+        "src": "http://127.0.0.1:8770/file/a698c56c9b5f8e99fa161ddf/original.mp4"
+      },
+      {
+        "ready": 4,
+        "duration": 10.72,
+        "error": null,
+        "src": "http://127.0.0.1:8770/file/a698c56c9b5f8e99fa161ddf/stages/render/efd95eb540e7064b-7a398b1d/preview.mp4"
+      }
+    ],
+    "downloads": [
+      "http://127.0.0.1:8770/file/a698c56c9b5f8e99fa161ddf/stages/render/efd95eb540e7064b-7a398b1d/preview.mp4?download=1",
+      "http://127.0.0.1:8770/file/a698c56c9b5f8e99fa161ddf/stages/subtitles/26a0b3e872c41245-48be3d49/ru.srt?download=1",
+      "http://127.0.0.1:8770/file/a698c56c9b5f8e99fa161ddf/stages/subtitles/26a0b3e872c41245-48be3d49/ru.ass?download=1"
+    ],
+    "catalog": "uniform-synthetic.mp4 · unknown\n\nqc_completeОткрыть карточкуПроверить тему в HEX\n\nКонтрольный MP4 — три синтетические английские фразы · owned\n\nlocal test fixture · Media Studio controlled experiment · en · qc_completeОткрыть карточкуПроверить тему в HEX\n\nКонтрольная тема — преподавание Биннса после смерти · unknown\n\nОткрыть карточкуПроверить тему в HEX"
+  }
+}

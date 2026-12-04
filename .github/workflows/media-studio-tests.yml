@@ -1,0 +1,19 @@
+name: Media Studio validation
+on:
+  pull_request:
+    paths: ['threads/media_studio/**', '.github/workflows/media-studio-tests.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  studio:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: python -m unittest discover -s threads/media_studio -v
+      - run: python -m unittest discover -s threads/hex2 -v
+      - run: python threads/media_studio/demo.py --workspace /tmp/studio-demo --fixtures /tmp/studio-fixtures --ffmpeg /usr/bin/ffmpeg --ffprobe /usr/bin/ffprobe --skip-asr

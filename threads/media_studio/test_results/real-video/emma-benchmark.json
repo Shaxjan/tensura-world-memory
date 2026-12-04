@@ -1,0 +1,64 @@
+{
+  "source_sha256": "2cdfdfb72841d916d86b2dc498e51be5ff03877c48da8d35f2029be8f0b3a25d",
+  "source_bytes": 18922847,
+  "audio_sha256": "ed87d507659adef00420e7b90360216eb9e8b3976c5897759023390f75e8a651",
+  "device": "cpu",
+  "compute_type": "int8",
+  "threads": 4,
+  "beam_size": 5,
+  "vad_filter": true,
+  "speaker_diarization": false,
+  "repetitions": 1,
+  "download_time_included": false,
+  "cold_os_cache_guaranteed": false,
+  "resource_scope": "Sampled worker process tree RSS/CPU, 100ms interval; not whole-machine RAM or GPU",
+  "models": [
+    {
+      "name": "tiny.en",
+      "revision": "0d3d19a32d3338f10357c0889762bd8d64bbdeba",
+      "state": "measured",
+      "seconds": 5.688,
+      "peak_child_rss_bytes": 287195136,
+      "accuracy": {
+        "reference_status": "unverified",
+        "accuracy_measured": false,
+        "word_errors": null,
+        "short_turns": null,
+        "term_occurrences": null,
+        "speaker_diarization_tested": false,
+        "normalization": "NFKC, casefold, punctuation removed; apostrophes retained; no number/contraction expansion",
+        "limitation": "A complete listening-verified reference bound to this source SHA-256 is required"
+      },
+      "worker_seconds": 5.14,
+      "sampled_child_cpu_seconds": 17.969,
+      "cues": 30,
+      "low_confidence_flags": 33,
+      "model_files": {
+        "config.json": "14b1b421a90349bc551b881461426b561a874049cb9e4c4864f2ca384f6a7cc5",
+        "model.bin": "1a5afae06a4db91c975c9a9d78be5cc110ee4ea022ad57d55492e4550e936b2a",
+        "tokenizer.json": "929c5252409436dce1b38a75d1abbcb5e132d170d8e324e4e04ed915fa2d22df",
+        "vocabulary.txt": "ff77588746d3a2595d32ab5b69ffd7b95ce2441ac57533cb66fc3eb575a115cf"
+      },
+      "transcript_sha256": "ca5b8bd7697bea920a4d0610df5562f6d886dd25ab1c43810cde30a58bcc28f9",
+      "worker_sha256": "5f54ad65cdbc14da2904bf521f079b6f295906bfd743f75421c2b20361093615"
+    },
+    {
+      "name": "base.en",
+      "revision": null,
+      "state": "unavailable",
+      "seconds": null,
+      "peak_child_rss_bytes": null,
+      "accuracy": null,
+      "error": "Pinned revision unavailable; model access/download failed"
+    },
+    {
+      "name": "small.en",
+      "revision": "d1d751a5f8271d482d14ca55d9e2deeebbae577f",
+      "state": "unavailable",
+      "seconds": null,
+      "peak_child_rss_bytes": null,
+      "accuracy": null,
+      "error": "The cached snapshot for 'Systran/faster-whisper-small.en' (revision 'd1d751a5f8271d482d14ca55d9e2deeebbae577f', commit d1d751a5f8271d482d14ca55d9e2deeebbae577f) is incomplete: 1 file(s) are missing (model.bin). Outgoing traffic is disabled ('local_files_only=True'). Re-run the download with network access to complete the snapshot."
+    }
+  ]
+}

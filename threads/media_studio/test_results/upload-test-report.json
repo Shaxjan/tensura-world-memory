@@ -1,0 +1,14 @@
+{
+  "fixture": "final fresh-directory synthetic sample",
+  "transport": "actual raw MP4 POST to same endpoint used by UI",
+  "result": {
+    "state": "complete",
+    "created_at": "2026-12-04T13:42:25.049203+00:00",
+    "result": {
+      "project": "a698c56c9b5f8e99fa161ddf"
+    }
+  },
+  "same_source_occurrences": 1,
+  "project_count_including_earlier_trials": 5,
+  "chrome_file_picker_tool": "not exercised: connector rejected local file path as outside its own configured roots; limitation not bypassed"
+}

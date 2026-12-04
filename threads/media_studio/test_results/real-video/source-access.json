@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-04",
+  "clean_historical_candidate": {
+    "name": "Tom Felton premiere 2001",
+    "descript_project": "7a5155ad-43f7-49f1-806e-b26e6e36833b",
+    "historical_report_duration": 29,
+    "original_mp4_obtained": false,
+    "user_has_local_original": false,
+    "descript_timeline_export": "not available on current plan; no export executed",
+    "public_candidate_urls": [
+      "https://www.youtube.com/watch?v=YJKJEdddLLg",
+      "https://www.dailymotion.com/video/x5hqxuf"
+    ],
+    "download_obstacles": [
+      "TLS handshake timeouts/EOF",
+      "YouTube requested bot confirmation; restriction not bypassed"
+    ],
+    "cloud_srt": "existing export only; not a listening-verified reference",
+    "cloud_srt_short_intervals_seconds": [
+      0.01,
+      0.115
+    ]
+  },
+  "stage_status": {
+    "clean_real_interview_end_to_end": "blocked_no_source",
+    "manual_reference": "absent",
+    "wer": null,
+    "potter_terms_accuracy": null,
+    "short_turn_accuracy": null,
+    "speaker_changes": "not_tested",
+    "overlap": "not_tested",
+    "phone_readability": "not_tested",
+    "full_sequential_av_review": "not_performed",
+    "publication_authorized": false
+  },
+  "public_files_exclude": [
+    "originals",
+    "audio",
+    "full_transcripts",
+    "translations",
+    "model_weights"
+  ]
+}
